@@ -1,4 +1,4 @@
-import type { LocalizedRichText, LocalizedText } from '@/types/i18n';
+import type { ImageFitMode, LocalizedRichText, LocalizedText } from '@/types/i18n';
 
 export type NewsCategoryId = 'all' | 'production' | 'sourcing' | 'packaging' | 'quality';
 
@@ -22,6 +22,8 @@ export interface NewsArticle {
   excerpt: LocalizedText;
   coverImage: string;
   coverAlt: LocalizedText;
+  imageFit?: ImageFitMode;
+  imagePosition?: string;
   keyTakeaways: LocalizedText[];
   sections: NewsSection[];
   body?: LocalizedRichText;

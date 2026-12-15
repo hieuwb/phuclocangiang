@@ -4,6 +4,15 @@ export const structure: StructureResolver = (S) =>
   S.list()
     .title('Quản lý Nội dung — Phúc Lộc An Giang')
     .items([
+      S.listItem()
+        .title('Ảnh Trang Chủ & Khung Hình (Site Media)')
+        .id('site-media')
+        .child(
+          S.document()
+            .schemaType('siteMedia')
+            .documentId('site-media'),
+        ),
+      S.divider(),
       S.documentTypeListItem('product').title('Sản phẩm (Products)'),
       S.documentTypeListItem('post').title('Tin tức & Bài viết (News)'),
       S.documentTypeListItem('galleryItem').title('Thư viện Ảnh & Video (Gallery)'),

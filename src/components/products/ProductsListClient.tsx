@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -22,6 +21,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { FramedImage } from '@/components/ui/FramedImage';
 import type { LocalizedText } from '@/types/i18n';
 
 const CATALOG_COPY = {
@@ -264,14 +264,15 @@ export function ProductsListClient({
               >
                 <Link
                   href={`/products/${product.slug}`}
-                  className="relative block aspect-[16/10] w-full overflow-hidden bg-[#F8FAF7]"
+                  className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
                 >
-                  <Image
+                  <FramedImage
                     src={product.image}
                     alt={t(product.imageAlt)}
-                    fill
+                    fit={product.imageFit ?? 'contain'}
+                    objectPosition={product.imagePosition}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </Link>
 

@@ -69,6 +69,20 @@ export const galleryItemType = defineType({
       hidden: ({ document }) => document?.mediaType === 'video',
     }),
     defineField({
+      name: 'imageFit',
+      title: 'Cách hiển thị ảnh trong khung lưới',
+      type: 'string',
+      options: {
+        layout: 'radio',
+        list: [
+          { title: 'Hiển thị trọn ảnh (Không cắt)', value: 'contain' },
+          { title: 'Phủ kín khung theo vùng cắt / tâm điểm (Hotspot)', value: 'cover' },
+        ],
+      },
+      initialValue: 'contain',
+      hidden: ({ document }) => document?.mediaType === 'video',
+    }),
+    defineField({
       name: 'caption',
       title: 'Chú thích ảnh (VI / EN)',
       type: 'localizedText',

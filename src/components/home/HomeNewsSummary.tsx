@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { NEWS_ARTICLES, type NewsArticle } from '@/data/news';
@@ -9,6 +8,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { EditorialHeading } from '@/components/ui/EditorialHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { FramedImage } from '@/components/ui/FramedImage';
 
 export function HomeNewsSummary({
   articles = NEWS_ARTICLES,
@@ -44,13 +44,14 @@ export function HomeNewsSummary({
                 href={`/news/${article.slug}`}
                 className="group -m-2 block rounded-2xl border border-transparent p-2 transition-all duration-300 hover:-translate-y-1 hover:border-[#E2EAE3] hover:bg-[#F8FAF7]/70 hover:shadow-[0_12px_28px_-14px_rgba(27,77,46,0.16)]"
               >
-                <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#F8FAF7]">
-                  <Image
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#E2EAE3]/60 bg-[#F8FAF7]">
+                  <FramedImage
                     src={article.coverImage}
                     alt={t(article.coverAlt)}
-                    fill
+                    fit={article.imageFit ?? 'contain'}
+                    objectPosition={article.imagePosition}
                     sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </div>
 

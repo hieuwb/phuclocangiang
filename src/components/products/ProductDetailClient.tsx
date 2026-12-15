@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowLeft,
@@ -20,6 +19,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { FramedImage } from '@/components/ui/FramedImage';
 import type { LocalizedText } from '@/types/i18n';
 
 interface ProductDetailClientProps {
@@ -155,19 +155,15 @@ export function ProductDetailClient({
             <ScrollReveal direction="left" className="lg:col-span-6 space-y-4">
               <div
                 key={currentImage}
-                className="animate-fade-up relative aspect-[16/11] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7]"
+                className="animate-fade-up relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7]"
               >
-                <Image
+                <FramedImage
                   src={currentImage}
                   alt={t(product.imageAlt)}
-                  fill
+                  fit={product.imageFit ?? 'contain'}
+                  objectPosition={product.imagePosition}
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   priority
-                  className={
-                    currentImage.includes('factory-entrance')
-                      ? 'object-cover object-top'
-                      : 'object-cover'
-                  }
                 />
               </div>
 
@@ -186,22 +182,18 @@ export function ProductDetailClient({
                         onClick={() => setActiveImageIndex(idx)}
                         aria-label={`${t(product.name)} — ${locale === 'en' ? 'Photo' : 'Ảnh'} ${idx + 1}`}
                         aria-pressed={isSelected}
-                        className={`relative aspect-[16/11] overflow-hidden rounded-xl border-2 bg-[#F8FAF7] transition-all duration-200 hover:scale-[1.03] cursor-pointer ${
+                        className={`relative aspect-square overflow-hidden rounded-xl border-2 bg-[#F8FAF7] transition-all duration-200 hover:scale-[1.03] cursor-pointer ${
                           isSelected
                             ? 'border-[#1B4D2E] ring-2 ring-[#C9A24B]/40'
                             : 'border-[#E2EAE3] opacity-80 hover:border-[#C9A24B] hover:opacity-100'
                         }`}
                       >
-                        <Image
+                        <FramedImage
                           src={imgSrc}
                           alt={`${t(product.name)} ${idx + 1}`}
-                          fill
+                          fit="contain"
+                          paddingClassName="p-1"
                           sizes="150px"
-                          className={
-                            imgSrc.includes('factory-entrance')
-                              ? 'object-cover object-top'
-                              : 'object-cover'
-                          }
                         />
                       </button>
                     );
@@ -450,14 +442,15 @@ export function ProductDetailClient({
                   <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]">
                     <Link
                       href={`/products/${related.slug}`}
-                      className="relative block aspect-[16/10] w-full overflow-hidden bg-[#F8FAF7]"
+                      className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
                     >
-                      <Image
+                      <FramedImage
                         src={related.image}
                         alt={t(related.imageAlt)}
-                        fill
+                        fit={related.imageFit ?? 'contain'}
+                        objectPosition={related.imagePosition}
                         sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                        className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                       />
                     </Link>
 

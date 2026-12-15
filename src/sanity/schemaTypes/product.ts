@@ -96,6 +96,21 @@ export const productType = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({
+      name: 'imageFit',
+      title: 'Cách hiển thị ảnh trong khung website',
+      description: 'Chọn "Hiển thị trọn ảnh" để không bao giờ bị cắt mất chi tiết sản phẩm.',
+      type: 'string',
+      group: 'media',
+      options: {
+        layout: 'radio',
+        list: [
+          { title: 'Hiển thị trọn ảnh (Không cắt)', value: 'contain' },
+          { title: 'Phủ kín khung theo vùng cắt / tâm điểm (Hotspot)', value: 'cover' },
+        ],
+      },
+      initialValue: 'contain',
+    }),
+    defineField({
       name: 'gallery',
       title: 'Album hình ảnh sản phẩm',
       type: 'array',

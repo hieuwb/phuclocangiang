@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle2, Factory } from 'lucide-react';
 import {
@@ -14,6 +13,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { FramedImage } from '@/components/ui/FramedImage';
 
 export function FactoryPageClient() {
   const { t } = useLanguage();
@@ -75,14 +75,14 @@ export function FactoryPageClient() {
 
             <ScrollReveal direction="right" delay={80} className="lg:col-span-6">
               <div className="group overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
-                <div className="relative aspect-[16/10] w-full overflow-hidden">
-                  <Image
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]">
+                  <FramedImage
                     src={FACTORY_HERO_CONTENT.heroImage}
                     alt={t(FACTORY_HERO_CONTENT.heroImageAlt)}
-                    fill
+                    fit="contain"
                     priority
                     sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </div>
                 <div className="border-t border-[#E2EAE3] bg-[#FFFFFF] px-5 py-3 text-xs font-semibold text-[#1B4D2E] sm:text-sm">
@@ -129,12 +129,12 @@ export function FactoryPageClient() {
               <ScrollReveal key={item.step} delay={(idx % 3) * 80}>
                 <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]">
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]">
-                    <Image
+                    <FramedImage
                       src={item.image}
                       alt={t(item.imageAlt)}
-                      fill
+                      fit="contain"
                       sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     />
                     <span className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-md bg-[#1B4D2E] px-2.5 py-1 text-xs font-extrabold tracking-wider text-[#F4A922]">
                       <span>{t(FACTORY_PROCESS_CONTENT.stepPrefix)}</span>
@@ -197,17 +197,13 @@ export function FactoryPageClient() {
             {FACILITY_ZONES_CONTENT.zones.map((zone, idx) => (
               <ScrollReveal key={zone.id} delay={idx * 80}>
                 <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden">
-                    <Image
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]">
+                    <FramedImage
                       src={zone.image}
                       alt={t(zone.imageAlt)}
-                      fill
+                      fit="contain"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      className={`transition-transform duration-500 ease-out group-hover:scale-105 ${
-                        zone.objectPosition === 'top'
-                          ? 'object-cover object-top'
-                          : 'object-cover'
-                      }`}
+                      className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     />
                   </div>
                   <div className="flex-1 border-t border-[#E2EAE3] bg-[#FFFFFF] p-5">

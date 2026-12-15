@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
@@ -9,44 +8,49 @@ import { Container } from '@/components/ui/Container';
 import { MangoDivider } from '@/components/ui/EditorialHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { AnimatedCounter } from '@/components/ui/AnimatedCounter';
+import { FramedImage } from '@/components/ui/FramedImage';
+import type { SiteAboutPhoto } from '@/sanity/lib/fetchers';
 
-export function HomeAboutSummary() {
+const DEFAULT_ABOUT_PHOTOS: SiteAboutPhoto[] = [
+  {
+    src: '/images/factory-entrance.webp',
+    alt: {
+      en: 'Phuc Loc An Giang Processing Plant in Thanh Loc, An Giang',
+      vi: 'Nhà máy Chế biến Phúc Lộc An Giang tại Thạnh Lộc, An Giang',
+    },
+    imageFit: 'contain',
+  },
+  {
+    src: '/images/orchard-mango-fresh-cut.webp',
+    alt: {
+      en: 'Fresh An Giang mango harvested at peak maturity',
+      vi: 'Xoài tươi An Giang thu hoạch đúng độ chín tại vườn',
+    },
+    imageFit: 'contain',
+  },
+  {
+    src: '/images/bulk-carton-mango-stacked-01.webp',
+    alt: {
+      en: 'Golden soft-dried mango slices packed cleanly inside bulk cartons',
+      vi: 'Xoài sấy dẻo vàng óng xếp ngay ngắn trong thùng thành phẩm',
+    },
+    imageFit: 'contain',
+  },
+];
+
+interface HomeAboutSummaryProps {
+  photos?: SiteAboutPhoto[];
+}
+
+export function HomeAboutSummary({ photos }: HomeAboutSummaryProps) {
   const { t } = useLanguage();
+
+  const photoList = photos && photos.length > 0 ? photos : DEFAULT_ABOUT_PHOTOS;
 
   const summaryParagraph = {
     en: 'PHUC LOC AN GIANG ONE MEMBER CO., LTD harvests ripe mangoes directly from An Giang orchards and processes them through our closed-loop cold-drying plant, preserving natural golden color and aroma for Vietnam domestic retail, wholesale, and international export.',
     vi: 'CÔNG TY TNHH MTV PHÚC LỘC AN GIANG thu mua xoài chín trực tiếp tại vùng trồng An Giang và chế biến trên dây chuyền sấy lạnh khép kín, giữ trọn màu vàng tự nhiên và hương vị đặc trưng phục vụ thị trường trong nước và xuất khẩu.',
   };
-
-  const photos = [
-    {
-      src: '/images/factory-entrance.webp',
-      alt: {
-        en: 'Phuc Loc An Giang Processing Plant in Thanh Loc, An Giang',
-        vi: 'Nhà máy Chế biến Phúc Lộc An Giang tại Thạnh Lộc, An Giang',
-      },
-      className:
-        'object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105',
-    },
-    {
-      src: '/images/orchard-mango-fresh-cut.webp',
-      alt: {
-        en: 'Fresh An Giang mango harvested at peak maturity',
-        vi: 'Xoài tươi An Giang thu hoạch đúng độ chín tại vườn',
-      },
-      className:
-        'object-cover transition-transform duration-500 ease-out group-hover:scale-105',
-    },
-    {
-      src: '/images/bulk-carton-mango-stacked-01.webp',
-      alt: {
-        en: 'Golden soft-dried mango slices packed cleanly inside bulk cartons',
-        vi: 'Xoài sấy dẻo vàng óng xếp ngay ngắn trong thùng thành phẩm',
-      },
-      className:
-        'object-cover transition-transform duration-500 ease-out group-hover:scale-105',
-    },
-  ];
 
   return (
     <section className="bg-[#FFFFFF] py-14 lg:py-20">
@@ -100,17 +104,18 @@ export function HomeAboutSummary() {
           </div>
         </ScrollReveal>
 
-        {/* Staggered 3-Photo Strip */}
+        {/* Staggered 3-Photo Strip (Uncropped Square Frames) */}
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
-          {photos.map((photo, idx) => (
-            <ScrollReveal key={photo.src} delay={idx * 90}>
-              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F8FAF7] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(27,77,46,0.22)]">
-                <Image
+          {photoList.map((photo, idx) => (
+            <ScrollReveal key={`${photo.src}-${idx}`} delay={idx * 90}>
+              <div className="group relative aspect-square w-full overflow-hidden rounded-xl border border-[#E2EAE3]/80 bg-[#F8FAF7] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(27,77,46,0.22)]">
+                <FramedImage
                   src={photo.src}
                   alt={t(photo.alt)}
-                  fill
+                  fit={photo.imageFit ?? 'contain'}
+                  objectPosition={photo.imagePosition}
                   sizes="(max-width: 640px) 100vw, 33vw"
-                  className={photo.className}
+                  className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </ScrollReveal>

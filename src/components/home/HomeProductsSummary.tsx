@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { PRODUCTS, type ProductItem } from '@/data/products';
@@ -9,6 +8,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { EditorialHeading } from '@/components/ui/EditorialHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { FramedImage } from '@/components/ui/FramedImage';
 
 type ProductTabId = 'dried' | 'formats' | 'all';
 
@@ -108,14 +108,15 @@ export function HomeProductsSummary({
               >
                 <Link
                   href={`/products/${product.slug}`}
-                  className="relative block aspect-[4/3] w-full overflow-hidden bg-[#FFFFFF]"
+                  className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
                 >
-                  <Image
+                  <FramedImage
                     src={product.image}
                     alt={t(product.imageAlt)}
-                    fill
+                    fit={product.imageFit ?? 'contain'}
+                    objectPosition={product.imagePosition}
                     sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </Link>
 

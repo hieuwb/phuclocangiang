@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { COMPANY_INFO } from '@/data/company';
@@ -14,6 +13,8 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { EditorialHeading } from '@/components/ui/EditorialHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { FramedImage } from '@/components/ui/FramedImage';
+import Image from 'next/image';
 
 export function AboutPageClient() {
   const { t } = useLanguage();
@@ -93,15 +94,15 @@ export function AboutPageClient() {
           </ScrollReveal>
 
           <ScrollReveal delay={90}>
-            <figure className="mx-auto mt-10 max-w-5xl">
-              <div className="group relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-[#F8FAF7] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
-                <Image
+            <figure className="mx-auto mt-10 max-w-3xl">
+              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
+                <FramedImage
                   src="/images/factory-entrance.webp"
                   alt={t(ABOUT_HERO_CONTENT.entranceCaption)}
-                  fill
+                  fit="contain"
                   priority
-                  sizes="(max-width: 1024px) 100vw, 1024px"
-                  className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                  sizes="(max-width: 1024px) 100vw, 768px"
+                  className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />
               </div>
               <figcaption className="mt-3 text-center text-xs font-medium text-[#485C50] sm:text-sm">
@@ -131,16 +132,16 @@ export function AboutPageClient() {
             </ScrollReveal>
 
             <ScrollReveal direction="right" delay={80} className="lg:col-span-6">
-              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
-                <Image
+              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
+                <FramedImage
                   src="/images/orchard-mango-fresh-cut.webp"
                   alt={t({
                     en: 'Fresh An Giang mango harvested directly at the orchard',
                     vi: 'Xoài tươi An Giang thu hoạch trực tiếp tại vườn trồng',
                   })}
-                  fill
+                  fit="contain"
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </ScrollReveal>
@@ -152,16 +153,16 @@ export function AboutPageClient() {
               direction="left"
               className="order-2 lg:order-1 lg:col-span-6"
             >
-              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
-                <Image
+              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
+                <FramedImage
                   src="/images/drying-corridor-01.webp"
                   alt={t({
                     en: 'Closed-loop cold-drying chambers inside Phuc Loc An Giang factory',
                     vi: 'Hệ thống buồng sấy lạnh khép kín tại nhà máy Phúc Lộc An Giang',
                   })}
-                  fill
+                  fit="contain"
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </ScrollReveal>
@@ -189,13 +190,13 @@ export function AboutPageClient() {
             {photoStrip.map((photo, idx) => (
               <ScrollReveal key={photo.src} delay={idx * 90}>
                 <figure>
-                  <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(27,77,46,0.2)]">
-                    <Image
+                  <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(27,77,46,0.2)]">
+                    <FramedImage
                       src={photo.src}
                       alt={t(photo.alt)}
-                      fill
+                      fit="contain"
                       sizes="(max-width: 640px) 100vw, 33vw"
-                      className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     />
                   </div>
                   <figcaption className="mt-2.5 text-center text-xs font-medium text-[#485C50] sm:text-sm">

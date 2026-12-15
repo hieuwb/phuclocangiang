@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Calendar, Clock } from 'lucide-react';
 import {
@@ -15,6 +14,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
+import { FramedImage } from '@/components/ui/FramedImage';
 
 export function NewsListClient({
   articles = NEWS_ARTICLES,
@@ -106,15 +106,16 @@ export function NewsListClient({
               <article className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)] lg:grid-cols-12">
                 <Link
                   href={`/news/${featuredArticle.slug}`}
-                  className="relative aspect-[16/10] w-full overflow-hidden bg-[#F8FAF7] lg:col-span-6 lg:aspect-auto lg:min-h-[340px]"
+                  className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7] lg:col-span-6 lg:aspect-auto lg:min-h-[340px]"
                 >
-                  <Image
+                  <FramedImage
                     src={featuredArticle.coverImage}
                     alt={t(featuredArticle.coverAlt)}
-                    fill
+                    fit={featuredArticle.imageFit ?? 'contain'}
+                    objectPosition={featuredArticle.imagePosition}
                     priority
                     sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                   <span className="absolute top-4 left-4 rounded-md bg-[#1B4D2E] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#F4A922]">
                     {t(NEWS_PAGE_CONTENT.featuredLabel)}
@@ -175,14 +176,15 @@ export function NewsListClient({
                   <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]">
                     <Link
                       href={`/news/${article.slug}`}
-                      className="relative aspect-[16/10] w-full overflow-hidden bg-[#F8FAF7]"
+                      className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
                     >
-                      <Image
+                      <FramedImage
                         src={article.coverImage}
                         alt={t(article.coverAlt)}
-                        fill
+                        fit={article.imageFit ?? 'contain'}
+                        objectPosition={article.imagePosition}
                         sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                        className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                       />
                     </Link>
 

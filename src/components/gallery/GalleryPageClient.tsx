@@ -26,6 +26,7 @@ import {
 import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
+import { FramedImage } from '@/components/ui/FramedImage';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 
 export function GalleryPageClient({
@@ -227,16 +228,13 @@ export function GalleryPageClient({
                     className="group flex flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] text-left transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B4D2E] cursor-pointer"
                   >
                     <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#FFFFFF]">
-                      <Image
+                      <FramedImage
                         src={photo.src}
                         alt={t(photo.title)}
-                        fill
+                        fit={photo.imageFit ?? 'contain'}
+                        objectPosition={photo.imagePosition}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        className={`transition-transform duration-500 ease-out group-hover:scale-105 ${
-                          photo.objectPosition === 'top'
-                            ? 'object-cover object-top'
-                            : 'object-cover'
-                        }`}
+                        className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                       />
                       <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-md border border-[#E2EAE3] bg-[#FFFFFF]/95 px-2.5 py-1 text-[11px] font-bold text-[#1B4D2E] transition-transform duration-200 group-hover:scale-105">
                         <ZoomIn className="h-3.5 w-3.5 text-[#9E7B2F]" aria-hidden="true" />

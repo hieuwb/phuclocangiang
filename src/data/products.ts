@@ -1,4 +1,4 @@
-import type { LocalizedText } from '@/types/i18n';
+import type { ImageFitMode, LocalizedText } from '@/types/i18n';
 
 export type ProductCategoryId =
   | 'soft-dried'
@@ -32,6 +32,8 @@ export interface ProductItem {
   fullDescription: LocalizedText;
   image: string;
   imageAlt: LocalizedText;
+  imageFit?: ImageFitMode;
+  imagePosition?: string;
   gallery: string[];
   highlights: LocalizedText[];
   specs: ProductSpecs;

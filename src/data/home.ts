@@ -1,4 +1,4 @@
-import type { LocalizedText } from '@/types/i18n';
+import type { ImageFitMode, LocalizedText } from '@/types/i18n';
 
 export interface TrustHighlight {
   value: LocalizedText;
@@ -38,6 +38,10 @@ export interface HeroSlide {
   id: string;
   image: string;
   imageAlt: LocalizedText;
+  secondaryImage?: string;
+  secondaryImageAlt?: LocalizedText;
+  imageFit?: ImageFitMode;
+  imagePosition?: string;
   tag: LocalizedText;
   title: LocalizedText;
   subtitle: LocalizedText;
@@ -48,11 +52,17 @@ export interface HeroSlide {
 export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'golden-mango',
-    image: '/images/01_Xoai_say_deo_5_duong/fx03_01-hero-golden-mango.webp',
+    image: '/images/01_Xoai_say_deo_5_duong/site_dried-mango.webp',
     imageAlt: {
       en: 'Golden soft-dried An Giang mango slices ready for domestic retail and export',
       vi: 'Xoài sấy dẻo An Giang vàng tự nhiên phục vụ thị trường trong nước và xuất khẩu',
     },
+    secondaryImage: '/images/01_Xoai_say_deo_5_duong/fx03_01-hero-golden-mango.webp',
+    secondaryImageAlt: {
+      en: 'Close-up of naturally golden soft-dried mango slices',
+      vi: 'Cận cảnh lát xoài sấy dẻo vàng óng tự nhiên',
+    },
+    imageFit: 'contain',
     tag: {
       en: 'An Giang Specialty • Domestic & Export',
       vi: 'Đặc Sản An Giang • Nội Địa & Xuất Khẩu',
@@ -78,6 +88,12 @@ export const HERO_SLIDES: HeroSlide[] = [
       en: 'Clean grading and packing line inside Phuc Loc An Giang cold-drying facility',
       vi: 'Dây chuyền phân loại và đóng gói sạch tại nhà máy sấy lạnh Phúc Lộc An Giang',
     },
+    secondaryImage: '/images/drying-corridor-01.webp',
+    secondaryImageAlt: {
+      en: 'Closed-loop cold-drying chambers corridor inside Phuc Loc An Giang factory',
+      vi: 'Hành lang hệ thống buồng sấy lạnh khép kín tại nhà máy Phúc Lộc An Giang',
+    },
+    imageFit: 'contain',
     tag: {
       en: 'ISO 22000:2018 • HACCP Certified',
       vi: 'Chuẩn ISO 22000:2018 • HACCP',
@@ -98,11 +114,17 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'wholesale-export',
-    image: '/images/export-warehouse-cartons.webp',
+    image: '/images/02_Xoai_say_khong_duong/1001165317.webp',
     imageAlt: {
+      en: '100% pure unsweetened soft-dried mango produced at Phuc Loc An Giang',
+      vi: 'Xoài sấy dẻo không đường nguyên chất sản xuất tại Phúc Lộc An Giang',
+    },
+    secondaryImage: '/images/export-warehouse-cartons.webp',
+    secondaryImageAlt: {
       en: 'Palletized bulk cartons of dried mango inside Phuc Loc An Giang warehouse',
       vi: 'Kho thành phẩm thùng sỉ xoài sấy xếp pallet tại nhà máy Phúc Lộc An Giang',
     },
+    imageFit: 'contain',
     tag: {
       en: 'Retail Pouches • 5kg–10kg Cartons • OEM',
       vi: 'Túi Bán Lẻ • Thùng Sỉ 5kg–10kg • OEM',

@@ -1,4 +1,4 @@
-import type { LocalizedText } from '@/types/i18n';
+import type { ImageFitMode, LocalizedText } from '@/types/i18n';
 
 export type GalleryMediaTab = 'photos' | 'videos';
 export type PhotoCategoryId = 'all' | 'intake' | 'drying' | 'packing' | 'products';
@@ -15,6 +15,8 @@ export interface GalleryPhotoItem {
   title: LocalizedText;
   caption: LocalizedText;
   objectPosition?: 'top' | 'center';
+  imageFit?: ImageFitMode;
+  imagePosition?: string;
 }
 
 export interface GalleryVideoItem {

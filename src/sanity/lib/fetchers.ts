@@ -22,9 +22,10 @@ import {
   type PolicyDocument,
   type PolicySlug,
 } from '@/data/policies';
-import type { LocalizedRichText, LocalizedText } from '@/types/i18n';
+import type { HeroSlide } from '@/data/home';
+import type { ImageFitMode, LocalizedRichText, LocalizedText } from '@/types/i18n';
 import { safeFetch } from './client';
-import { urlForImage } from './image';
+import { extractHotspotPosition, urlForImage } from './image';
 import {
   GALLERY_ITEMS_QUERY,
   POLICY_BY_KEY_QUERY,
@@ -32,6 +33,7 @@ import {
   POSTS_QUERY,
   PRODUCT_BY_SLUG_QUERY,
   PRODUCTS_QUERY,
+  SITE_MEDIA_QUERY,
 } from './queries';
 
 interface RawLocalized {
@@ -42,6 +44,7 @@ interface RawLocalized {
 interface RawSanityImage {
   alt?: RawLocalized | string | null;
   asset?: unknown;
+  hotspot?: { x?: number; y?: number } | null;
 }
 
 interface RawProduct {
@@ -52,6 +55,7 @@ interface RawProduct {
   shortDescription?: RawLocalized;
   fullDescription?: RawLocalized;
   mainImage?: RawSanityImage;
+  imageFit?: ImageFitMode;
   gallery?: RawSanityImage[] | null;
   highlights?: RawLocalized[] | null;
   specs?: {
@@ -79,6 +83,7 @@ interface RawPost {
   title?: RawLocalized;
   excerpt?: RawLocalized;
   coverImage?: RawSanityImage;
+  imageFit?: ImageFitMode;
   keyTakeaways?: RawLocalized[] | null;
   body?: {
     en?: PortableTextBlock[] | null;
@@ -93,6 +98,7 @@ interface RawGalleryItem {
   photoCategory?: Exclude<PhotoCategoryId, 'all'>;
   image?: SanityImageSource;
   objectPosition?: 'top' | 'center';
+  imageFit?: ImageFitMode;
   caption?: RawLocalized;
   youtubeUrl?: string | null;
   videoPoster?: SanityImageSource;
@@ -111,6 +117,54 @@ interface RawPolicy {
     en?: PortableTextBlock[] | null;
     vi?: PortableTextBlock[] | null;
   } | null;
+}
+
+export interface SiteAboutPhoto {
+  src: string;
+  alt: LocalizedText;
+  imageFit: ImageFitMode;
+  imagePosition?: string;
+}
+
+export interface SiteFactoryTile {
+  id: string;
+  image: string;
+  imageAlt: LocalizedText;
+  caption: LocalizedText;
+  imageFit: ImageFitMode;
+  imagePosition?: string;
+}
+
+export interface SiteMediaData {
+  heroSlides?: HeroSlide[];
+  aboutPhotos?: SiteAboutPhoto[];
+  factoryTiles?: SiteFactoryTile[];
+}
+
+interface RawSiteMedia {
+  heroSlides?: Array<{
+    _key?: string;
+    tag?: RawLocalized;
+    title?: RawLocalized;
+    subtitle?: RawLocalized;
+    primaryHref?: string | null;
+    primaryLabel?: RawLocalized;
+    mainImage?: RawSanityImage;
+    secondaryImage?: RawSanityImage;
+    imageFit?: ImageFitMode;
+  }> | null;
+  homeAboutPhotos?: Array<{
+    _key?: string;
+    image?: RawSanityImage;
+    alt?: RawLocalized;
+    imageFit?: ImageFitMode;
+  }> | null;
+  homeFactoryTiles?: Array<{
+    _key?: string;
+    image?: RawSanityImage;
+    caption?: RawLocalized;
+    imageFit?: ImageFitMode;
+  }> | null;
 }
 
 function toLocalized(
@@ -190,6 +244,8 @@ function mapRawProduct(raw: RawProduct): ProductItem | null {
     fullDescription,
     image: mainUrl,
     imageAlt: toLocalized(rawAlt, name),
+    imageFit: raw.imageFit || 'contain',
+    imagePosition: extractHotspotPosition(raw.mainImage),
     gallery: galleryUrls.length > 0 ? [mainUrl, ...galleryUrls] : [mainUrl],
     highlights: (raw.highlights ?? [])
       .map((item) => toLocalized(item))
@@ -256,6 +312,8 @@ function mapRawPost(raw: RawPost): NewsArticle | null {
     excerpt: toLocalized(raw.excerpt),
     coverImage: coverUrl,
     coverAlt: toLocalized(rawAlt, title),
+    imageFit: raw.imageFit || 'contain',
+    imagePosition: extractHotspotPosition(raw.coverImage),
     keyTakeaways: (raw.keyTakeaways ?? [])
       .map((item) => toLocalized(item))
       .filter((item) => Boolean(item.en || item.vi)),
@@ -373,6 +431,8 @@ export async function getGalleryMedia(): Promise<{
         category: item.photoCategory || 'products',
         src: imageUrl,
         objectPosition: item.objectPosition || 'center',
+        imageFit: item.imageFit || 'contain',
+        imagePosition: extractHotspotPosition(item.image),
         title: toLocalized(item.title, {
           en: 'Factory Photo',
           vi: 'Hình Ảnh Nhà Máy',
@@ -411,5 +471,102 @@ export async function getPolicyBySlugFromCms(
     lastUpdated: raw.lastUpdated || fallback.lastUpdated,
     sections: fallback.sections,
     body: richBody,
+  };
+}
+
+export async function getSiteMedia(): Promise<SiteMediaData> {
+  const raw = await safeFetch<RawSiteMedia | null>(SITE_MEDIA_QUERY);
+  if (!raw) return {};
+
+  const heroSlides: HeroSlide[] = (raw.heroSlides ?? [])
+    .map((slide, idx) => {
+      const mainUrl = urlForImage(slide.mainImage as SanityImageSource, 1400);
+      if (!mainUrl) return null;
+
+      const secondaryUrl = urlForImage(
+        slide.secondaryImage as SanityImageSource,
+        1000,
+      );
+      const title = toLocalized(slide.title, {
+        en: 'Phuc Loc An Giang',
+        vi: 'Phúc Lộc An Giang',
+      });
+      const mainAltRaw =
+        slide.mainImage && typeof slide.mainImage.alt === 'object'
+          ? slide.mainImage.alt
+          : undefined;
+      const secondaryAltRaw =
+        slide.secondaryImage && typeof slide.secondaryImage.alt === 'object'
+          ? slide.secondaryImage.alt
+          : undefined;
+
+      const mappedSlide: HeroSlide = {
+        id: slide._key || `cms-slide-${idx}`,
+        image: mainUrl,
+        imageAlt: toLocalized(mainAltRaw, title),
+        secondaryImage: secondaryUrl ?? undefined,
+        secondaryImageAlt: secondaryUrl
+          ? toLocalized(secondaryAltRaw, title)
+          : undefined,
+        imageFit: slide.imageFit || 'contain',
+        imagePosition: extractHotspotPosition(slide.mainImage),
+        tag: toLocalized(slide.tag, {
+          en: 'An Giang • Vietnam',
+          vi: 'An Giang • Việt Nam',
+        }),
+        title,
+        subtitle: toLocalized(slide.subtitle),
+        primaryHref: slide.primaryHref?.trim() || '/products',
+        primaryLabel: toLocalized(slide.primaryLabel, {
+          en: 'Explore Products',
+          vi: 'Xem Sản Phẩm',
+        }),
+      };
+
+      return mappedSlide;
+    })
+    .filter((item): item is HeroSlide => item !== null);
+
+  const aboutPhotos: SiteAboutPhoto[] = (raw.homeAboutPhotos ?? [])
+    .map((photo) => {
+      const src = urlForImage(photo.image as SanityImageSource, 1200);
+      if (!src) return null;
+      const item: SiteAboutPhoto = {
+        src,
+        alt: toLocalized(photo.alt, {
+          en: 'Phuc Loc An Giang Dried Fruit Facility',
+          vi: 'Cơ sở chế biến trái cây sấy Phúc Lộc An Giang',
+        }),
+        imageFit: photo.imageFit || 'contain',
+        imagePosition: extractHotspotPosition(photo.image),
+      };
+      return item;
+    })
+    .filter((item): item is SiteAboutPhoto => item !== null);
+
+  const factoryTiles: SiteFactoryTile[] = (raw.homeFactoryTiles ?? [])
+    .map((tile, idx) => {
+      const src = urlForImage(tile.image as SanityImageSource, 1200);
+      if (!src) return null;
+      const caption = toLocalized(tile.caption, {
+        en: 'Factory Process',
+        vi: 'Quy Trình Nhà Máy',
+      });
+      const item: SiteFactoryTile = {
+        id: tile._key || `cms-factory-${idx}`,
+        image: src,
+        imageAlt: caption,
+        caption,
+        imageFit: tile.imageFit || 'contain',
+        imagePosition: extractHotspotPosition(tile.image),
+      };
+      return item;
+    })
+    .filter((item): item is SiteFactoryTile => item !== null);
+
+  return {
+    heroSlides: heroSlides.length > 0 ? heroSlides : undefined,
+    aboutPhotos: aboutPhotos.length > 0 ? aboutPhotos : undefined,
+    factoryTiles: factoryTiles.length > 0 ? factoryTiles : undefined,
   };
 }

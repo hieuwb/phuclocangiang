@@ -72,6 +72,19 @@ export const postType = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({
+      name: 'imageFit',
+      title: 'Cách hiển thị ảnh bìa trong khung website',
+      type: 'string',
+      options: {
+        layout: 'radio',
+        list: [
+          { title: 'Hiển thị trọn ảnh (Không cắt)', value: 'contain' },
+          { title: 'Phủ kín khung theo vùng cắt / tâm điểm (Hotspot)', value: 'cover' },
+        ],
+      },
+      initialValue: 'contain',
+    }),
+    defineField({
       name: 'excerpt',
       title: 'Tóm tắt ngắn (VI / EN)',
       type: 'localizedText',

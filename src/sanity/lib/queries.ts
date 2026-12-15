@@ -7,6 +7,7 @@ export const PRODUCTS_QUERY = `
     shortDescription,
     fullDescription,
     mainImage,
+    imageFit,
     gallery,
     highlights,
     specs,
@@ -26,6 +27,7 @@ export const PRODUCT_BY_SLUG_QUERY = `
     shortDescription,
     fullDescription,
     mainImage,
+    imageFit,
     gallery,
     highlights,
     specs,
@@ -46,6 +48,7 @@ export const POSTS_QUERY = `
     title,
     excerpt,
     coverImage,
+    imageFit,
     keyTakeaways,
     body
   }
@@ -61,6 +64,7 @@ export const POST_BY_SLUG_QUERY = `
     title,
     excerpt,
     coverImage,
+    imageFit,
     keyTakeaways,
     body
   }
@@ -74,6 +78,7 @@ export const GALLERY_ITEMS_QUERY = `
     photoCategory,
     image,
     objectPosition,
+    imageFit,
     caption,
     youtubeUrl,
     videoPoster,
@@ -91,5 +96,13 @@ export const POLICY_BY_KEY_QUERY = `
     subtitle,
     lastUpdated,
     body
+  }
+`;
+
+export const SITE_MEDIA_QUERY = `
+  *[_type == "siteMedia" && _id == "site-media"][0] {
+    heroSlides,
+    homeAboutPhotos,
+    homeFactoryTiles
   }
 `;

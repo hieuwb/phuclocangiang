@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle2, Clock } from 'lucide-react';
 import { NEWS_PAGE_CONTENT, type NewsArticle } from '@/data/news';
@@ -9,6 +8,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { RichText } from '@/components/ui/RichText';
+import { FramedImage } from '@/components/ui/FramedImage';
 
 interface NewsDetailClientProps {
   article: NewsArticle;
@@ -84,14 +84,14 @@ export function NewsDetailClient({
         <Container className="max-w-4xl space-y-8">
           <ScrollReveal>
             <div className="overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7]">
-              <div className="relative aspect-[16/9] w-full">
-                <Image
+              <div className="relative aspect-[4/3] w-full bg-[#F8FAF7]">
+                <FramedImage
                   src={article.coverImage}
                   alt={t(article.coverAlt)}
-                  fill
+                  fit={article.imageFit ?? 'contain'}
+                  objectPosition={article.imagePosition}
                   priority
                   sizes="(max-width: 1024px) 100vw, 896px"
-                  className="object-cover"
                 />
               </div>
               <div className="border-t border-[#E2EAE3] bg-[#FFFFFF] px-4 py-2.5 text-xs font-medium text-[#485C50]">
@@ -206,14 +206,15 @@ export function NewsDetailClient({
                   <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]">
                     <Link
                       href={`/news/${item.slug}`}
-                      className="relative aspect-[16/10] w-full overflow-hidden bg-[#F8FAF7]"
+                      className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
                     >
-                      <Image
+                      <FramedImage
                         src={item.coverImage}
                         alt={t(item.coverAlt)}
-                        fill
+                        fit={item.imageFit ?? 'contain'}
+                        objectPosition={item.imagePosition}
                         sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                        className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                       />
                     </Link>
                     <div className="flex flex-1 flex-col justify-between p-5">
