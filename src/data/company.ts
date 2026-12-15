@@ -54,43 +54,43 @@ export const COMPANY_INFO = {
     vi: 'An Giang, Việt Nam',
     en: 'An Giang, Vietnam',
   } satisfies LocalizedText,
-  // TODO: Update email, phone numbers, WhatsApp numbers, and domain after purchasing your official domain & business lines.
+  // TODO: Update email and domain after purchasing your official business domain.
   contact: {
     email: 'sales@phuclocangiang.com',
     hotlines: [
       {
         label: { en: 'Hotline 1', vi: 'SĐT 1' },
-        display: '+84 900 000 001',
-        href: 'tel:+84900000001',
+        display: '0378 763 462',
+        href: 'tel:+84378763462',
       },
       {
         label: { en: 'Hotline 2', vi: 'SĐT 2' },
-        display: '+84 900 000 002',
-        href: 'tel:+84900000002',
+        display: '0397 132 572',
+        href: 'tel:+84397132572',
       },
     ] satisfies ContactNumber[],
     whatsapps: [
       {
         label: { en: 'WhatsApp 1', vi: 'WhatsApp 1' },
-        display: '+84 900 000 001',
-        href: 'https://wa.me/84900000001',
+        display: '0378 763 462',
+        href: 'https://wa.me/84378763462',
       },
       {
         label: { en: 'WhatsApp 2', vi: 'WhatsApp 2' },
-        display: '+84 900 000 002',
-        href: 'https://wa.me/84900000002',
+        display: '0397 132 572',
+        href: 'https://wa.me/84397132572',
       },
     ] satisfies ContactNumber[],
     zalos: [
       {
         label: { en: 'Zalo 1', vi: 'Zalo 1' },
-        display: '+84 900 000 001',
-        href: 'https://zalo.me/84900000001',
+        display: '0378 763 462',
+        href: 'https://zalo.me/0378763462',
       },
       {
         label: { en: 'Zalo 2', vi: 'Zalo 2' },
-        display: '+84 900 000 002',
-        href: 'https://zalo.me/84900000002',
+        display: '0397 132 572',
+        href: 'https://zalo.me/0397132572',
       },
     ] satisfies ContactNumber[],
     website: 'https://phuclocangiang.com',

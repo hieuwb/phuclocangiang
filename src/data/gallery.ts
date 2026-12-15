@@ -340,7 +340,7 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
   {
     id: 'product-5-percent-sugar-mango',
     category: 'products',
-    src: '/images/01_Xoai_say_deo_5_duong/site_dried-mango.webp',
+    src: '/images/01_Xoai_say_deo_5_duong/fx03_01-hero-golden-mango.webp',
     title: {
       en: 'Soft-Dried Mango — 5% Sugar (Traditional)',
       vi: 'Xoài Sấy Dẻo 5% Đường — Vị Truyền Thống',

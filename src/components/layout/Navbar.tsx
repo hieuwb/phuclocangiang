@@ -132,7 +132,7 @@ export function Navbar() {
               alt={t(COMPANY_INFO.brandFull)}
               width={48}
               height={48}
-              className="h-11 w-11 shrink-0 sm:h-12 sm:w-12"
+              className="h-11 w-11 shrink-0 object-contain sm:h-12 sm:w-12"
               priority
               unoptimized
             />

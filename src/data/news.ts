@@ -204,10 +204,10 @@ export const NEWS_ARTICLES: NewsArticle[] = [
       en: 'A practical comparison for retail brand owners, wholesalers, and bakery buyers deciding between ready-to-sell pouches, OEM private label packs, and bulk export cartons.',
       vi: 'So sánh thực tế dành cho chuỗi bán lẻ, thương hiệu nhãn riêng OEM và xưởng chế biến khi chọn giữa túi zipper bán lẻ hoặc thùng carton lót PE 5kg–10kg.',
     },
-    coverImage: '/images/mango-sorting-packing-room-concept.webp',
+    coverImage: '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
     coverAlt: {
-      en: 'Packaged dried mango pouches and export cartons inside clean packing room',
-      vi: 'Túi xoài sấy thành phẩm và thùng hàng trong phòng đóng gói sạch',
+      en: 'Retail zipper pouches filled with golden dried mango slices and sealed shipping cartons',
+      vi: 'Túi zipper bán lẻ đóng gói xoài sấy dẻo và thùng carton thành phẩm',
     },
     keyTakeaways: [
       {

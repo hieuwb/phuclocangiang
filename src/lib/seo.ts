@@ -8,7 +8,7 @@ export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || COMPANY_INFO.contact.website
 ).replace(/\/$/, '');
 
-export const DEFAULT_OG_IMAGE = '/images/mango-sorting-packing-room-concept.webp';
+export const DEFAULT_OG_IMAGE = '/images/01_Xoai_say_deo_5_duong/fx03_01-hero-golden-mango.webp';
 
 const BASE_KEYWORDS = [
   'Phuc Loc An Giang',

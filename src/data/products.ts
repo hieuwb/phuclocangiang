@@ -110,17 +110,17 @@ export const PRODUCTS: ProductItem[] = [
       en: 'Crafted from hand-selected An Giang mangoes harvested at optimal ripeness, our 5% Sugar Soft-Dried Mango undergoes precision cold dehydration across insulated drying chambers. Controlled airflow preserves bright golden color, supple chewiness, and authentic tropical aroma with zero artificial coloring.',
       vi: 'Chế biến từ những trái xoài An Giang tuyển chọn đúng độ chín, Xoài Sấy Dẻo Vị Truyền Thống (5% Đường) được sấy lạnh kiểm soát nhiệt độ và luồng gió trong buồng sấy cách nhiệt khép kín. Quy trình giữ trọn màu vàng tự nhiên, độ dẻo mềm dễ ăn và hương thơm đặc trưng mà không dùng phẩm màu nhân tạo.',
     },
-    image: '/images/01_Xoai_say_deo_5_duong/site_dried-mango.webp',
+    image: '/images/01_Xoai_say_deo_5_duong/khac_00_1793629739214_8617108833.webp',
     imageAlt: {
       en: 'Golden 5% sugar soft-dried mango cheek slices from Phuc Loc An Giang',
       vi: 'Lát xoài sấy dẻo 5% đường vàng óng tự nhiên tại Phúc Lộc An Giang',
     },
     gallery: [
-      '/images/01_Xoai_say_deo_5_duong/site_dried-mango.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_00_1793629739214_8617108833.webp',
       '/images/01_Xoai_say_deo_5_duong/fx03_01-hero-golden-mango.webp',
       '/images/01_Xoai_say_deo_5_duong/site_dried-mango-closeup.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_24_1793801504549_8617108833.webp',
+      '/images/01_Xoai_say_deo_5_duong/khac_19_1793693547294_8617108833.webp',
     ],
     highlights: [
       {
@@ -216,7 +216,7 @@ export const PRODUCTS: ProductItem[] = [
       '/images/02_Xoai_say_khong_duong/xoai-say-khong-duong_2026-12-01.webp',
       '/images/01_Xoai_say_deo_5_duong/album_photo_54.webp',
       '/images/orchard-mango-fresh-cut.webp',
-      '/images/mango-tray-staging-concept.webp',
+      '/images/dried-mango-sorting.webp',
     ],
     highlights: [
       {
@@ -307,7 +307,7 @@ export const PRODUCTS: ProductItem[] = [
       '/images/03_Xoai_say_muoi_ot/xoai-say-muoi-ot_2026-12-01.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_32_t_i_xu_ng.webp',
       '/images/orchard-mango-cluster.webp',
-      '/images/mango-sorting-packing-room-concept.webp',
+      '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
     ],
     highlights: [
       {
@@ -394,14 +394,14 @@ export const PRODUCTS: ProductItem[] = [
       en: 'Launch or expand your dried fruit brand directly from our An Giang packing line. We handle end-to-end production—from mango formulation (Low Sugar, No Added Sugar, or Chili Salt) to pouch sealing, date coding, carton labeling, and export documentation. Ideal for supermarket private labels, specialty food brands, and regional distributors.',
       vi: 'Phát triển thương hiệu trái cây sấy riêng trực tiếp từ dây chuyền đóng gói tại An Giang của chúng tôi. Nhà máy đảm nhận trọn quy trình từ công thức xoài (Ít Đường, Không Đường hoặc Muối Ớt) đến hàn miệng túi, in hạn sử dụng, dán nhãn thùng và hồ sơ xuất khẩu. Giải pháp tối ưu cho nhãn hàng riêng siêu thị, thương hiệu đặc sản và nhà phân phối khu vực.',
     },
-    image: '/images/mango-sorting-packing-room-concept.webp',
+    image: '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
     imageAlt: {
-      en: 'Hygienic retail packing line at Phuc Loc An Giang preparing private-label pouches',
-      vi: 'Phòng đóng gói sạch sẽ tại Phúc Lộc An Giang chuẩn bị các lô túi nhãn riêng OEM',
+      en: 'Stand-up zipper pouches filled with golden soft-dried mango alongside export master cartons',
+      vi: 'Túi zipper đứng đóng gói xoài sấy dẻo vàng tự nhiên cùng thùng carton xuất khẩu',
     },
     gallery: [
-      '/images/mango-sorting-packing-room-concept.webp',
-      '/images/01_Xoai_say_deo_5_duong/site_dried-mango.webp',
+      '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
+      '/images/01_Xoai_say_deo_5_duong/khac_01_1793629745883_8617108833.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_00_1793629739214_8617108833.webp',
       '/images/export-warehouse-cartons.webp',
     ],
@@ -586,7 +586,7 @@ export const PRODUCTS: ProductItem[] = [
       '/images/01_Xoai_say_deo_5_duong/site_dried-mango-closeup.webp',
       '/images/01_Xoai_say_deo_5_duong/2711_12_1795748289123_33.webp',
       '/images/01_Xoai_say_deo_5_duong/album_photo_54.webp',
-      '/images/drying-room-interior-concept.webp',
+      '/images/01_Xoai_say_deo_5_duong/khac_19_1793693547294_8617108833.webp',
     ],
     highlights: [
       {

@@ -39,7 +39,7 @@ export function Footer() {
                 alt={t(COMPANY_INFO.brandFull)}
                 width={52}
                 height={52}
-                className="h-13 w-13 shrink-0"
+                className="h-13 w-13 shrink-0 object-contain"
                 unoptimized
               />
               <div>
