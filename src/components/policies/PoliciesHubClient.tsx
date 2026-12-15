@@ -60,20 +60,20 @@ export function PoliciesHubClient({ policies }: PoliciesHubClientProps) {
   };
 
   return (
-    <div className="bg-[#FFFFFF] text-[#14261B]">
+    <div className="bg-[#FFFFFF] text-[#0E1B33]">
       {/* Header */}
-      <section className="border-b border-[#E2EAE3] bg-[#F8FAF7] pt-8 pb-12 sm:pt-10 sm:pb-14">
+      <section className="border-b border-[#DCE3EE] bg-[#F5F7FB] pt-8 pb-12 sm:pt-10 sm:pb-14">
         <Container>
           <ScrollReveal>
             <nav
               aria-label="Breadcrumb"
-              className="mb-8 flex items-center gap-2 text-xs font-semibold text-[#485C50]"
+              className="mb-8 flex items-center gap-2 text-xs font-semibold text-[#475569]"
             >
-              <Link href="/" className="hover:text-[#1B4D2E] hover:underline">
+              <Link href="/" className="hover:text-[#0B214B] hover:underline">
                 {t(POLICY_UI_CONTENT.breadcrumbHome)}
               </Link>
               <span aria-hidden="true">/</span>
-              <span className="font-bold text-[#1B4D2E]">
+              <span className="font-bold text-[#0B214B]">
                 {t(POLICY_UI_CONTENT.breadcrumbSection)}
               </span>
             </nav>
@@ -97,29 +97,29 @@ export function PoliciesHubClient({ policies }: PoliciesHubClientProps) {
                 <ScrollReveal key={policy.slug} delay={idx * 80}>
                   <Link
                     href={`/policies/${policy.slug}`}
-                    className="group flex h-full flex-col justify-between rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)] sm:p-8"
+                    className="group flex h-full flex-col justify-between rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(11,33,75,0.16)] sm:p-8"
                   >
                     <div>
                       <div className="flex items-start justify-between gap-4">
-                        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#E2EAE3] bg-[#F8FAF7] text-[#1B4D2E] transition-colors group-hover:bg-[#1B4D2E] group-hover:text-[#F4A922]">
+                        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] text-[#0B214B] transition-colors group-hover:bg-[#0B214B] group-hover:text-[#F4AF12]">
                           <Icon className="h-6 w-6" aria-hidden="true" />
                         </div>
-                        <span className="rounded-full border border-[#E2EAE3] bg-[#F8FAF7] px-3 py-1 text-[11px] font-bold text-[#485C50]">
+                        <span className="rounded-full border border-[#DCE3EE] bg-[#F5F7FB] px-3 py-1 text-[11px] font-bold text-[#475569]">
                           {locale === 'vi' ? 'Cập nhật: ' : 'Updated: '}
                           {policy.lastUpdated}
                         </span>
                       </div>
 
-                      <h2 className="mt-5 text-xl font-extrabold text-[#1B4D2E] group-hover:underline">
+                      <h2 className="mt-5 text-xl font-extrabold text-[#0B214B] group-hover:underline">
                         {t(policy.title)}
                       </h2>
 
-                      <p className="mt-2.5 text-sm leading-relaxed text-[#485C50]">
+                      <p className="mt-2.5 text-sm leading-relaxed text-[#475569]">
                         {t(policy.subtitle)}
                       </p>
                     </div>
 
-                    <div className="mt-6 flex items-center gap-2 border-t border-[#E2EAE3] pt-4 text-sm font-bold text-[#1B4D2E] group-hover:text-[#9E7B2F]">
+                    <div className="mt-6 flex items-center gap-2 border-t border-[#DCE3EE] pt-4 text-sm font-bold text-[#0B214B] group-hover:text-[#9E7B2F]">
                       <span>{t(hubCopy.readMore)}</span>
                       <ArrowRight
                         className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
@@ -135,10 +135,10 @@ export function PoliciesHubClient({ policies }: PoliciesHubClientProps) {
       </section>
 
       {/* Direct Support Banner */}
-      <section className="border-t border-[#E2EAE3] bg-[#F8FAF7] py-12 lg:py-16">
+      <section className="border-t border-[#DCE3EE] bg-[#F5F7FB] py-12 lg:py-16">
         <Container>
           <ScrollReveal>
-            <div className="rounded-2xl bg-[#1B4D2E] p-7 text-white sm:p-10">
+            <div className="rounded-2xl bg-[#0B214B] p-7 text-white sm:p-10">
               <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-7">
                   <h2 className="text-2xl font-extrabold text-white sm:text-3xl">
@@ -150,7 +150,7 @@ export function PoliciesHubClient({ policies }: PoliciesHubClientProps) {
                   <div className="mt-6">
                     <Link
                       href="/contact"
-                      className="group inline-flex items-center gap-2 rounded-lg bg-[#F4A922] px-6 py-3.5 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md"
+                      className="group inline-flex items-center gap-2 rounded-lg bg-[#F4AF12] px-6 py-3.5 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
                     >
                       <span>{t(hubCopy.supportCta)}</span>
                       <ArrowRight
@@ -163,20 +163,20 @@ export function PoliciesHubClient({ policies }: PoliciesHubClientProps) {
 
                 <div className="space-y-3 rounded-xl border border-white/15 bg-white/5 p-6 text-sm text-white/95 lg:col-span-5">
                   <div className="flex items-center gap-2.5">
-                    <Mail className="h-4 w-4 shrink-0 text-[#F4A922]" aria-hidden="true" />
+                    <Mail className="h-4 w-4 shrink-0 text-[#F4AF12]" aria-hidden="true" />
                     <a
                       href={`mailto:${COMPANY_INFO.contact.email}`}
-                      className="font-semibold hover:text-[#F4A922] hover:underline"
+                      className="font-semibold hover:text-[#F4AF12] hover:underline"
                     >
                       {COMPANY_INFO.contact.email}
                     </a>
                   </div>
                   {COMPANY_INFO.contact.hotlines.map((phone) => (
                     <div key={phone.href} className="flex items-center gap-2.5">
-                      <Phone className="h-4 w-4 shrink-0 text-[#F4A922]" aria-hidden="true" />
+                      <Phone className="h-4 w-4 shrink-0 text-[#F4AF12]" aria-hidden="true" />
                       <a
                         href={phone.href}
-                        className="font-semibold hover:text-[#F4A922] hover:underline"
+                        className="font-semibold hover:text-[#F4AF12] hover:underline"
                       >
                         {t(phone.label)}: {phone.display}
                       </a>
@@ -185,14 +185,14 @@ export function PoliciesHubClient({ policies }: PoliciesHubClientProps) {
                   {COMPANY_INFO.contact.whatsapps.map((wa) => (
                     <div key={wa.href} className="flex items-center gap-2.5">
                       <MessageCircle
-                        className="h-4 w-4 shrink-0 text-[#F4A922]"
+                        className="h-4 w-4 shrink-0 text-[#F4AF12]"
                         aria-hidden="true"
                       />
                       <a
                         href={wa.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-semibold hover:text-[#F4A922] hover:underline"
+                        className="font-semibold hover:text-[#F4AF12] hover:underline"
                       >
                         {t(wa.label)}: {wa.display}
                       </a>
@@ -201,14 +201,14 @@ export function PoliciesHubClient({ policies }: PoliciesHubClientProps) {
                   {COMPANY_INFO.contact.zalos.map((zalo) => (
                     <div key={zalo.href} className="flex items-center gap-2.5">
                       <MessageSquare
-                        className="h-4 w-4 shrink-0 text-[#F4A922]"
+                        className="h-4 w-4 shrink-0 text-[#F4AF12]"
                         aria-hidden="true"
                       />
                       <a
                         href={zalo.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-semibold hover:text-[#F4A922] hover:underline"
+                        className="font-semibold hover:text-[#F4AF12] hover:underline"
                       >
                         {t(zalo.label)}: {zalo.display}
                       </a>

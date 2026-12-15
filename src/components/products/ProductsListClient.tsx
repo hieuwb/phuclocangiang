@@ -99,13 +99,13 @@ const CATALOG_COPY = {
 function renderTrustIcon(icon: string) {
   switch (icon) {
     case 'shield':
-      return <ShieldCheck className="h-5 w-5 text-[#1B4D2E]" aria-hidden="true" />;
+      return <ShieldCheck className="h-5 w-5 text-[#0B214B]" aria-hidden="true" />;
     case 'package':
-      return <Package className="h-5 w-5 text-[#1B4D2E]" aria-hidden="true" />;
+      return <Package className="h-5 w-5 text-[#0B214B]" aria-hidden="true" />;
     case 'award':
-      return <Award className="h-5 w-5 text-[#1B4D2E]" aria-hidden="true" />;
+      return <Award className="h-5 w-5 text-[#0B214B]" aria-hidden="true" />;
     default:
-      return <FileCheck2 className="h-5 w-5 text-[#1B4D2E]" aria-hidden="true" />;
+      return <FileCheck2 className="h-5 w-5 text-[#0B214B]" aria-hidden="true" />;
   }
 }
 
@@ -132,7 +132,7 @@ export function ProductsListClient({
   return (
     <div className="bg-[#FFFFFF]">
       {/* Page Hero */}
-      <section className="border-b border-[#E2EAE3] bg-[#F8FAF7] py-12 lg:py-16">
+      <section className="border-b border-[#DCE3EE] bg-[#F5F7FB] py-12 lg:py-16">
         <Container>
           <ScrollReveal>
             <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
@@ -145,7 +145,7 @@ export function ProductsListClient({
               <div className="shrink-0">
                 <Link
                   href="/contact#quote-form"
-                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-[#F4A922] px-6 py-3.5 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md"
+                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-[#F4AF12] px-6 py-3.5 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
                 >
                   <span>{t(CATALOG_COPY.oemBanner.cta)}</span>
                   <ArrowRight
@@ -161,15 +161,15 @@ export function ProductsListClient({
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {CATALOG_COPY.trustBar.map((item, idx) => (
               <ScrollReveal key={idx} delay={idx * 75}>
-                <div className="flex h-full items-start gap-3.5 rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A24B] hover:shadow-sm">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#E2EAE3] bg-[#F8FAF7]">
+                <div className="flex h-full items-start gap-3.5 rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A24B] hover:shadow-sm">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#DCE3EE] bg-[#F5F7FB]">
                     {renderTrustIcon(item.icon)}
                   </div>
                   <div>
-                    <p className="text-sm font-extrabold text-[#1B4D2E]">
+                    <p className="text-sm font-extrabold text-[#0B214B]">
                       {t(item.title)}
                     </p>
-                    <p className="mt-0.5 text-xs text-[#485C50]">{t(item.note)}</p>
+                    <p className="mt-0.5 text-xs text-[#475569]">{t(item.note)}</p>
                   </div>
                 </div>
               </ScrollReveal>
@@ -182,7 +182,7 @@ export function ProductsListClient({
       <section className="bg-[#FFFFFF] py-12 lg:py-16">
         <Container>
           {/* Category Filter Bar */}
-          <div className="flex flex-col gap-4 border-b border-[#E2EAE3] pb-6">
+          <div className="flex flex-col gap-4 border-b border-[#DCE3EE] pb-6">
             <div
               role="tablist"
               aria-label={locale === 'en' ? 'Product categories' : 'Nhóm sản phẩm'}
@@ -195,8 +195,8 @@ export function ProductsListClient({
                 onClick={() => setActiveCategory('all')}
                 className={`inline-flex items-center gap-2 rounded-lg border px-4 py-2 text-sm font-bold transition-colors cursor-pointer ${
                   activeCategory === 'all'
-                    ? 'border-[#1B4D2E] bg-[#1B4D2E] text-[#FFFFFF]'
-                    : 'border-[#E2EAE3] bg-[#F8FAF7] text-[#14261B] hover:border-[#C9A24B] hover:text-[#1B4D2E]'
+                    ? 'border-[#0B214B] bg-[#0B214B] text-[#FFFFFF]'
+                    : 'border-[#DCE3EE] bg-[#F5F7FB] text-[#0E1B33] hover:border-[#C9A24B] hover:text-[#0B214B]'
                 }`}
               >
                 <span>{t(CATALOG_COPY.allTab)}</span>
@@ -204,7 +204,7 @@ export function ProductsListClient({
                   className={`rounded-md px-1.5 py-0.5 text-xs ${
                     activeCategory === 'all'
                       ? 'bg-[#FFFFFF]/20 text-[#FFFFFF]'
-                      : 'bg-[#FFFFFF] text-[#485C50]'
+                      : 'bg-[#FFFFFF] text-[#475569]'
                   }`}
                 >
                   {products.length}
@@ -226,8 +226,8 @@ export function ProductsListClient({
                     onClick={() => setActiveCategory(category.id)}
                     className={`inline-flex items-center gap-2 rounded-lg border px-4 py-2 text-sm font-bold transition-colors cursor-pointer ${
                       isSelected
-                        ? 'border-[#1B4D2E] bg-[#1B4D2E] text-[#FFFFFF]'
-                        : 'border-[#E2EAE3] bg-[#F8FAF7] text-[#14261B] hover:border-[#C9A24B] hover:text-[#1B4D2E]'
+                        ? 'border-[#0B214B] bg-[#0B214B] text-[#FFFFFF]'
+                        : 'border-[#DCE3EE] bg-[#F5F7FB] text-[#0E1B33] hover:border-[#C9A24B] hover:text-[#0B214B]'
                     }`}
                   >
                     <span>{t(category.label)}</span>
@@ -235,7 +235,7 @@ export function ProductsListClient({
                       className={`rounded-md px-1.5 py-0.5 text-xs ${
                         isSelected
                           ? 'bg-[#FFFFFF]/20 text-[#FFFFFF]'
-                          : 'bg-[#FFFFFF] text-[#485C50]'
+                          : 'bg-[#FFFFFF] text-[#475569]'
                       }`}
                     >
                       {count}
@@ -246,7 +246,7 @@ export function ProductsListClient({
             </div>
 
             {activeCategoryMeta ? (
-              <p className="text-sm text-[#485C50]">
+              <p className="text-sm text-[#475569]">
                 {t(activeCategoryMeta.description)}
               </p>
             ) : null}
@@ -260,11 +260,11 @@ export function ProductsListClient({
             {filteredProducts.map((product) => (
               <article
                 key={product.slug}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(11,33,75,0.16)]"
               >
                 <Link
                   href={`/products/${product.slug}`}
-                  className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
+                  className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F5F7FB]"
                 >
                   <FramedImage
                     src={product.image}
@@ -278,11 +278,11 @@ export function ProductsListClient({
 
                 <div className="flex flex-1 flex-col p-6">
                   <div>
-                    <span className="inline-flex items-center rounded-md border border-[#E2EAE3] bg-[#F8FAF7] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
+                    <span className="inline-flex items-center rounded-md border border-[#DCE3EE] bg-[#F5F7FB] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
                       {t(product.categoryLabel)}
                     </span>
 
-                    <h2 className="mt-3 text-lg font-extrabold leading-snug text-[#1B4D2E]">
+                    <h2 className="mt-3 text-lg font-extrabold leading-snug text-[#0B214B]">
                       <Link
                         href={`/products/${product.slug}`}
                         className="transition-colors hover:text-[#9E7B2F]"
@@ -291,36 +291,36 @@ export function ProductsListClient({
                       </Link>
                     </h2>
 
-                    <p className="mt-2 text-sm leading-relaxed text-[#485C50]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#475569]">
                       {t(product.shortDescription)}
                     </p>
                   </div>
 
                   {/* Key Specs Preview: Moisture, Packaging, MOQ */}
-                  <dl className="mt-5 space-y-2.5 rounded-xl border border-[#E2EAE3] bg-[#F8FAF7] p-4 text-xs">
-                    <div className="flex items-start justify-between gap-3 border-b border-[#E2EAE3] pb-2">
-                      <dt className="shrink-0 font-bold uppercase tracking-wider text-[#485C50]">
+                  <dl className="mt-5 space-y-2.5 rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] p-4 text-xs">
+                    <div className="flex items-start justify-between gap-3 border-b border-[#DCE3EE] pb-2">
+                      <dt className="shrink-0 font-bold uppercase tracking-wider text-[#475569]">
                         {t(CATALOG_COPY.specLabels.moisture)}
                       </dt>
-                      <dd className="text-right font-bold text-[#14261B]">
+                      <dd className="text-right font-bold text-[#0E1B33]">
                         {t(product.specs.moisture)}
                       </dd>
                     </div>
 
-                    <div className="flex items-start justify-between gap-3 border-b border-[#E2EAE3] pb-2">
-                      <dt className="shrink-0 font-bold uppercase tracking-wider text-[#485C50]">
+                    <div className="flex items-start justify-between gap-3 border-b border-[#DCE3EE] pb-2">
+                      <dt className="shrink-0 font-bold uppercase tracking-wider text-[#475569]">
                         {t(CATALOG_COPY.specLabels.packaging)}
                       </dt>
-                      <dd className="text-right font-semibold text-[#14261B]">
+                      <dd className="text-right font-semibold text-[#0E1B33]">
                         {t(product.specs.packaging)}
                       </dd>
                     </div>
 
                     <div className="flex items-start justify-between gap-3">
-                      <dt className="shrink-0 font-bold uppercase tracking-wider text-[#485C50]">
+                      <dt className="shrink-0 font-bold uppercase tracking-wider text-[#475569]">
                         {t(CATALOG_COPY.specLabels.moq)}
                       </dt>
-                      <dd className="text-right font-bold text-[#1B4D2E]">
+                      <dd className="text-right font-bold text-[#0B214B]">
                         {t(product.specs.moq)}
                       </dd>
                     </div>
@@ -330,7 +330,7 @@ export function ProductsListClient({
                   <div className="mt-auto flex flex-wrap items-center gap-3 pt-5">
                     <Link
                       href={`/products/${product.slug}`}
-                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-[#1B4D2E] bg-[#FFFFFF] px-4 py-2.5 text-xs font-bold text-[#1B4D2E] transition-all duration-200 hover:bg-[#1B4D2E] hover:text-[#FFFFFF]"
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-[#0B214B] bg-[#FFFFFF] px-4 py-2.5 text-xs font-bold text-[#0B214B] transition-all duration-200 hover:bg-[#0B214B] hover:text-[#FFFFFF]"
                     >
                       <span>{t(CATALOG_COPY.actions.viewSpecs)}</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -338,7 +338,7 @@ export function ProductsListClient({
 
                     <Link
                       href={`/contact?product=${product.slug}#quote-form`}
-                      className="inline-flex flex-1 items-center justify-center rounded-lg bg-[#F4A922] px-4 py-2.5 text-xs font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-sm"
+                      className="inline-flex flex-1 items-center justify-center rounded-lg bg-[#F4AF12] px-4 py-2.5 text-xs font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-sm"
                     >
                       {t(CATALOG_COPY.actions.quickQuote)}
                     </Link>
@@ -351,26 +351,26 @@ export function ProductsListClient({
       </section>
 
       {/* Bottom Custom Order & Direct Supply Section */}
-      <section className="border-t border-[#E2EAE3] bg-[#F8FAF7] py-14 lg:py-16">
+      <section className="border-t border-[#DCE3EE] bg-[#F5F7FB] py-14 lg:py-16">
         <Container>
           <ScrollReveal>
-            <div className="rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] p-6 sm:p-10">
+            <div className="rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] p-6 sm:p-10">
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-8">
                 <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#9E7B2F]">
                   <span className="h-0.5 w-6 bg-[#C9A24B]" aria-hidden="true" />
                   <span>{t(CATALOG_COPY.oemBanner.eyebrow)}</span>
                 </div>
-                <h2 className="mt-2.5 text-2xl font-extrabold tracking-tight text-[#1B4D2E] sm:text-3xl">
+                <h2 className="mt-2.5 text-2xl font-extrabold tracking-tight text-[#0B214B] sm:text-3xl">
                   {t(CATALOG_COPY.oemBanner.title)}
                 </h2>
-                <p className="mt-3 text-sm leading-relaxed text-[#485C50] sm:text-base">
+                <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
                   {t(CATALOG_COPY.oemBanner.body)}
                 </p>
 
-                <ul className="mt-5 grid grid-cols-1 gap-2.5 text-sm text-[#14261B] sm:grid-cols-2">
+                <ul className="mt-5 grid grid-cols-1 gap-2.5 text-sm text-[#0E1B33] sm:grid-cols-2">
                   <li className="flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#1B4D2E]" aria-hidden="true" />
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#0B214B]" aria-hidden="true" />
                     <span>
                       {locale === 'en'
                         ? 'Retail Pouches: 100g – 500g zipper bags'
@@ -378,7 +378,7 @@ export function ProductsListClient({
                     </span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#1B4D2E]" aria-hidden="true" />
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#0B214B]" aria-hidden="true" />
                     <span>
                       {locale === 'en'
                         ? 'Bulk Cartons: 5kg / 10kg PE-lined or vacuum'
@@ -391,7 +391,7 @@ export function ProductsListClient({
               <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
                 <Link
                   href="/contact#quote-form"
-                  className="group inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#F4A922] px-6 py-3.5 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md lg:w-auto"
+                  className="group inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#F4AF12] px-6 py-3.5 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md lg:w-auto"
                 >
                   <span>{t(CATALOG_COPY.oemBanner.cta)}</span>
                   <ArrowRight
@@ -402,16 +402,16 @@ export function ProductsListClient({
 
                 <Link
                   href="/about"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#E2EAE3] bg-[#F8FAF7] px-6 py-3 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1B4D2E] lg:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#DCE3EE] bg-[#F5F7FB] px-6 py-3 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0B214B] lg:w-auto"
                 >
                   <span>{t(CATALOG_COPY.oemBanner.aboutLink)}</span>
                 </Link>
 
-                <p className="text-xs text-[#485C50] lg:text-right">
+                <p className="text-xs text-[#475569] lg:text-right">
                   {locale === 'en' ? 'Direct sales desk: ' : 'Phòng kinh doanh: '}
                   <a
                     href={`mailto:${COMPANY_INFO.contact.email}`}
-                    className="font-bold text-[#1B4D2E] hover:underline"
+                    className="font-bold text-[#0B214B] hover:underline"
                   >
                     {COMPANY_INFO.contact.email}
                   </a>

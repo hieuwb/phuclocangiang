@@ -74,7 +74,7 @@ export function HomeFactorySummary({ tiles }: HomeFactorySummaryProps) {
   const tileList = tiles && tiles.length > 0 ? tiles : DEFAULT_FACTORY_TILES;
 
   return (
-    <section className="border-t border-[#E2EAE3] bg-[#FFFFFF] py-14 lg:py-20">
+    <section className="border-t border-[#DCE3EE] bg-[#FFFFFF] py-14 lg:py-20">
       <Container>
         <ScrollReveal>
           <EditorialHeading
@@ -91,9 +91,9 @@ export function HomeFactorySummary({ tiles }: HomeFactorySummaryProps) {
             <ScrollReveal key={tile.id} delay={idx * 80}>
               <Link
                 href="/factory"
-                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_30px_-14px_rgba(27,77,46,0.2)]"
+                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_30px_-14px_rgba(11,33,75,0.2)]"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F7FB]">
                   <FramedImage
                     src={tile.image}
                     alt={t(tile.imageAlt)}
@@ -103,7 +103,7 @@ export function HomeFactorySummary({ tiles }: HomeFactorySummaryProps) {
                     className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </div>
-                <div className="border-t border-[#E2EAE3] bg-[#FFFFFF] px-4 py-3 text-center text-xs font-bold text-[#1B4D2E] sm:text-sm">
+                <div className="border-t border-[#DCE3EE] bg-[#FFFFFF] px-4 py-3 text-center text-xs font-bold text-[#0B214B] sm:text-sm">
                   {t(tile.caption)}
                 </div>
               </Link>
@@ -115,7 +115,7 @@ export function HomeFactorySummary({ tiles }: HomeFactorySummaryProps) {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-6">
             <Link
               href="/factory"
-              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
             >
               <span>
                 {t({
@@ -130,7 +130,7 @@ export function HomeFactorySummary({ tiles }: HomeFactorySummaryProps) {
             </Link>
             <Link
               href="/gallery"
-              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
             >
               <span>
                 {t({

@@ -28,10 +28,10 @@ export function CertificationLogoStrip({
               unoptimized
             />
             <div className="leading-tight">
-              <div className="text-xs font-extrabold text-[#1B4D2E]">
+              <div className="text-xs font-extrabold text-[#0B214B]">
                 {t(item.name)}
               </div>
-              <div className="text-[11px] font-medium text-[#485C50]">
+              <div className="text-[11px] font-medium text-[#475569]">
                 {t(item.sublabel)}
               </div>
             </div>
@@ -56,7 +56,7 @@ export function CertificationLogoStrip({
             className="h-16 w-16 shrink-0"
             unoptimized
           />
-          <div className="mt-3 text-xs font-extrabold text-[#1B4D2E]">
+          <div className="mt-3 text-xs font-extrabold text-[#0B214B]">
             {t(item.name)}
           </div>
           <div className="mt-0.5 text-[11px] font-medium text-[#9E7B2F]">

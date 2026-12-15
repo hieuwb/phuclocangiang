@@ -86,25 +86,25 @@ function buildInquiryHtml(data: Omit<ContactRequestPayload, 'websiteUrl'>): stri
   const tableRows = rows
     .map(
       ([label, val]) =>
-        `<tr><td style="padding:8px 12px;border:1px solid #E2EAE3;background:#F8FAF7;font-weight:700;color:#1B4D2E;width:190px;">${escapeHtml(
+        `<tr><td style="padding:8px 12px;border:1px solid #DCE3EE;background:#F5F7FB;font-weight:700;color:#0B214B;width:190px;">${escapeHtml(
           label,
-        )}</td><td style="padding:8px 12px;border:1px solid #E2EAE3;color:#14261B;">${escapeHtml(
+        )}</td><td style="padding:8px 12px;border:1px solid #DCE3EE;color:#0E1B33;">${escapeHtml(
           val,
         )}</td></tr>`,
     )
     .join('');
 
   return `
-    <div style="font-family:Arial,Helvetica,sans-serif;color:#14261B;max-width:640px;margin:0 auto;">
-      <div style="background:#1B4D2E;color:#FFFFFF;padding:18px 22px;border-radius:8px 8px 0 0;">
+    <div style="font-family:Arial,Helvetica,sans-serif;color:#0E1B33;max-width:640px;margin:0 auto;">
+      <div style="background:#0B214B;color:#FFFFFF;padding:18px 22px;border-radius:8px 8px 0 0;">
         <h2 style="margin:0;font-size:18px;">New Quote Inquiry — Phuc Loc An Giang</h2>
       </div>
-      <div style="border:1px solid #E2EAE3;border-top:none;padding:20px 22px;border-radius:0 0 8px 8px;background:#FFFFFF;">
+      <div style="border:1px solid #DCE3EE;border-top:none;padding:20px 22px;border-radius:0 0 8px 8px;background:#FFFFFF;">
         <table style="width:100%;border-collapse:collapse;font-size:14px;">
           ${tableRows}
         </table>
-        <div style="margin-top:16px;padding:14px;background:#F8FAF7;border:1px solid #E2EAE3;border-radius:6px;">
-          <div style="font-size:12px;font-weight:700;color:#1B4D2E;text-transform:uppercase;margin-bottom:6px;">Message &amp; Specifications</div>
+        <div style="margin-top:16px;padding:14px;background:#F5F7FB;border:1px solid #DCE3EE;border-radius:6px;">
+          <div style="font-size:12px;font-weight:700;color:#0B214B;text-transform:uppercase;margin-bottom:6px;">Message &amp; Specifications</div>
           <div style="font-size:14px;line-height:1.55;white-space:pre-wrap;">${escapeHtml(
             data.message || '(No additional message provided)',
           )}</div>

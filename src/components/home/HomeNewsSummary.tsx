@@ -31,7 +31,7 @@ export function HomeNewsSummary({
   };
 
   return (
-    <section className="border-t border-[#E2EAE3] bg-[#FFFFFF] py-14 lg:py-20">
+    <section className="border-t border-[#DCE3EE] bg-[#FFFFFF] py-14 lg:py-20">
       <Container>
         <ScrollReveal>
           <EditorialHeading title={t({ en: 'News', vi: 'Tin Tức' })} />
@@ -42,9 +42,9 @@ export function HomeNewsSummary({
             <ScrollReveal key={article.slug} delay={idx * 90}>
               <Link
                 href={`/news/${article.slug}`}
-                className="group -m-2 block rounded-2xl border border-transparent p-2 transition-all duration-300 hover:-translate-y-1 hover:border-[#E2EAE3] hover:bg-[#F8FAF7]/70 hover:shadow-[0_12px_28px_-14px_rgba(27,77,46,0.16)]"
+                className="group -m-2 block rounded-2xl border border-transparent p-2 transition-all duration-300 hover:-translate-y-1 hover:border-[#DCE3EE] hover:bg-[#F5F7FB]/70 hover:shadow-[0_12px_28px_-14px_rgba(11,33,75,0.16)]"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#E2EAE3]/60 bg-[#F8FAF7]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#DCE3EE]/60 bg-[#F5F7FB]">
                   <FramedImage
                     src={article.coverImage}
                     alt={t(article.coverAlt)}
@@ -55,11 +55,11 @@ export function HomeNewsSummary({
                   />
                 </div>
 
-                <div className="mt-3 text-xs font-medium text-[#485C50]">
+                <div className="mt-3 text-xs font-medium text-[#475569]">
                   {formatDate(article.publishedAt)}
                 </div>
 
-                <h3 className="mt-1.5 line-clamp-2 text-base font-extrabold leading-snug text-[#1B4D2E] transition-colors group-hover:text-[#143A22] sm:text-lg">
+                <h3 className="mt-1.5 line-clamp-2 text-base font-extrabold leading-snug text-[#0B214B] transition-colors group-hover:text-[#071633] sm:text-lg">
                   {t(article.title)}
                 </h3>
               </Link>
@@ -71,7 +71,7 @@ export function HomeNewsSummary({
           <div className="mt-9 text-center">
             <Link
               href="/news"
-              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
             >
               <span>
                 {t({

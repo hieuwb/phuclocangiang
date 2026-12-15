@@ -48,14 +48,14 @@ export function FloatingContactCta() {
           id="floating-contact-popover"
           role="dialog"
           aria-label={t(FLOATING_CTA_CONTENT.popoverTitle)}
-          className="animate-fade-up w-72 rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] p-4 shadow-xl sm:w-80"
+          className="animate-fade-up w-72 rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] p-4 shadow-xl sm:w-80"
         >
-          <div className="flex items-start justify-between gap-3 border-b border-[#E2EAE3] pb-3">
+          <div className="flex items-start justify-between gap-3 border-b border-[#DCE3EE] pb-3">
             <div>
-              <div className="text-sm font-extrabold text-[#1B4D2E]">
+              <div className="text-sm font-extrabold text-[#0B214B]">
                 {t(FLOATING_CTA_CONTENT.popoverTitle)}
               </div>
-              <p className="mt-0.5 text-xs text-[#485C50]">
+              <p className="mt-0.5 text-xs text-[#475569]">
                 {t(FLOATING_CTA_CONTENT.popoverSubtitle)}
               </p>
             </div>
@@ -63,7 +63,7 @@ export function FloatingContactCta() {
               type="button"
               onClick={() => setIsOpen(false)}
               aria-label={t(FLOATING_CTA_CONTENT.closeAria)}
-              className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#E2EAE3] bg-[#F8FAF7] text-[#485C50] transition-colors hover:text-[#1B4D2E] cursor-pointer"
+              className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#DCE3EE] bg-[#F5F7FB] text-[#475569] transition-colors hover:text-[#0B214B] cursor-pointer"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -76,17 +76,17 @@ export function FloatingContactCta() {
                 href={wa.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between gap-2 rounded-xl border border-[#E2EAE3] bg-[#F8FAF7] px-3.5 py-2.5 text-left transition-colors hover:border-[#1B4D2E] hover:bg-[#FFFFFF]"
+                className="flex items-center justify-between gap-2 rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] px-3.5 py-2.5 text-left transition-colors hover:border-[#0B214B] hover:bg-[#FFFFFF]"
               >
                 <span className="flex items-center gap-2.5">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#1B4D2E] text-[#F4A922]">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#0B214B] text-[#F4AF12]">
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <span>
-                    <span className="block text-xs font-bold text-[#1B4D2E]">
+                    <span className="block text-xs font-bold text-[#0B214B]">
                       {t(wa.label)}
                     </span>
-                    <span className="block text-xs font-medium text-[#485C50]">
+                    <span className="block text-xs font-medium tabular-nums tracking-wide text-[#475569]">
                       {wa.display}
                     </span>
                   </span>
@@ -103,17 +103,17 @@ export function FloatingContactCta() {
                 href={zalo.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between gap-2 rounded-xl border border-[#E2EAE3] bg-[#F8FAF7] px-3.5 py-2.5 text-left transition-colors hover:border-[#1B4D2E] hover:bg-[#FFFFFF]"
+                className="flex items-center justify-between gap-2 rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] px-3.5 py-2.5 text-left transition-colors hover:border-[#0B214B] hover:bg-[#FFFFFF]"
               >
                 <span className="flex items-center gap-2.5">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#1B4D2E] text-[#F4A922]">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#0B214B] text-[#F4AF12]">
                     <MessageSquare className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <span>
-                    <span className="block text-xs font-bold text-[#1B4D2E]">
+                    <span className="block text-xs font-bold text-[#0B214B]">
                       {t(zalo.label)}
                     </span>
-                    <span className="block text-xs font-medium text-[#485C50]">
+                    <span className="block text-xs font-medium tabular-nums tracking-wide text-[#475569]">
                       {zalo.display}
                     </span>
                   </span>
@@ -126,16 +126,16 @@ export function FloatingContactCta() {
 
             <a
               href={`mailto:${COMPANY_INFO.contact.email}`}
-              className="flex items-center gap-2.5 rounded-xl border border-[#E2EAE3] bg-[#F8FAF7] px-3.5 py-2.5 transition-colors hover:border-[#1B4D2E] hover:bg-[#FFFFFF]"
+              className="flex items-center gap-2.5 rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] px-3.5 py-2.5 transition-colors hover:border-[#0B214B] hover:bg-[#FFFFFF]"
             >
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#E2EAE3] bg-[#FFFFFF] text-[#1B4D2E]">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#DCE3EE] bg-[#FFFFFF] text-[#0B214B]">
                 <Mail className="h-4 w-4" aria-hidden="true" />
               </span>
               <span className="min-w-0">
-                <span className="block text-xs font-bold text-[#1B4D2E]">
+                <span className="block text-xs font-bold text-[#0B214B]">
                   {t(FLOATING_CTA_CONTENT.emailLabel)}
                 </span>
-                <span className="block truncate text-xs font-medium text-[#485C50]">
+                <span className="block truncate text-xs font-medium text-[#475569]">
                   {COMPANY_INFO.contact.email}
                 </span>
               </span>
@@ -144,7 +144,7 @@ export function FloatingContactCta() {
             <Link
               href="/contact#quote-form"
               onClick={() => setIsOpen(false)}
-              className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#F4A922] px-4 py-2.5 text-xs font-bold text-[#1B4D2E] transition-colors hover:bg-[#DE9516]"
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#F4AF12] px-4 py-2.5 text-xs font-bold text-[#0B214B] transition-colors hover:bg-[#D9990C]"
             >
               <FileText className="h-4 w-4" aria-hidden="true" />
               <span>{t(FLOATING_CTA_CONTENT.quoteLinkLabel)}</span>
@@ -157,7 +157,7 @@ export function FloatingContactCta() {
         {!isOpen ? (
           <span
             aria-hidden="true"
-            className="animate-pulse-ring pointer-events-none absolute inset-0 rounded-full border-2 border-[#F4A922]"
+            className="animate-pulse-ring pointer-events-none absolute inset-0 rounded-full border-2 border-[#F4AF12]"
           />
         ) : null}
         <button
@@ -166,12 +166,12 @@ export function FloatingContactCta() {
           aria-expanded={isOpen}
           aria-controls="floating-contact-popover"
           aria-label={t(FLOATING_CTA_CONTENT.triggerLabel)}
-          className="relative inline-flex items-center gap-2.5 rounded-full border border-[#C9A24B]/50 bg-[#1B4D2E] px-4 py-3 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#143A22] cursor-pointer"
+          className="relative inline-flex items-center gap-2.5 rounded-full border border-[#C9A24B]/50 bg-[#0B214B] px-4 py-3 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#071633] cursor-pointer"
         >
           {isOpen ? (
-            <X className="h-5 w-5 text-[#F4A922]" aria-hidden="true" />
+            <X className="h-5 w-5 text-[#F4AF12]" aria-hidden="true" />
           ) : (
-            <MessageCircle className="h-5 w-5 text-[#F4A922]" aria-hidden="true" />
+            <MessageCircle className="h-5 w-5 text-[#F4AF12]" aria-hidden="true" />
           )}
           <span className="hidden sm:inline">
             {t(FLOATING_CTA_CONTENT.triggerLabel)}

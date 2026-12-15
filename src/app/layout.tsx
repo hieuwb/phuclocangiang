@@ -34,7 +34,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={beVietnamPro.variable}>
       <body
-        className={`${beVietnamPro.className} font-sans min-h-screen flex flex-col bg-[#FFFFFF] text-[#14261B] antialiased`}
+        className={`${beVietnamPro.className} font-sans min-h-screen flex flex-col bg-[#FFFFFF] text-[#0E1B33] antialiased`}
       >
         <script
           type="application/ld+json"

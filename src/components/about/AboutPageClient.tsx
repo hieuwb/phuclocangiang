@@ -56,20 +56,20 @@ export function AboutPageClient() {
   ];
 
   return (
-    <div className="bg-[#FFFFFF] text-[#14261B]">
+    <div className="bg-[#FFFFFF] text-[#0E1B33]">
       {/* 1. Clean Editorial Introduction & Factory Photo */}
       <section className="bg-[#FFFFFF] pt-8 pb-14 lg:pt-10 lg:pb-20">
         <Container>
           <ScrollReveal>
             <nav
               aria-label="Breadcrumb"
-              className="mb-8 flex items-center gap-2 text-xs font-semibold text-[#485C50]"
+              className="mb-8 flex items-center gap-2 text-xs font-semibold text-[#475569]"
             >
-              <Link href="/" className="hover:text-[#1B4D2E] hover:underline">
+              <Link href="/" className="hover:text-[#0B214B] hover:underline">
                 {t(ABOUT_HERO_CONTENT.breadcrumbHome)}
               </Link>
               <span aria-hidden="true">/</span>
-              <span className="font-bold text-[#1B4D2E]">
+              <span className="font-bold text-[#0B214B]">
                 {t(ABOUT_HERO_CONTENT.breadcrumbCurrent)}
               </span>
             </nav>
@@ -79,13 +79,13 @@ export function AboutPageClient() {
               title={t(ABOUT_HERO_CONTENT.breadcrumbCurrent)}
             />
 
-            <div className="mx-auto mt-7 max-w-4xl space-y-5 text-base leading-8 text-[#2B4635]">
+            <div className="mx-auto mt-7 max-w-4xl space-y-5 text-base leading-8 text-[#1E3357]">
               <p>{t(ABOUT_HERO_CONTENT.subtitle)}</p>
               {STORY_CONTENT.paragraphs.map((paragraph, idx) => (
                 <p key={idx}>{t(paragraph)}</p>
               ))}
-              <p className="text-sm text-[#485C50]">
-                <span className="font-bold text-[#1B4D2E]">
+              <p className="text-sm text-[#475569]">
+                <span className="font-bold text-[#0B214B]">
                   {t(STORY_CONTENT.factsLabels.plantLocation)}:
                 </span>{' '}
                 {t(COMPANY_INFO.address)}
@@ -95,7 +95,7 @@ export function AboutPageClient() {
 
           <ScrollReveal delay={90}>
             <figure className="mx-auto mt-10 max-w-3xl">
-              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
+              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(11,33,75,0.2)]">
                 <FramedImage
                   src="/images/factory-entrance.webp"
                   alt={t(ABOUT_HERO_CONTENT.entranceCaption)}
@@ -105,7 +105,7 @@ export function AboutPageClient() {
                   className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />
               </div>
-              <figcaption className="mt-3 text-center text-xs font-medium text-[#485C50] sm:text-sm">
+              <figcaption className="mt-3 text-center text-xs font-medium text-[#475569] sm:text-sm">
                 {t(ABOUT_HERO_CONTENT.entranceCaption)}
               </figcaption>
             </figure>
@@ -114,17 +114,17 @@ export function AboutPageClient() {
       </section>
 
       {/* 2. Vision, Mission & Orchard-to-Drying Visual Story */}
-      <section className="overflow-x-hidden border-t border-[#E2EAE3] bg-[#F8FAF7] py-14 lg:py-20">
+      <section className="overflow-x-hidden border-t border-[#DCE3EE] bg-[#F5F7FB] py-14 lg:py-20">
         <Container>
           {/* Row 1: Vision & Mission + Orchard Photo */}
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <ScrollReveal direction="left" className="space-y-6 lg:col-span-6">
               {STORY_CONTENT.visionMission.map((item) => (
                 <div key={item.id}>
-                  <h2 className="text-xl font-extrabold text-[#1B4D2E]">
+                  <h2 className="text-xl font-extrabold text-[#0B214B]">
                     {t(item.title)}
                   </h2>
-                  <p className="mt-2 text-base leading-relaxed text-[#2B4635]">
+                  <p className="mt-2 text-base leading-relaxed text-[#1E3357]">
                     {t(item.description)}
                   </p>
                 </div>
@@ -132,7 +132,7 @@ export function AboutPageClient() {
             </ScrollReveal>
 
             <ScrollReveal direction="right" delay={80} className="lg:col-span-6">
-              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
+              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(11,33,75,0.2)]">
                 <FramedImage
                   src="/images/orchard-mango-fresh-cut.webp"
                   alt={t({
@@ -153,7 +153,7 @@ export function AboutPageClient() {
               direction="left"
               className="order-2 lg:order-1 lg:col-span-6"
             >
-              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(27,77,46,0.2)]">
+              <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(11,33,75,0.2)]">
                 <FramedImage
                   src="/images/drying-corridor-01.webp"
                   alt={t({
@@ -174,10 +174,10 @@ export function AboutPageClient() {
             >
               {STORY_CONTENT.pillars.slice(0, 2).map((pillar) => (
                 <div key={pillar.id}>
-                  <h2 className="text-xl font-extrabold text-[#1B4D2E]">
+                  <h2 className="text-xl font-extrabold text-[#0B214B]">
                     {t(pillar.title)}
                   </h2>
-                  <p className="mt-2 text-base leading-relaxed text-[#2B4635]">
+                  <p className="mt-2 text-base leading-relaxed text-[#1E3357]">
                     {t(pillar.description)}
                   </p>
                 </div>
@@ -190,7 +190,7 @@ export function AboutPageClient() {
             {photoStrip.map((photo, idx) => (
               <ScrollReveal key={photo.src} delay={idx * 90}>
                 <figure>
-                  <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(27,77,46,0.2)]">
+                  <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(11,33,75,0.2)]">
                     <FramedImage
                       src={photo.src}
                       alt={t(photo.alt)}
@@ -199,7 +199,7 @@ export function AboutPageClient() {
                       className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     />
                   </div>
-                  <figcaption className="mt-2.5 text-center text-xs font-medium text-[#485C50] sm:text-sm">
+                  <figcaption className="mt-2.5 text-center text-xs font-medium text-[#475569] sm:text-sm">
                     {t(photo.caption)}
                   </figcaption>
                 </figure>
@@ -212,7 +212,7 @@ export function AboutPageClient() {
       {/* 3. Quality Certifications (Clean & Airy, Zero Clutter) */}
       <section
         id="certifications"
-        className="border-t border-[#E2EAE3] bg-[#FFFFFF] py-14 lg:py-18"
+        className="border-t border-[#DCE3EE] bg-[#FFFFFF] py-14 lg:py-18"
       >
         <Container>
           <ScrollReveal>
@@ -228,7 +228,7 @@ export function AboutPageClient() {
           <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {CERTIFICATIONS_CONTENT.cards.map((cert, idx) => (
               <ScrollReveal key={cert.id} delay={idx * 90}>
-                <div className="flex flex-col items-center rounded-2xl border border-transparent px-4 py-5 text-center transition-all duration-300 hover:-translate-y-1.5 hover:border-[#E2EAE3] hover:bg-[#F8FAF7]/70 hover:shadow-[0_12px_28px_-14px_rgba(27,77,46,0.16)]">
+                <div className="flex flex-col items-center rounded-2xl border border-transparent px-4 py-5 text-center transition-all duration-300 hover:-translate-y-1.5 hover:border-[#DCE3EE] hover:bg-[#F5F7FB]/70 hover:shadow-[0_12px_28px_-14px_rgba(11,33,75,0.16)]">
                   <Image
                     src={cert.logo}
                     alt={t(cert.title)}
@@ -237,7 +237,7 @@ export function AboutPageClient() {
                     className="h-17 w-17 shrink-0"
                     unoptimized
                   />
-                  <h3 className="mt-4 text-base font-extrabold text-[#1B4D2E]">
+                  <h3 className="mt-4 text-base font-extrabold text-[#0B214B]">
                     {t(cert.title)}
                   </h3>
                   {cert.certCode ? (
@@ -245,7 +245,7 @@ export function AboutPageClient() {
                       {t(cert.certCode)}
                     </p>
                   ) : null}
-                  <p className="mt-2 text-xs leading-relaxed text-[#485C50] sm:text-sm">
+                  <p className="mt-2 text-xs leading-relaxed text-[#475569] sm:text-sm">
                     {t(cert.description)}
                   </p>
                 </div>
@@ -257,7 +257,7 @@ export function AboutPageClient() {
             <div className="mt-12 text-center">
               <Link
                 href="/factory"
-                className="group inline-flex items-center gap-2 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+                className="group inline-flex items-center gap-2 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
               >
                 <span>
                   {t({

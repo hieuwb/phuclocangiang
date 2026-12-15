@@ -25,11 +25,11 @@ export function SectionHeading({
         <span className="h-0.5 w-6 bg-[#C9A24B]" aria-hidden="true" />
         <span>{eyebrow}</span>
       </div>
-      <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#1B4D2E] sm:text-3xl lg:text-4xl">
+      <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#0B214B] sm:text-3xl lg:text-4xl">
         {title}
       </h2>
       {description ? (
-        <p className="mt-3 text-base leading-relaxed text-[#485C50] sm:text-lg">
+        <p className="mt-3 text-base leading-relaxed text-[#475569] sm:text-lg">
           {description}
         </p>
       ) : null}

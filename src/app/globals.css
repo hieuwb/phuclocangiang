@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-brand-green: #1B4D2E;
-  --color-brand-green-dark: #143A22;
+  --color-brand-navy: #0B214B;
+  --color-brand-navy-dark: #071633;
   --color-brand-gold: #C9A24B;
-  --color-brand-mango: #F4A922;
-  --color-brand-mango-hover: #DE9516;
+  --color-brand-mango: #F4AF12;
+  --color-brand-mango-hover: #D9990C;
   --color-surface-white: #FFFFFF;
-  --color-surface-cream: #F8FAF7;
-  --color-border-subtle: #E2EAE3;
-  --color-ink-primary: #14261B;
-  --color-ink-secondary: #485C50;
+  --color-surface-tint: #F5F7FB;
+  --color-border-subtle: #DCE3EE;
+  --color-ink-primary: #0E1B33;
+  --color-ink-secondary: #475569;
   --font-sans: var(--font-be-vietnam-pro), "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -18,13 +18,13 @@
   html {
     scroll-behavior: smooth;
     background-color: #FFFFFF;
-    color: #14261B;
+    color: #0E1B33;
     font-family: var(--font-be-vietnam-pro), "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
   }
 
   body {
     background-color: #FFFFFF;
-    color: #14261B;
+    color: #0E1B33;
     font-family: var(--font-be-vietnam-pro), "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;

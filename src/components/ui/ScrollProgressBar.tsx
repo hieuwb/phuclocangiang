@@ -47,7 +47,7 @@ export function ScrollProgressBar() {
       <div
         ref={barRef}
         style={{ transform: 'scaleX(0)' }}
-        className="h-full w-full origin-left bg-[#F4A922] will-change-transform"
+        className="h-full w-full origin-left bg-[#F4AF12] will-change-transform"
       />
     </div>
   );

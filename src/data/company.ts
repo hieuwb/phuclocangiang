@@ -60,36 +60,36 @@ export const COMPANY_INFO = {
     hotlines: [
       {
         label: { en: 'Hotline 1', vi: 'SĐT 1' },
-        display: '0378 763 462',
+        display: '+84 378 763 462',
         href: 'tel:+84378763462',
       },
       {
         label: { en: 'Hotline 2', vi: 'SĐT 2' },
-        display: '0397 132 572',
+        display: '+84 397 132 572',
         href: 'tel:+84397132572',
       },
     ] satisfies ContactNumber[],
     whatsapps: [
       {
         label: { en: 'WhatsApp 1', vi: 'WhatsApp 1' },
-        display: '0378 763 462',
+        display: '+84 378 763 462',
         href: 'https://wa.me/84378763462',
       },
       {
         label: { en: 'WhatsApp 2', vi: 'WhatsApp 2' },
-        display: '0397 132 572',
+        display: '+84 397 132 572',
         href: 'https://wa.me/84397132572',
       },
     ] satisfies ContactNumber[],
     zalos: [
       {
         label: { en: 'Zalo 1', vi: 'Zalo 1' },
-        display: '0378 763 462',
+        display: '+84 378 763 462',
         href: 'https://zalo.me/0378763462',
       },
       {
         label: { en: 'Zalo 2', vi: 'Zalo 2' },
-        display: '0397 132 572',
+        display: '+84 397 132 572',
         href: 'https://zalo.me/0397132572',
       },
     ] satisfies ContactNumber[],

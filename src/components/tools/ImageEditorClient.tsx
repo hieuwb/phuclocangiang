@@ -18,7 +18,7 @@ import { EditorialHeading } from '@/components/ui/EditorialHeading';
 
 type FramePresetId = 'landscape-4-3' | 'portrait-3-4' | 'square-1-1' | 'wide-16-9';
 type FitOption = 'contain' | 'cover';
-type BgOption = '#FFFFFF' | '#F8FAF7' | '#1B4D2E';
+type BgOption = '#FFFFFF' | '#F5F7FB' | '#0B214B';
 
 interface FramePreset {
   id: FramePresetId;
@@ -269,12 +269,12 @@ export function ImageEditorClient() {
   };
 
   return (
-    <div className="bg-[#FFFFFF] py-10 text-[#14261B] lg:py-14">
+    <div className="bg-[#FFFFFF] py-10 text-[#0E1B33] lg:py-14">
       <Container>
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1B4D2E] hover:text-[#9E7B2F] sm:text-sm"
+            className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0B214B] hover:text-[#9E7B2F] sm:text-sm"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             <span>{locale === 'vi' ? 'Quay về Trang chủ' : 'Back to Home'}</span>
@@ -282,7 +282,7 @@ export function ImageEditorClient() {
 
           <Link
             href="/studio"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E2EAE3] bg-[#F8FAF7] px-3.5 py-2 text-xs font-bold text-[#1B4D2E] transition-colors hover:border-[#C9A24B]"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCE3EE] bg-[#F5F7FB] px-3.5 py-2 text-xs font-bold text-[#0B214B] transition-colors hover:border-[#C9A24B]"
           >
             <span>
               {locale === 'vi' ? 'Mở Sanity Studio (/studio)' : 'Open Sanity Studio'}
@@ -311,10 +311,10 @@ export function ImageEditorClient() {
             <div
               onDragOver={(e) => e.preventDefault()}
               onDrop={handleDrop}
-              className="rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] p-4 sm:p-6"
+              className="rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB] p-4 sm:p-6"
             >
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#485C50]">
-                <span className="font-bold text-[#1B4D2E]">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#475569]">
+                <span className="font-bold text-[#0B214B]">
                   {activePreset.ratioText} — {t(activePreset.label)}
                 </span>
                 {loadedImage ? (
@@ -327,7 +327,7 @@ export function ImageEditorClient() {
                 ) : null}
               </div>
 
-              <div className="flex items-center justify-center overflow-hidden rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] p-2">
+              <div className="flex items-center justify-center overflow-hidden rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] p-2">
                 {loadedImage ? (
                   <canvas
                     ref={canvasRef}
@@ -338,7 +338,7 @@ export function ImageEditorClient() {
                     style={{
                       aspectRatio: `${activePreset.width} / ${activePreset.height}`,
                     }}
-                    className={`max-h-[520px] w-auto max-w-full touch-none rounded-lg border border-[#E2EAE3]/70 ${
+                    className={`max-h-[520px] w-auto max-w-full touch-none rounded-lg border border-[#DCE3EE]/70 ${
                       isDragging ? 'cursor-grabbing' : 'cursor-grab'
                     }`}
                   />
@@ -346,15 +346,15 @@ export function ImageEditorClient() {
                   <button
                     type="button"
                     onClick={() => fileInputRef.current?.click()}
-                    className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-[#C9A24B]/60 bg-[#F8FAF7] px-6 py-12 text-center transition-colors hover:border-[#1B4D2E] cursor-pointer"
+                    className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-[#C9A24B]/60 bg-[#F5F7FB] px-6 py-12 text-center transition-colors hover:border-[#0B214B] cursor-pointer"
                   >
-                    <ImagePlus className="h-10 w-10 text-[#1B4D2E]" aria-hidden="true" />
-                    <div className="text-sm font-extrabold text-[#1B4D2E] sm:text-base">
+                    <ImagePlus className="h-10 w-10 text-[#0B214B]" aria-hidden="true" />
+                    <div className="text-sm font-extrabold text-[#0B214B] sm:text-base">
                       {locale === 'vi'
                         ? 'Nhấn để chọn ảnh hoặc kéo thả ảnh vào đây'
                         : 'Click to upload or drag & drop an image'}
                     </div>
-                    <p className="text-xs text-[#485C50]">
+                    <p className="text-xs text-[#475569]">
                       JPG, PNG, WebP (ảnh gốc không gửi lên server, xử lý ngay trên trình duyệt)
                     </p>
                   </button>
@@ -372,13 +372,13 @@ export function ImageEditorClient() {
           </div>
 
           {/* Right: Controls */}
-          <div className="space-y-6 rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] p-6 lg:col-span-5">
+          <div className="space-y-6 rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB] p-6 lg:col-span-5">
             {/* Upload Button */}
             <div>
               <button
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-lg border-2 border-[#1B4D2E] bg-[#FFFFFF] px-4 py-2.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:bg-[#1B4D2E] hover:text-white cursor-pointer"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-lg border-2 border-[#0B214B] bg-[#FFFFFF] px-4 py-2.5 text-sm font-bold text-[#0B214B] transition-colors hover:bg-[#0B214B] hover:text-white cursor-pointer"
               >
                 <ImagePlus className="h-4 w-4" aria-hidden="true" />
                 <span>
@@ -395,7 +395,7 @@ export function ImageEditorClient() {
 
             {/* Frame Ratio Presets */}
             <div>
-              <div className="text-xs font-extrabold uppercase tracking-wider text-[#1B4D2E]">
+              <div className="text-xs font-extrabold uppercase tracking-wider text-[#0B214B]">
                 {locale === 'vi' ? '1. Chọn kích thước khung web' : '1. Frame Ratio'}
               </div>
               <div className="mt-2.5 grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -408,14 +408,14 @@ export function ImageEditorClient() {
                       onClick={() => setPresetId(preset.id)}
                       className={`rounded-xl border px-3 py-2.5 text-left transition-colors cursor-pointer ${
                         selected
-                          ? 'border-[#1B4D2E] bg-[#1B4D2E] text-white'
-                          : 'border-[#E2EAE3] bg-[#FFFFFF] text-[#14261B] hover:border-[#C9A24B]'
+                          ? 'border-[#0B214B] bg-[#0B214B] text-white'
+                          : 'border-[#DCE3EE] bg-[#FFFFFF] text-[#0E1B33] hover:border-[#C9A24B]'
                       }`}
                     >
                       <div className="text-xs font-extrabold">{preset.ratioText}</div>
                       <div
                         className={`mt-0.5 text-[11px] ${
-                          selected ? 'text-white/85' : 'text-[#485C50]'
+                          selected ? 'text-white/85' : 'text-[#475569]'
                         }`}
                       >
                         {t(preset.label)}
@@ -428,7 +428,7 @@ export function ImageEditorClient() {
 
             {/* Fit Mode */}
             <div>
-              <div className="text-xs font-extrabold uppercase tracking-wider text-[#1B4D2E]">
+              <div className="text-xs font-extrabold uppercase tracking-wider text-[#0B214B]">
                 {locale === 'vi' ? '2. Kiểu hiển thị trong khung' : '2. Fit Mode'}
               </div>
               <div className="mt-2.5 grid grid-cols-2 gap-2.5">
@@ -441,8 +441,8 @@ export function ImageEditorClient() {
                   }}
                   className={`inline-flex items-center justify-center gap-1.5 rounded-xl border px-3 py-2.5 text-xs font-bold transition-colors cursor-pointer ${
                     fitMode === 'contain'
-                      ? 'border-[#1B4D2E] bg-[#1B4D2E] text-white'
-                      : 'border-[#E2EAE3] bg-[#FFFFFF] text-[#14261B] hover:border-[#C9A24B]'
+                      ? 'border-[#0B214B] bg-[#0B214B] text-white'
+                      : 'border-[#DCE3EE] bg-[#FFFFFF] text-[#0E1B33] hover:border-[#C9A24B]'
                   }`}
                 >
                   <Minimize2 className="h-3.5 w-3.5" aria-hidden="true" />
@@ -457,8 +457,8 @@ export function ImageEditorClient() {
                   }}
                   className={`inline-flex items-center justify-center gap-1.5 rounded-xl border px-3 py-2.5 text-xs font-bold transition-colors cursor-pointer ${
                     fitMode === 'cover'
-                      ? 'border-[#1B4D2E] bg-[#1B4D2E] text-white'
-                      : 'border-[#E2EAE3] bg-[#FFFFFF] text-[#14261B] hover:border-[#C9A24B]'
+                      ? 'border-[#0B214B] bg-[#0B214B] text-white'
+                      : 'border-[#DCE3EE] bg-[#FFFFFF] text-[#0E1B33] hover:border-[#C9A24B]'
                   }`}
                 >
                   <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
@@ -469,15 +469,15 @@ export function ImageEditorClient() {
 
             {/* Background Color (for Contain padding) */}
             <div>
-              <div className="text-xs font-extrabold uppercase tracking-wider text-[#1B4D2E]">
+              <div className="text-xs font-extrabold uppercase tracking-wider text-[#0B214B]">
                 {locale === 'vi' ? '3. Màu nền viền khung' : '3. Canvas Background'}
               </div>
               <div className="mt-2.5 flex items-center gap-2.5">
                 {(
                   [
                     { color: '#FFFFFF', label: locale === 'vi' ? 'Trắng' : 'White' },
-                    { color: '#F8FAF7', label: locale === 'vi' ? 'Kem nhạt' : 'Cream' },
-                    { color: '#1B4D2E', label: locale === 'vi' ? 'Xanh lá' : 'Green' },
+                    { color: '#F5F7FB', label: locale === 'vi' ? 'Xám xanh nhạt' : 'Cool Tint' },
+                    { color: '#0B214B', label: locale === 'vi' ? 'Xanh navy' : 'Navy' },
                   ] as const
                 ).map((item) => {
                   const selected = bgColor === item.color;
@@ -488,12 +488,12 @@ export function ImageEditorClient() {
                       onClick={() => setBgColor(item.color)}
                       className={`inline-flex flex-1 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-xs font-bold transition-colors cursor-pointer ${
                         selected
-                          ? 'border-[#1B4D2E] ring-2 ring-[#C9A24B]'
-                          : 'border-[#E2EAE3]'
-                      } bg-[#FFFFFF] text-[#14261B]`}
+                          ? 'border-[#0B214B] ring-2 ring-[#C9A24B]'
+                          : 'border-[#DCE3EE]'
+                      } bg-[#FFFFFF] text-[#0E1B33]`}
                     >
                       <span
-                        className="h-3.5 w-3.5 rounded-full border border-[#E2EAE3]"
+                        className="h-3.5 w-3.5 rounded-full border border-[#DCE3EE]"
                         style={{ backgroundColor: item.color }}
                       />
                       <span>{item.label}</span>
@@ -505,14 +505,14 @@ export function ImageEditorClient() {
 
             {/* Zoom & Reset */}
             <div>
-              <div className="flex items-center justify-between text-xs font-extrabold uppercase tracking-wider text-[#1B4D2E]">
+              <div className="flex items-center justify-between text-xs font-extrabold uppercase tracking-wider text-[#0B214B]">
                 <span>
                   {locale === 'vi' ? '4. Thu phóng' : '4. Zoom'}: {Math.round(zoom * 100)}%
                 </span>
                 <button
                   type="button"
                   onClick={handleResetTransform}
-                  className="inline-flex items-center gap-1 text-[11px] font-bold normal-case text-[#9E7B2F] hover:text-[#1B4D2E] cursor-pointer"
+                  className="inline-flex items-center gap-1 text-[11px] font-bold normal-case text-[#9E7B2F] hover:text-[#0B214B] cursor-pointer"
                 >
                   <RotateCcw className="h-3 w-3" aria-hidden="true" />
                   <span>{locale === 'vi' ? 'Căn giữa lại' : 'Reset'}</span>
@@ -525,7 +525,7 @@ export function ImageEditorClient() {
                 step="0.02"
                 value={zoom}
                 onChange={(e) => setZoom(Number(e.target.value))}
-                className="mt-2.5 w-full accent-[#1B4D2E] cursor-pointer"
+                className="mt-2.5 w-full accent-[#0B214B] cursor-pointer"
               />
             </div>
 
@@ -534,7 +534,7 @@ export function ImageEditorClient() {
               type="button"
               disabled={!loadedImage}
               onClick={handleDownloadWebp}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#F4A922] px-5 py-3.5 text-sm font-extrabold text-[#1B4D2E] transition-colors hover:bg-[#DE9516] disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#F4AF12] px-5 py-3.5 text-sm font-extrabold text-[#0B214B] transition-colors hover:bg-[#D9990C] disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
               <span>
@@ -544,7 +544,7 @@ export function ImageEditorClient() {
               </span>
             </button>
 
-            <p className="text-xs leading-relaxed text-[#485C50]">
+            <p className="text-xs leading-relaxed text-[#475569]">
               {locale === 'vi'
                 ? 'Mẹo: Ngoài công cụ này, trong Sanity Studio (/studio) khi đăng Sản phẩm, Tin tức hoặc Ảnh Trang Chủ, bạn cũng có thể bấm trực tiếp biểu tượng cây bút trên ảnh để tự cắt (Crop) và chọn tâm điểm (Hotspot).'
                 : 'Tip: Inside Sanity Studio (/studio), you can also click the edit icon on any image to crop & set its focal hotspot directly.'}

@@ -128,21 +128,21 @@ export function ProductDetailClient({
   return (
     <div className="bg-[#FFFFFF]">
       {/* Breadcrumb Bar */}
-      <div className="border-b border-[#E2EAE3] bg-[#F8FAF7]">
+      <div className="border-b border-[#DCE3EE] bg-[#F5F7FB]">
         <Container className="py-3.5">
           <nav
             aria-label={locale === 'en' ? 'Breadcrumb' : 'Đường dẫn'}
-            className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-[#485C50] sm:text-sm"
+            className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-[#475569] sm:text-sm"
           >
-            <Link href="/" className="transition-colors hover:text-[#1B4D2E]">
+            <Link href="/" className="transition-colors hover:text-[#0B214B]">
               {t(DETAIL_COPY.breadcrumbHome)}
             </Link>
             <ChevronRight className="h-3.5 w-3.5 shrink-0 text-[#9E7B2F]" aria-hidden="true" />
-            <Link href="/products" className="transition-colors hover:text-[#1B4D2E]">
+            <Link href="/products" className="transition-colors hover:text-[#0B214B]">
               {t(DETAIL_COPY.breadcrumbProducts)}
             </Link>
             <ChevronRight className="h-3.5 w-3.5 shrink-0 text-[#9E7B2F]" aria-hidden="true" />
-            <span className="font-bold text-[#1B4D2E]">{t(product.name)}</span>
+            <span className="font-bold text-[#0B214B]">{t(product.name)}</span>
           </nav>
         </Container>
       </div>
@@ -155,7 +155,7 @@ export function ProductDetailClient({
             <ScrollReveal direction="left" className="lg:col-span-6 space-y-4">
               <div
                 key={currentImage}
-                className="animate-fade-up relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7]"
+                className="animate-fade-up relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB]"
               >
                 <FramedImage
                   src={currentImage}
@@ -182,10 +182,10 @@ export function ProductDetailClient({
                         onClick={() => setActiveImageIndex(idx)}
                         aria-label={`${t(product.name)} — ${locale === 'en' ? 'Photo' : 'Ảnh'} ${idx + 1}`}
                         aria-pressed={isSelected}
-                        className={`relative aspect-square overflow-hidden rounded-xl border-2 bg-[#F8FAF7] transition-all duration-200 hover:scale-[1.03] cursor-pointer ${
+                        className={`relative aspect-square overflow-hidden rounded-xl border-2 bg-[#F5F7FB] transition-all duration-200 hover:scale-[1.03] cursor-pointer ${
                           isSelected
-                            ? 'border-[#1B4D2E] ring-2 ring-[#C9A24B]/40'
-                            : 'border-[#E2EAE3] opacity-80 hover:border-[#C9A24B] hover:opacity-100'
+                            ? 'border-[#0B214B] ring-2 ring-[#C9A24B]/40'
+                            : 'border-[#DCE3EE] opacity-80 hover:border-[#C9A24B] hover:opacity-100'
                         }`}
                       >
                         <FramedImage
@@ -204,7 +204,7 @@ export function ProductDetailClient({
               <div className="pt-2">
                 <Link
                   href="/products"
-                  className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+                  className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
                 >
                   <ArrowLeft
                     className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1"
@@ -222,26 +222,26 @@ export function ProductDetailClient({
               className="lg:col-span-6 space-y-6"
             >
               <div>
-                <span className="inline-flex items-center rounded-md border border-[#E2EAE3] bg-[#F8FAF7] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#9E7B2F]">
+                <span className="inline-flex items-center rounded-md border border-[#DCE3EE] bg-[#F5F7FB] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#9E7B2F]">
                   {t(product.categoryLabel)}
                 </span>
 
-                <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-[#1B4D2E] sm:text-3xl lg:text-4xl">
+                <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-[#0B214B] sm:text-3xl lg:text-4xl">
                   {t(product.name)}
                 </h1>
 
-                <p className="mt-4 text-base leading-relaxed text-[#485C50]">
+                <p className="mt-4 text-base leading-relaxed text-[#475569]">
                   {t(product.fullDescription)}
                 </p>
               </div>
 
               {/* Quick Meta Tags */}
-              <div className="grid grid-cols-1 gap-3 rounded-xl border border-[#E2EAE3] bg-[#F8FAF7] p-4 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] p-4 sm:grid-cols-2">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
                     {t(DETAIL_COPY.cutStyleLabel)}
                   </span>
-                  <p className="mt-0.5 text-sm font-bold text-[#14261B]">
+                  <p className="mt-0.5 text-sm font-bold text-[#0E1B33]">
                     {t(product.cutStyle)}
                   </p>
                 </div>
@@ -249,7 +249,7 @@ export function ProductDetailClient({
                   <span className="text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
                     {t(DETAIL_COPY.tradeTermsLabel)}
                   </span>
-                  <p className="mt-0.5 text-sm font-bold text-[#14261B]">
+                  <p className="mt-0.5 text-sm font-bold text-[#0E1B33]">
                     {t(product.tradeTerms)}
                   </p>
                 </div>
@@ -257,14 +257,14 @@ export function ProductDetailClient({
 
               {/* Highlights List */}
               <div>
-                <h2 className="text-sm font-extrabold uppercase tracking-wider text-[#1B4D2E]">
+                <h2 className="text-sm font-extrabold uppercase tracking-wider text-[#0B214B]">
                   {t(DETAIL_COPY.highlightsTitle)}
                 </h2>
                 <ul className="mt-3 space-y-2.5">
                   {product.highlights.map((highlight, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5 text-sm leading-relaxed text-[#14261B]">
+                    <li key={idx} className="flex items-start gap-2.5 text-sm leading-relaxed text-[#0E1B33]">
                       <CheckCircle2
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#1B4D2E]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#0B214B]"
                         aria-hidden="true"
                       />
                       <span>{t(highlight)}</span>
@@ -277,7 +277,7 @@ export function ProductDetailClient({
               <div className="flex flex-col gap-3 pt-1 sm:flex-row">
                 <Link
                   href={`/contact?product=${product.slug}#quote-form`}
-                  className="group inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#F4A922] px-6 py-4 text-base font-extrabold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md"
+                  className="group inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#F4AF12] px-6 py-4 text-base font-extrabold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
                 >
                   <span>{t(DETAIL_COPY.primaryCta)}</span>
                   <ArrowRight
@@ -288,11 +288,11 @@ export function ProductDetailClient({
               </div>
 
               {/* Direct WhatsApp & Hotline Quick Contact Card */}
-              <div className="rounded-2xl border border-[#E2EAE3] bg-[#F8FAF7] p-5">
-                <h2 className="text-sm font-extrabold text-[#1B4D2E]">
+              <div className="rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB] p-5">
+                <h2 className="text-sm font-extrabold text-[#0B214B]">
                   {t(DETAIL_COPY.directContactTitle)}
                 </h2>
-                <p className="mt-1 text-xs text-[#485C50]">
+                <p className="mt-1 text-xs text-[#475569]">
                   {t(DETAIL_COPY.directContactNote)}
                 </p>
 
@@ -301,9 +301,9 @@ export function ProductDetailClient({
                     <a
                       key={phone.href}
                       href={phone.href}
-                      className="flex items-center gap-2.5 rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] px-3.5 py-2.5 text-xs font-bold text-[#14261B] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1B4D2E] hover:text-[#1B4D2E]"
+                      className="flex items-center gap-2.5 rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] px-3.5 py-2.5 text-xs font-bold text-[#0E1B33] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0B214B] hover:text-[#0B214B]"
                     >
-                      <Phone className="h-4 w-4 shrink-0 text-[#1B4D2E]" aria-hidden="true" />
+                      <Phone className="h-4 w-4 shrink-0 text-[#0B214B]" aria-hidden="true" />
                       <span>
                         {t(phone.label)}: {phone.display}
                       </span>
@@ -316,9 +316,9 @@ export function ProductDetailClient({
                       href={wa.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2.5 rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] px-3.5 py-2.5 text-xs font-bold text-[#14261B] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1B4D2E] hover:text-[#1B4D2E]"
+                      className="flex items-center gap-2.5 rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] px-3.5 py-2.5 text-xs font-bold text-[#0E1B33] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0B214B] hover:text-[#0B214B]"
                     >
-                      <MessageCircle className="h-4 w-4 shrink-0 text-[#1B4D2E]" aria-hidden="true" />
+                      <MessageCircle className="h-4 w-4 shrink-0 text-[#0B214B]" aria-hidden="true" />
                       <span>
                         {t(wa.label)}: {wa.display}
                       </span>
@@ -331,9 +331,9 @@ export function ProductDetailClient({
                       href={zalo.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2.5 rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] px-3.5 py-2.5 text-xs font-bold text-[#14261B] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1B4D2E] hover:text-[#1B4D2E]"
+                      className="flex items-center gap-2.5 rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] px-3.5 py-2.5 text-xs font-bold text-[#0E1B33] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0B214B] hover:text-[#0B214B]"
                     >
-                      <MessageSquare className="h-4 w-4 shrink-0 text-[#1B4D2E]" aria-hidden="true" />
+                      <MessageSquare className="h-4 w-4 shrink-0 text-[#0B214B]" aria-hidden="true" />
                       <span>
                         {t(zalo.label)}: {zalo.display}
                       </span>
@@ -341,11 +341,11 @@ export function ProductDetailClient({
                   ))}
                 </div>
 
-                <div className="mt-3 flex items-center gap-2 text-xs text-[#485C50]">
+                <div className="mt-3 flex items-center gap-2 text-xs text-[#475569]">
                   <Mail className="h-3.5 w-3.5 shrink-0 text-[#9E7B2F]" aria-hidden="true" />
                   <a
                     href={`mailto:${COMPANY_INFO.contact.email}`}
-                    className="font-semibold text-[#1B4D2E] hover:underline"
+                    className="font-semibold text-[#0B214B] hover:underline"
                   >
                     {COMPANY_INFO.contact.email}
                   </a>
@@ -357,7 +357,7 @@ export function ProductDetailClient({
       </section>
 
       {/* Mandatory Specification Table Section */}
-      <section className="border-y border-[#E2EAE3] bg-[#F8FAF7] py-12 lg:py-16">
+      <section className="border-y border-[#DCE3EE] bg-[#F5F7FB] py-12 lg:py-16">
         <Container>
           <ScrollReveal>
             <SectionHeading
@@ -366,23 +366,23 @@ export function ProductDetailClient({
               description={t(DETAIL_COPY.specSection.description)}
             />
 
-            <div className="mt-8 overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF]">
+            <div className="mt-8 overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF]">
               <table className="w-full border-collapse text-left">
-                <tbody className="divide-y divide-[#E2EAE3]">
+                <tbody className="divide-y divide-[#DCE3EE]">
                   {specificationRows.map((row, idx) => (
                     <tr
                       key={row.key}
-                      className={`transition-colors hover:bg-[#F8FAF7] ${
-                        idx % 2 === 0 ? 'bg-[#FFFFFF]' : 'bg-[#F8FAF7]/60'
+                      className={`transition-colors hover:bg-[#F5F7FB] ${
+                        idx % 2 === 0 ? 'bg-[#FFFFFF]' : 'bg-[#F5F7FB]/60'
                       }`}
                     >
                       <th
                         scope="row"
-                        className="w-1/3 px-5 py-4 align-top text-xs font-extrabold uppercase tracking-wider text-[#1B4D2E] sm:w-64 sm:px-6 sm:text-sm"
+                        className="w-1/3 px-5 py-4 align-top text-xs font-extrabold uppercase tracking-wider text-[#0B214B] sm:w-64 sm:px-6 sm:text-sm"
                       >
                         {t(row.label)}
                       </th>
-                      <td className="px-5 py-4 text-sm font-medium leading-relaxed text-[#14261B] sm:px-6">
+                      <td className="px-5 py-4 text-sm font-medium leading-relaxed text-[#0E1B33] sm:px-6">
                         {t(row.value)}
                       </td>
                     </tr>
@@ -391,15 +391,15 @@ export function ProductDetailClient({
               </table>
             </div>
 
-            <div className="mt-5 flex flex-col items-start justify-between gap-4 rounded-xl border border-[#E2EAE3] bg-[#FFFFFF] p-4 sm:flex-row sm:items-center sm:px-6">
-              <div className="flex items-center gap-2.5 text-xs font-medium text-[#485C50] sm:text-sm">
-                <ShieldCheck className="h-5 w-5 shrink-0 text-[#1B4D2E]" aria-hidden="true" />
+            <div className="mt-5 flex flex-col items-start justify-between gap-4 rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] p-4 sm:flex-row sm:items-center sm:px-6">
+              <div className="flex items-center gap-2.5 text-xs font-medium text-[#475569] sm:text-sm">
+                <ShieldCheck className="h-5 w-5 shrink-0 text-[#0B214B]" aria-hidden="true" />
                 <span>{t(DETAIL_COPY.certReminder)}</span>
               </div>
 
               <Link
                 href={`/contact?product=${product.slug}#quote-form`}
-                className="group inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#F4A922] px-5 py-2.5 text-xs font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md sm:text-sm"
+                className="group inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#F4AF12] px-5 py-2.5 text-xs font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md sm:text-sm"
               >
                 <span>{t(DETAIL_COPY.primaryCta)}</span>
                 <ArrowRight
@@ -425,7 +425,7 @@ export function ProductDetailClient({
 
                 <Link
                   href="/products"
-                  className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+                  className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
                 >
                   <span>{t(DETAIL_COPY.backToCatalog)}</span>
                   <ArrowRight
@@ -439,10 +439,10 @@ export function ProductDetailClient({
             <div className="mt-8 grid grid-cols-1 gap-7 md:grid-cols-3">
               {relatedProducts.map((related, idx) => (
                 <ScrollReveal key={related.slug} delay={idx * 90}>
-                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]">
+                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(11,33,75,0.16)]">
                     <Link
                       href={`/products/${related.slug}`}
-                      className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
+                      className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F5F7FB]"
                     >
                       <FramedImage
                         src={related.image}
@@ -455,11 +455,11 @@ export function ProductDetailClient({
                     </Link>
 
                     <div className="flex flex-1 flex-col p-5">
-                      <span className="inline-flex w-fit items-center rounded-md border border-[#E2EAE3] bg-[#F8FAF7] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
+                      <span className="inline-flex w-fit items-center rounded-md border border-[#DCE3EE] bg-[#F5F7FB] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
                         {t(related.categoryLabel)}
                       </span>
 
-                      <h3 className="mt-2.5 text-base font-extrabold text-[#1B4D2E]">
+                      <h3 className="mt-2.5 text-base font-extrabold text-[#0B214B]">
                         <Link
                           href={`/products/${related.slug}`}
                           className="transition-colors hover:text-[#9E7B2F]"
@@ -468,14 +468,14 @@ export function ProductDetailClient({
                         </Link>
                       </h3>
 
-                      <p className="mt-2 text-xs leading-relaxed text-[#485C50] sm:text-sm">
+                      <p className="mt-2 text-xs leading-relaxed text-[#475569] sm:text-sm">
                         {t(related.shortDescription)}
                       </p>
 
                       <div className="mt-auto pt-4">
                         <Link
                           href={`/products/${related.slug}`}
-                          className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F] sm:text-sm"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F] sm:text-sm"
                         >
                           <span>{t(DETAIL_COPY.relatedSection.viewProduct)}</span>
                           <ArrowRight

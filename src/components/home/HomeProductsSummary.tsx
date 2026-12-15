@@ -50,7 +50,7 @@ export function HomeProductsSummary({
         : products;
 
   return (
-    <section className="border-t border-[#E2EAE3] bg-[#F8FAF7] py-14 lg:py-20">
+    <section className="border-t border-[#DCE3EE] bg-[#F5F7FB] py-14 lg:py-20">
       <Container>
         <ScrollReveal>
           <EditorialHeading
@@ -80,8 +80,8 @@ export function HomeProductsSummary({
                   onClick={() => setActiveTab(tab.id)}
                   className={`rounded-full px-5 py-2 text-xs font-bold transition-all duration-200 sm:text-sm cursor-pointer ${
                     isSelected
-                      ? 'bg-[#1B4D2E] text-white shadow-sm'
-                      : 'border border-[#E2EAE3] bg-[#FFFFFF] text-[#485C50] hover:border-[#C9A24B] hover:text-[#1B4D2E]'
+                      ? 'bg-[#0B214B] text-white shadow-sm'
+                      : 'border border-[#DCE3EE] bg-[#FFFFFF] text-[#475569] hover:border-[#C9A24B] hover:text-[#0B214B]'
                   }`}
                 >
                   {t(tab.label)}
@@ -104,11 +104,11 @@ export function HomeProductsSummary({
             return (
               <article
                 key={product.slug}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(11,33,75,0.16)]"
               >
                 <Link
                   href={`/products/${product.slug}`}
-                  className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
+                  className="relative block aspect-[4/3] w-full overflow-hidden bg-[#F5F7FB]"
                 >
                   <FramedImage
                     src={product.image}
@@ -123,26 +123,26 @@ export function HomeProductsSummary({
                 {/* Sliding Golden Accent Bar */}
                 <div
                   aria-hidden="true"
-                  className="h-[3px] w-full origin-left scale-x-0 bg-[#F4A922] transition-transform duration-300 group-hover:scale-x-100"
+                  className="h-[3px] w-full origin-left scale-x-0 bg-[#F4AF12] transition-transform duration-300 group-hover:scale-x-100"
                 />
 
                 <div className="flex flex-1 flex-col justify-between p-5">
                   <div>
-                    <h3 className="text-base font-extrabold leading-snug text-[#1B4D2E] transition-colors group-hover:text-[#143A22] sm:text-lg">
+                    <h3 className="text-base font-extrabold leading-snug text-[#0B214B] transition-colors group-hover:text-[#071633] sm:text-lg">
                       <Link href={`/products/${product.slug}`}>
                         {t(product.name)}
                       </Link>
                     </h3>
 
-                    <p className="mt-2 text-xs leading-relaxed text-[#2B4635] sm:text-sm">
-                      <span className="font-bold text-[#1B4D2E]">
+                    <p className="mt-2 text-xs leading-relaxed text-[#1E3357] sm:text-sm">
+                      <span className="font-bold text-[#0B214B]">
                         {t({ en: 'Ingredients', vi: 'Thành phần' })}:
                       </span>{' '}
                       {t(product.specs.ingredients)}
                     </p>
                   </div>
 
-                  <p className="mt-3 border-t border-[#E2EAE3] pt-3 text-xs font-medium text-[#485C50]">
+                  <p className="mt-3 border-t border-[#DCE3EE] pt-3 text-xs font-medium text-[#475569]">
                     {isDriedLine ? (
                       <>
                         {t({ en: 'Moisture', vi: 'Độ ẩm' })}{' '}
@@ -164,7 +164,7 @@ export function HomeProductsSummary({
           <div className="mt-10 text-center">
             <Link
               href="/products"
-              className="group inline-flex items-center justify-center gap-2 rounded-lg bg-[#F4A922] px-6 py-3.5 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md"
+              className="group inline-flex items-center justify-center gap-2 rounded-lg bg-[#F4AF12] px-6 py-3.5 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
             >
               <span>
                 {t({

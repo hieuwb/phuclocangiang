@@ -45,20 +45,20 @@ export function NewsListClient({
   };
 
   return (
-    <div className="bg-[#FFFFFF] text-[#14261B]">
+    <div className="bg-[#FFFFFF] text-[#0E1B33]">
       {/* Page Header & Category Filter */}
-      <section className="border-b border-[#E2EAE3] bg-[#F8FAF7] pt-8 pb-12 sm:pt-10 sm:pb-14">
+      <section className="border-b border-[#DCE3EE] bg-[#F5F7FB] pt-8 pb-12 sm:pt-10 sm:pb-14">
         <Container>
           <ScrollReveal>
             <nav
               aria-label="Breadcrumb"
-              className="mb-6 flex items-center gap-2 text-xs font-semibold text-[#485C50]"
+              className="mb-6 flex items-center gap-2 text-xs font-semibold text-[#475569]"
             >
-              <Link href="/" className="hover:text-[#1B4D2E] hover:underline">
+              <Link href="/" className="hover:text-[#0B214B] hover:underline">
                 {t(NEWS_PAGE_CONTENT.breadcrumbHome)}
               </Link>
               <span aria-hidden="true">/</span>
-              <span className="font-bold text-[#1B4D2E]">
+              <span className="font-bold text-[#0B214B]">
                 {t(NEWS_PAGE_CONTENT.breadcrumbNews)}
               </span>
             </nav>
@@ -85,8 +85,8 @@ export function NewsListClient({
                     onClick={() => setActiveCategory(category.id)}
                     className={`rounded-lg border px-4 py-2 text-xs font-bold tracking-wide transition-all duration-200 sm:text-sm cursor-pointer ${
                       active
-                        ? 'border-[#1B4D2E] bg-[#1B4D2E] text-white shadow-sm'
-                        : 'border-[#E2EAE3] bg-[#FFFFFF] text-[#485C50] hover:border-[#C9A24B] hover:text-[#1B4D2E]'
+                        ? 'border-[#0B214B] bg-[#0B214B] text-white shadow-sm'
+                        : 'border-[#DCE3EE] bg-[#FFFFFF] text-[#475569] hover:border-[#C9A24B] hover:text-[#0B214B]'
                     }`}
                   >
                     {t(category.label)}
@@ -103,10 +103,10 @@ export function NewsListClient({
         <Container key={activeCategory} className="animate-fade-up space-y-10">
           {featuredArticle ? (
             <ScrollReveal>
-              <article className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)] lg:grid-cols-12">
+              <article className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(11,33,75,0.16)] lg:grid-cols-12">
                 <Link
                   href={`/news/${featuredArticle.slug}`}
-                  className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7] lg:col-span-6 lg:aspect-auto lg:min-h-[340px]"
+                  className="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F7FB] lg:col-span-6 lg:aspect-auto lg:min-h-[340px]"
                 >
                   <FramedImage
                     src={featuredArticle.coverImage}
@@ -117,28 +117,28 @@ export function NewsListClient({
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
-                  <span className="absolute top-4 left-4 rounded-md bg-[#1B4D2E] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#F4A922]">
+                  <span className="absolute top-4 left-4 rounded-md bg-[#0B214B] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#F4AF12]">
                     {t(NEWS_PAGE_CONTENT.featuredLabel)}
                   </span>
                 </Link>
 
                 <div className="flex flex-col justify-between p-6 sm:p-8 lg:col-span-6 lg:p-10">
                   <div>
-                    <div className="flex flex-wrap items-center gap-3 text-xs text-[#485C50]">
-                      <span className="rounded border border-[#E2EAE3] bg-[#F8FAF7] px-2.5 py-1 font-bold uppercase tracking-wider text-[#9E7B2F]">
+                    <div className="flex flex-wrap items-center gap-3 text-xs text-[#475569]">
+                      <span className="rounded border border-[#DCE3EE] bg-[#F5F7FB] px-2.5 py-1 font-bold uppercase tracking-wider text-[#9E7B2F]">
                         {t(featuredArticle.categoryLabel)}
                       </span>
                       <span className="inline-flex items-center gap-1.5">
-                        <Calendar className="h-3.5 w-3.5 text-[#1B4D2E]" aria-hidden="true" />
+                        <Calendar className="h-3.5 w-3.5 text-[#0B214B]" aria-hidden="true" />
                         {formatDate(featuredArticle.publishedAt)}
                       </span>
                       <span className="inline-flex items-center gap-1.5">
-                        <Clock className="h-3.5 w-3.5 text-[#1B4D2E]" aria-hidden="true" />
+                        <Clock className="h-3.5 w-3.5 text-[#0B214B]" aria-hidden="true" />
                         {featuredArticle.readTimeMinutes} {t(NEWS_PAGE_CONTENT.minReadLabel)}
                       </span>
                     </div>
 
-                    <h2 className="mt-4 text-2xl font-extrabold leading-snug text-[#1B4D2E]">
+                    <h2 className="mt-4 text-2xl font-extrabold leading-snug text-[#0B214B]">
                       <Link
                         href={`/news/${featuredArticle.slug}`}
                         className="hover:underline"
@@ -147,15 +147,15 @@ export function NewsListClient({
                       </Link>
                     </h2>
 
-                    <p className="mt-3 text-sm leading-relaxed text-[#485C50] sm:text-base">
+                    <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
                       {t(featuredArticle.excerpt)}
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-[#E2EAE3]">
+                  <div className="mt-6 pt-4 border-t border-[#DCE3EE]">
                     <Link
                       href={`/news/${featuredArticle.slug}`}
-                      className="inline-flex items-center gap-2 rounded-lg bg-[#F4A922] px-5 py-2.5 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md"
+                      className="inline-flex items-center gap-2 rounded-lg bg-[#F4AF12] px-5 py-2.5 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
                     >
                       <span>{t(NEWS_PAGE_CONTENT.readMoreLabel)}</span>
                       <ArrowRight
@@ -173,10 +173,10 @@ export function NewsListClient({
             <div className="grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3">
               {remainingArticles.map((article, idx) => (
                 <ScrollReveal key={article.slug} delay={idx * 80}>
-                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(27,77,46,0.16)]">
+                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#C9A24B] hover:shadow-[0_14px_34px_-12px_rgba(11,33,75,0.16)]">
                     <Link
                       href={`/news/${article.slug}`}
-                      className="relative aspect-[4/3] w-full overflow-hidden bg-[#F8FAF7]"
+                      className="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F7FB]"
                     >
                       <FramedImage
                         src={article.coverImage}
@@ -190,17 +190,17 @@ export function NewsListClient({
 
                     <div className="flex flex-1 flex-col justify-between p-6">
                       <div>
-                        <div className="flex flex-wrap items-center gap-2.5 text-xs text-[#485C50]">
-                          <span className="rounded border border-[#E2EAE3] bg-[#F8FAF7] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
+                        <div className="flex flex-wrap items-center gap-2.5 text-xs text-[#475569]">
+                          <span className="rounded border border-[#DCE3EE] bg-[#F5F7FB] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
                             {t(article.categoryLabel)}
                           </span>
                           <span className="inline-flex items-center gap-1">
-                            <Calendar className="h-3.5 w-3.5 text-[#1B4D2E]" aria-hidden="true" />
+                            <Calendar className="h-3.5 w-3.5 text-[#0B214B]" aria-hidden="true" />
                             {formatDate(article.publishedAt)}
                           </span>
                         </div>
 
-                        <h3 className="mt-3 text-lg font-extrabold leading-snug text-[#1B4D2E]">
+                        <h3 className="mt-3 text-lg font-extrabold leading-snug text-[#0B214B]">
                           <Link
                             href={`/news/${article.slug}`}
                             className="hover:underline"
@@ -209,15 +209,15 @@ export function NewsListClient({
                           </Link>
                         </h3>
 
-                        <p className="mt-2 text-sm leading-relaxed text-[#485C50]">
+                        <p className="mt-2 text-sm leading-relaxed text-[#475569]">
                           {t(article.excerpt)}
                         </p>
                       </div>
 
-                      <div className="mt-5 border-t border-[#E2EAE3] pt-4">
+                      <div className="mt-5 border-t border-[#DCE3EE] pt-4">
                         <Link
                           href={`/news/${article.slug}`}
-                          className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+                          className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
                         >
                           <span>{t(NEWS_PAGE_CONTENT.readMoreLabel)}</span>
                           <ArrowRight

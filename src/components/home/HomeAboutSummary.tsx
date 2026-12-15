@@ -58,46 +58,46 @@ export function HomeAboutSummary({ photos }: HomeAboutSummaryProps) {
         <ScrollReveal>
           <MangoDivider />
 
-          <p className="mx-auto mt-5 max-w-3xl text-center text-base leading-8 text-[#2B4635]">
+          <p className="mx-auto mt-5 max-w-3xl text-center text-base leading-8 text-[#1E3357]">
             {t(summaryParagraph)}
           </p>
         </ScrollReveal>
 
         {/* Clean Borderless Animated Key Figures Bar */}
         <ScrollReveal delay={80}>
-          <div className="mx-auto mt-9 grid max-w-4xl grid-cols-2 gap-6 border-y border-[#E2EAE3] py-6 text-center sm:grid-cols-4">
+          <div className="mx-auto mt-9 grid max-w-4xl grid-cols-2 gap-6 border-y border-[#DCE3EE] py-6 text-center sm:grid-cols-4">
             <div>
-              <div className="text-2xl font-extrabold text-[#1B4D2E] sm:text-3xl">
+              <div className="text-2xl font-extrabold text-[#0B214B] sm:text-3xl">
                 <AnimatedCounter target={8} suffix="+" />
               </div>
-              <div className="mt-1 text-xs font-semibold text-[#485C50] sm:text-sm">
+              <div className="mt-1 text-xs font-semibold text-[#475569] sm:text-sm">
                 {t({ en: 'Cold-Drying Chambers', vi: 'Buồng Sấy Lạnh' })}
               </div>
             </div>
 
             <div>
-              <div className="text-2xl font-extrabold text-[#1B4D2E] sm:text-3xl">
+              <div className="text-2xl font-extrabold text-[#0B214B] sm:text-3xl">
                 <AnimatedCounter target={100} suffix="%" />
               </div>
-              <div className="mt-1 text-xs font-semibold text-[#485C50] sm:text-sm">
+              <div className="mt-1 text-xs font-semibold text-[#475569] sm:text-sm">
                 {t({ en: 'An Giang Mangoes', vi: 'Xoài Tươi An Giang' })}
               </div>
             </div>
 
             <div>
-              <div className="text-2xl font-extrabold text-[#1B4D2E] sm:text-3xl">
+              <div className="text-2xl font-extrabold text-[#0B214B] sm:text-3xl">
                 15–18%
               </div>
-              <div className="mt-1 text-xs font-semibold text-[#485C50] sm:text-sm">
+              <div className="mt-1 text-xs font-semibold text-[#475569] sm:text-sm">
                 {t({ en: 'Target Moisture', vi: 'Độ Ẩm Chuẩn' })}
               </div>
             </div>
 
             <div>
-              <div className="text-2xl font-extrabold text-[#1B4D2E] sm:text-3xl">
+              <div className="text-2xl font-extrabold text-[#0B214B] sm:text-3xl">
                 <AnimatedCounter target={12} />
               </div>
-              <div className="mt-1 text-xs font-semibold text-[#485C50] sm:text-sm">
+              <div className="mt-1 text-xs font-semibold text-[#475569] sm:text-sm">
                 {t({ en: 'Months Shelf Life', vi: 'Tháng Hạn Sử Dụng' })}
               </div>
             </div>
@@ -108,7 +108,7 @@ export function HomeAboutSummary({ photos }: HomeAboutSummaryProps) {
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
           {photoList.map((photo, idx) => (
             <ScrollReveal key={`${photo.src}-${idx}`} delay={idx * 90}>
-              <div className="group relative aspect-square w-full overflow-hidden rounded-xl border border-[#E2EAE3]/80 bg-[#F8FAF7] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(27,77,46,0.22)]">
+              <div className="group relative aspect-square w-full overflow-hidden rounded-xl border border-[#DCE3EE]/80 bg-[#F5F7FB] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(11,33,75,0.22)]">
                 <FramedImage
                   src={photo.src}
                   alt={t(photo.alt)}
@@ -126,7 +126,7 @@ export function HomeAboutSummary({ photos }: HomeAboutSummaryProps) {
           <div className="mt-8 text-center">
             <Link
               href="/about"
-              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#1B4D2E] transition-colors hover:text-[#9E7B2F]"
+              className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
             >
               <span>
                 {t({

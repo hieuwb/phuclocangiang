@@ -18,13 +18,13 @@ export function LanguageSwitcher({ compact = false }: LanguageSwitcherProps) {
 
   return (
     <div
-      className="inline-flex items-center rounded-lg border border-[#E2EAE3] bg-[#F8FAF7] p-0.5"
+      className="inline-flex items-center rounded-lg border border-[#DCE3EE] bg-[#F5F7FB] p-0.5"
       role="group"
       aria-label="Language switcher"
     >
       {!compact ? (
         <span
-          className="hidden sm:inline-flex items-center pl-2 pr-1 text-[#485C50]"
+          className="hidden sm:inline-flex items-center pl-2 pr-1 text-[#475569]"
           aria-hidden="true"
         >
           <Globe className="h-3.5 w-3.5" />
@@ -36,8 +36,8 @@ export function LanguageSwitcher({ compact = false }: LanguageSwitcherProps) {
         aria-pressed={locale === 'en'}
         className={`rounded-md px-2.5 py-1 text-xs font-bold tracking-wide transition-colors cursor-pointer ${
           locale === 'en'
-            ? 'bg-[#1B4D2E] text-white'
-            : 'text-[#485C50] hover:text-[#1B4D2E]'
+            ? 'bg-[#0B214B] text-white'
+            : 'text-[#475569] hover:text-[#0B214B]'
         }`}
       >
         EN
@@ -48,8 +48,8 @@ export function LanguageSwitcher({ compact = false }: LanguageSwitcherProps) {
         aria-pressed={locale === 'vi'}
         className={`rounded-md px-2.5 py-1 text-xs font-bold tracking-wide transition-colors cursor-pointer ${
           locale === 'vi'
-            ? 'bg-[#1B4D2E] text-white'
-            : 'text-[#485C50] hover:text-[#1B4D2E]'
+            ? 'bg-[#0B214B] text-white'
+            : 'text-[#475569] hover:text-[#0B214B]'
         }`}
       >
         VI

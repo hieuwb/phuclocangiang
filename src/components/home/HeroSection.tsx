@@ -51,7 +51,7 @@ export function HeroSection({ slides }: HeroSectionProps) {
       }
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      className="relative h-[480px] w-full overflow-hidden bg-[#F8FAF7] sm:h-[540px] lg:h-[600px]"
+      className="relative h-[480px] w-full overflow-hidden bg-[#F5F7FB] sm:h-[540px] lg:h-[600px]"
     >
       {/* Stacked Full-Bleed Ken Burns Slides */}
       {slideList.map((slide, idx) => {
@@ -92,24 +92,24 @@ export function HeroSection({ slides }: HeroSectionProps) {
         <Container className="w-full">
           <div
             key={activeSlide.id}
-            className="animate-fade-up max-w-xl rounded-2xl border border-[#E2EAE3] bg-[#FFFFFF]/92 p-6 shadow-xl backdrop-blur-md sm:p-8"
+            className="animate-fade-up max-w-xl rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF]/92 p-6 shadow-xl backdrop-blur-md sm:p-8"
           >
             <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#9E7B2F]">
               {t(activeSlide.tag)}
             </p>
 
-            <h1 className="mt-2.5 text-2xl font-extrabold leading-[1.18] tracking-tight text-[#1B4D2E] sm:text-3xl lg:text-[2.35rem]">
+            <h1 className="mt-2.5 text-2xl font-extrabold leading-[1.18] tracking-tight text-[#0B214B] sm:text-3xl lg:text-[2.35rem]">
               {t(activeSlide.title)}
             </h1>
 
-            <p className="mt-3 text-sm leading-relaxed text-[#485C50] sm:text-base">
+            <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
               {t(activeSlide.subtitle)}
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link
                 href={activeSlide.primaryHref}
-                className="group inline-flex items-center justify-center gap-2 rounded-lg bg-[#F4A922] px-5 py-3 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#DE9516] hover:shadow-md"
+                className="group inline-flex items-center justify-center gap-2 rounded-lg bg-[#F4AF12] px-5 py-3 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
               >
                 <span>{t(activeSlide.primaryLabel)}</span>
                 <ArrowRight
@@ -120,7 +120,7 @@ export function HeroSection({ slides }: HeroSectionProps) {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-lg border-2 border-[#1B4D2E] bg-[#FFFFFF] px-5 py-2.5 text-sm font-bold text-[#1B4D2E] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#1B4D2E] hover:text-white"
+                className="inline-flex items-center justify-center rounded-lg border-2 border-[#0B214B] bg-[#FFFFFF] px-5 py-2.5 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#0B214B] hover:text-white"
               >
                 {secondaryCtaLabel}
               </Link>
@@ -136,7 +136,7 @@ export function HeroSection({ slides }: HeroSectionProps) {
             type="button"
             onClick={goToPrev}
             aria-label={locale === 'en' ? 'Previous slide' : 'Ảnh trước'}
-            className="hidden sm:inline-flex absolute top-1/2 left-4 z-30 h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#E2EAE3] bg-[#FFFFFF]/90 text-[#1B4D2E] shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-[#C9A24B] hover:bg-[#FFFFFF] cursor-pointer"
+            className="hidden sm:inline-flex absolute top-1/2 left-4 z-30 h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#DCE3EE] bg-[#FFFFFF]/90 text-[#0B214B] shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-[#C9A24B] hover:bg-[#FFFFFF] cursor-pointer"
           >
             <ChevronLeft className="h-5 w-5" aria-hidden="true" />
           </button>
@@ -145,7 +145,7 @@ export function HeroSection({ slides }: HeroSectionProps) {
             type="button"
             onClick={goToNext}
             aria-label={locale === 'en' ? 'Next slide' : 'Ảnh tiếp theo'}
-            className="hidden sm:inline-flex absolute top-1/2 right-4 z-30 h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#E2EAE3] bg-[#FFFFFF]/90 text-[#1B4D2E] shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-[#C9A24B] hover:bg-[#FFFFFF] cursor-pointer"
+            className="hidden sm:inline-flex absolute top-1/2 right-4 z-30 h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#DCE3EE] bg-[#FFFFFF]/90 text-[#0B214B] shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-[#C9A24B] hover:bg-[#FFFFFF] cursor-pointer"
           >
             <ChevronRight className="h-5 w-5" aria-hidden="true" />
           </button>
@@ -174,7 +174,7 @@ export function HeroSection({ slides }: HeroSectionProps) {
                       style={{
                         animationPlayState: isPaused ? 'paused' : 'running',
                       }}
-                      className="animate-slide-progress block h-full origin-left rounded-full bg-[#F4A922]"
+                      className="animate-slide-progress block h-full origin-left rounded-full bg-[#F4AF12]"
                     />
                   ) : null}
                 </button>
