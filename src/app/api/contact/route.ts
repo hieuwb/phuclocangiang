@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { COMPANY_INFO } from '@/data/company';
 import { PRODUCT_INQUIRY_OPTIONS } from '@/data/contact';
 
 interface ContactRequestPayload {
@@ -15,6 +16,126 @@ interface ContactRequestPayload {
 }
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const MAX_BODY_BYTES = 16 * 1024;
+const RATE_LIMIT_MAX = 5;
+const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
+const RATE_LIMIT_MAX_KEYS = 2000;
+const UPSTREAM_TIMEOUT_MS = 10_000;
+
+const rateLimitStore = new Map<string, number[]>();
+
+function jsonResponse(
+  body: Record<string, unknown>,
+  status: number,
+  extraHeaders?: Record<string, string>,
+) {
+  return NextResponse.json(body, {
+    status,
+    headers: {
+      'Cache-Control': 'no-store',
+      ...extraHeaders,
+    },
+  });
+}
+
+function getClientIp(request: Request): string {
+  const forwardedFor = request.headers.get('x-forwarded-for');
+  if (forwardedFor) {
+    const firstIp = forwardedFor.split(',')[0]?.trim();
+    if (firstIp) return firstIp;
+  }
+  const realIp = request.headers.get('x-real-ip')?.trim();
+  return realIp || 'unknown';
+}
+
+function checkRateLimit(ip: string): { allowed: boolean; retryAfterSeconds: number } {
+  const now = Date.now();
+  const windowStart = now - RATE_LIMIT_WINDOW_MS;
+
+  if (rateLimitStore.size > RATE_LIMIT_MAX_KEYS) {
+    for (const [key, timestamps] of rateLimitStore.entries()) {
+      const active = timestamps.filter((ts) => ts > windowStart);
+      if (active.length === 0) {
+        rateLimitStore.delete(key);
+      } else {
+        rateLimitStore.set(key, active);
+      }
+    }
+    while (rateLimitStore.size >= RATE_LIMIT_MAX_KEYS) {
+      const oldestKey = rateLimitStore.keys().next().value;
+      if (!oldestKey) break;
+      rateLimitStore.delete(oldestKey);
+    }
+  }
+
+  const recent = (rateLimitStore.get(ip) ?? []).filter((ts) => ts > windowStart);
+  if (recent.length >= RATE_LIMIT_MAX) {
+    const oldest = recent[0] ?? now;
+    const retryAfterSeconds = Math.max(
+      1,
+      Math.ceil((oldest + RATE_LIMIT_WINDOW_MS - now) / 1000),
+    );
+    rateLimitStore.set(ip, recent);
+    return { allowed: false, retryAfterSeconds };
+  }
+
+  recent.push(now);
+  rateLimitStore.set(ip, recent);
+  return { allowed: true, retryAfterSeconds: 0 };
+}
+
+function isAllowedOrigin(request: Request): boolean {
+  const allowedOrigins = new Set<string>();
+
+  const host = (
+    request.headers.get('x-forwarded-host') ||
+    request.headers.get('host') ||
+    ''
+  )
+    .split(',')[0]
+    ?.trim();
+
+  if (host) {
+    allowedOrigins.add(`https://${host}`);
+    allowedOrigins.add(`http://${host}`);
+  }
+
+  for (const candidate of [
+    process.env.NEXT_PUBLIC_SITE_URL,
+    COMPANY_INFO.contact.website,
+  ]) {
+    if (!candidate) continue;
+    try {
+      allowedOrigins.add(new URL(candidate).origin);
+    } catch {
+      // Ignore malformed env origin
+    }
+  }
+
+  const originHeader = request.headers.get('origin')?.trim();
+  if (originHeader) {
+    try {
+      return allowedOrigins.has(new URL(originHeader).origin);
+    } catch {
+      return false;
+    }
+  }
+
+  const refererHeader = request.headers.get('referer')?.trim();
+  if (refererHeader) {
+    try {
+      return allowedOrigins.has(new URL(refererHeader).origin);
+    } catch {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+function stripHeaderLineBreaks(value: string): string {
+  return value.replace(/[\r\n]+/g, ' ').trim();
+}
 
 const FIELD_LIMITS = {
   nameMin: 2,
@@ -127,8 +248,12 @@ async function sendViaResend(
   }
 
   const productLabel = resolveProductLabel(data.product);
+  const safeSubject = stripHeaderLineBreaks(
+    `[Quote Inquiry] ${data.name} (${data.countryOrProvince}) — ${productLabel}`,
+  );
   const response = await fetch('https://api.resend.com/emails', {
     method: 'POST',
+    signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
     headers: {
       Authorization: `Bearer ${apiKey}`,
       'Content-Type': 'application/json',
@@ -137,7 +262,7 @@ async function sendViaResend(
       from: fromEmail,
       to: [toEmail],
       reply_to: data.email,
-      subject: `[Quote Inquiry] ${data.name} (${data.countryOrProvince}) — ${productLabel}`,
+      subject: safeSubject,
       text: summaryText,
       html: buildInquiryHtml(data),
     }),
@@ -161,6 +286,7 @@ async function sendViaTelegram(summaryText: string): Promise<boolean> {
 
   const response = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
     method: 'POST',
+    signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
     headers: {
       'Content-Type': 'application/json',
     },
@@ -179,27 +305,62 @@ async function sendViaTelegram(summaryText: string): Promise<boolean> {
 }
 
 export async function POST(request: Request) {
+  if (!isAllowedOrigin(request)) {
+    return jsonResponse({ ok: false, error: 'Forbidden origin.' }, 403);
+  }
+
+  const contentType = request.headers.get('content-type')?.toLowerCase() ?? '';
+  if (!contentType.includes('application/json')) {
+    return jsonResponse(
+      { ok: false, error: 'Unsupported content type. Expected application/json.' },
+      415,
+    );
+  }
+
+  const contentLengthHeader = request.headers.get('content-length');
+  if (contentLengthHeader) {
+    const declaredLength = Number(contentLengthHeader);
+    if (Number.isFinite(declaredLength) && declaredLength > MAX_BODY_BYTES) {
+      return jsonResponse({ ok: false, error: 'Request payload is too large.' }, 413);
+    }
+  }
+
+  const clientIp = getClientIp(request);
+  const rateStatus = checkRateLimit(clientIp);
+  if (!rateStatus.allowed) {
+    return jsonResponse(
+      { ok: false, error: 'Too many quote requests. Please try again later.' },
+      429,
+      { 'Retry-After': String(rateStatus.retryAfterSeconds) },
+    );
+  }
+
+  let rawText: string;
+  try {
+    rawText = await request.text();
+  } catch {
+    return jsonResponse({ ok: false, error: 'Unable to read request body.' }, 400);
+  }
+
+  if (Buffer.byteLength(rawText, 'utf8') > MAX_BODY_BYTES) {
+    return jsonResponse({ ok: false, error: 'Request payload is too large.' }, 413);
+  }
+
   let rawBody: Record<string, unknown>;
   try {
-    const parsed = await request.json();
+    const parsed: unknown = JSON.parse(rawText);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-      return NextResponse.json(
-        { ok: false, error: 'Invalid request payload.' },
-        { status: 400 },
-      );
+      return jsonResponse({ ok: false, error: 'Invalid request payload.' }, 400);
     }
     rawBody = parsed as Record<string, unknown>;
   } catch {
-    return NextResponse.json(
-      { ok: false, error: 'Malformed JSON request body.' },
-      { status: 400 },
-    );
+    return jsonResponse({ ok: false, error: 'Malformed JSON request body.' }, 400);
   }
 
   // Honeypot anti-spam check: silently succeed without dispatching notifications
   const websiteUrl = sanitizeString(rawBody.websiteUrl);
   if (websiteUrl.length > 0) {
-    return NextResponse.json({ ok: true }, { status: 200 });
+    return jsonResponse({ ok: true }, 200);
   }
 
   const payload: Omit<ContactRequestPayload, 'websiteUrl'> = {
@@ -260,13 +421,13 @@ export async function POST(request: Request) {
   }
 
   if (Object.keys(fieldErrors).length > 0) {
-    return NextResponse.json(
+    return jsonResponse(
       {
         ok: false,
         error: Object.values(fieldErrors)[0],
         fieldErrors,
       },
-      { status: 400 },
+      400,
     );
   }
 
@@ -288,7 +449,7 @@ export async function POST(request: Request) {
         ...payload,
       }),
     );
-    return NextResponse.json({ ok: true, delivery: 'logged' }, { status: 200 });
+    return jsonResponse({ ok: true, delivery: 'logged' }, 200);
   }
 
   const summaryText = buildInquirySummaryText(payload);
@@ -318,21 +479,21 @@ export async function POST(request: Request) {
   }
 
   if (deliveredChannels.length === 0) {
-    return NextResponse.json(
+    return jsonResponse(
       {
         ok: false,
         error:
           'Unable to deliver inquiry right now. Please reach us directly via email or WhatsApp.',
       },
-      { status: 502 },
+      502,
     );
   }
 
-  return NextResponse.json(
+  return jsonResponse(
     {
       ok: true,
       delivery: deliveredChannels.join('+'),
     },
-    { status: 200 },
+    200,
   );
 }

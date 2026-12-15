@@ -29,6 +29,8 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { FramedImage } from '@/components/ui/FramedImage';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 
+const YOUTUBE_ID_REGEX = /^[A-Za-z0-9_-]{11}$/;
+
 export function GalleryPageClient({
   photos = GALLERY_PHOTOS,
   videos = GALLERY_VIDEOS,
@@ -264,7 +266,11 @@ export function GalleryPageClient({
               {/* YouTube Video Grid */}
               <div className="grid grid-cols-1 gap-7 md:grid-cols-2">
                 {videos.map((video) => {
-                  const isPlaying = Boolean(activeVideoIds[video.id]);
+                  const hasValidYoutubeId = YOUTUBE_ID_REGEX.test(
+                    video.youtubeId.trim(),
+                  );
+                  const isPlaying =
+                    hasValidYoutubeId && Boolean(activeVideoIds[video.id]);
                   return (
                     <article
                       key={video.id}
@@ -273,8 +279,9 @@ export function GalleryPageClient({
                       <div className="relative aspect-video w-full overflow-hidden bg-[#F5F7FB]">
                         {isPlaying ? (
                           <iframe
-                            src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0`}
+                            src={`https://www.youtube-nocookie.com/embed/${video.youtubeId.trim()}?autoplay=1&rel=0`}
                             title={t(video.title)}
+                            referrerPolicy="strict-origin-when-cross-origin"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
                             className="h-full w-full border-0"

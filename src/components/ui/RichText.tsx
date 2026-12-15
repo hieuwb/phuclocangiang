@@ -26,6 +26,34 @@ interface LinkMarkValue {
   href?: string;
 }
 
+const SAFE_LINK_PROTOCOLS = new Set(['https:', 'http:', 'mailto:', 'tel:']);
+
+function sanitizeHref(rawHref?: string): { href: string; isExternal: boolean } {
+  const trimmed = rawHref?.trim() ?? '';
+  if (!trimmed) {
+    return { href: '#', isExternal: false };
+  }
+
+  if (trimmed.startsWith('/') && !trimmed.startsWith('//')) {
+    return { href: trimmed, isExternal: false };
+  }
+  if (trimmed.startsWith('#')) {
+    return { href: trimmed, isExternal: false };
+  }
+
+  try {
+    const parsed = new URL(trimmed);
+    if (!SAFE_LINK_PROTOCOLS.has(parsed.protocol)) {
+      return { href: '#', isExternal: false };
+    }
+    const isExternal =
+      parsed.protocol === 'https:' || parsed.protocol === 'http:';
+    return { href: parsed.toString(), isExternal };
+  } catch {
+    return { href: '#', isExternal: false };
+  }
+}
+
 const portableTextComponents: Partial<PortableTextReactComponents> = {
   block: {
     h2: ({ children }) => (
@@ -77,8 +105,7 @@ const portableTextComponents: Partial<PortableTextReactComponents> = {
     em: ({ children }) => <em className="italic">{children}</em>,
     link: ({ children, value }) => {
       const linkValue = value as LinkMarkValue | undefined;
-      const href = linkValue?.href || '#';
-      const isExternal = href.startsWith('http');
+      const { href, isExternal } = sanitizeHref(linkValue?.href);
       return (
         <a
           href={href}
