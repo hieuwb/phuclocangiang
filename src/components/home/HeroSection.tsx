@@ -75,7 +75,10 @@ export function HeroSection({ slides }: HeroSectionProps) {
               sizes="100vw"
               style={
                 slide.imagePosition
-                  ? { objectPosition: slide.imagePosition }
+                  ? {
+                      objectPosition: slide.imagePosition,
+                      transformOrigin: slide.imagePosition,
+                    }
                   : undefined
               }
               className={`object-cover ${isActive ? 'animate-ken-burns' : ''}`}

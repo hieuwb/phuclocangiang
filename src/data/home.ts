@@ -63,6 +63,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       vi: 'Đĩa xoài sấy dẻo An Giang vàng óng tự nhiên',
     },
     imageFit: 'cover',
+    imagePosition: 'center 60%',
     tag: {
       en: 'An Giang Specialty • Domestic & Export',
       vi: 'Đặc Sản An Giang • Nội Địa & Xuất Khẩu',
@@ -125,6 +126,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       vi: 'Túi bán lẻ và thùng carton đóng sẵn chờ giao toàn quốc và xuất khẩu',
     },
     imageFit: 'cover',
+    imagePosition: 'center bottom',
     tag: {
       en: 'Retail Pouches • 5kg–10kg Cartons • OEM',
       vi: 'Túi Bán Lẻ • Thùng Sỉ 5kg–10kg • OEM',
