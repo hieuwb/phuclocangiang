@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="FDA Export Readiness Compliance">
+  <rect x="8" y="16" width="104" height="88" rx="16" fill="#FFFFFF" stroke="#1B3B6F" stroke-width="3.5"/>
+  <rect x="15" y="23" width="90" height="74" rx="11" fill="#F8FAF7" stroke="#C9A24B" stroke-width="1.5"/>
+  <rect x="23" y="34" width="74" height="32" rx="6" fill="#1B3B6F"/>
+  <text x="60" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" letter-spacing="2">FDA</text>
+  <line x1="27" y1="76" x2="93" y2="76" stroke="#C9A24B" stroke-width="2"/>
+  <text x="60" y="89" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="800" fill="#1B4D2E" letter-spacing="0.8">EXPORT READY</text>
+</svg>
