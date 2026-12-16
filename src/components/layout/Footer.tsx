@@ -46,7 +46,7 @@ export function Footer() {
                 <div className="text-lg font-extrabold text-[#0B214B]">
                   {t(COMPANY_INFO.brandName)}
                 </div>
-                <div className="text-xs font-bold uppercase tracking-[0.12em] text-[#9E7B2F]">
+                <div className="text-xs font-bold leading-snug text-[#9E7B2F]">
                   {t(COMPANY_INFO.brandTagline)}
                 </div>
               </div>

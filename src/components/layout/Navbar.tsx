@@ -124,7 +124,7 @@ export function Navbar() {
           {/* Brand Lockup */}
           <Link
             href="/"
-            className="flex min-w-0 items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0B214B] rounded-lg shrink-0"
+            className="flex min-w-0 max-w-[235px] sm:max-w-[280px] lg:max-w-[230px] xl:max-w-[285px] items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0B214B] rounded-lg"
             onClick={() => setMobileOpen(false)}
           >
             <Image
@@ -140,7 +140,7 @@ export function Navbar() {
               <div className="truncate text-base font-extrabold tracking-tight text-[#0B214B] sm:text-lg">
                 {t(COMPANY_INFO.brandName)}
               </div>
-              <div className="truncate text-[11px] font-bold uppercase tracking-[0.12em] text-[#9E7B2F]">
+              <div className="text-[10px] font-bold leading-snug text-[#9E7B2F] sm:text-[11px]">
                 {t(COMPANY_INFO.brandTagline)}
               </div>
             </div>

@@ -38,12 +38,12 @@ export const COMPANY_INFO = {
     en: 'Phuc Loc An Giang',
   } satisfies LocalizedText,
   brandTagline: {
-    vi: 'Trái Cây Sấy Cao Cấp',
-    en: 'Premium Dried Fruits',
+    vi: 'Nhà máy sản xuất trái cây sấy - Xoài sấy dẻo',
+    en: 'Dried Fruit & Soft-Dried Mango Factory',
   } satisfies LocalizedText,
   brandFull: {
-    vi: 'Phúc Lộc An Giang – Trái Cây Sấy Cao Cấp',
-    en: 'Phuc Loc An Giang – Premium Dried Fruits',
+    vi: 'Phúc Lộc An Giang – Nhà máy sản xuất trái cây sấy - Xoài sấy dẻo',
+    en: 'Phuc Loc An Giang – Dried Fruit & Soft-Dried Mango Factory',
   } satisfies LocalizedText,
   taxCode: '1702360950',
   address: {
