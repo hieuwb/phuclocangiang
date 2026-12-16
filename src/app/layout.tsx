@@ -31,6 +31,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const organizationJsonLd = buildOrganizationJsonLd();
+  const gaMeasurementId = (
+    process.env.GA_MEASUREMENT_ID ||
+    process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ||
+    process.env.NEXT_GA_MEASUREMENT_ID ||
+    ''
+  ).trim();
+  const clarityProjectId = (
+    process.env.CLARITY_PROJECT_ID ||
+    process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID ||
+    process.env.NEXT_CLARITY_PROJECT_ID ||
+    ''
+  ).trim();
 
   return (
     <html lang="vi" className={beVietnamPro.variable}>
@@ -46,7 +58,7 @@ export default function RootLayout({
         <LanguageProvider>
           <SiteShell>{children}</SiteShell>
         </LanguageProvider>
-        <AnalyticsScripts />
+        <AnalyticsScripts gaId={gaMeasurementId} clarityId={clarityProjectId} />
       </body>
     </html>
   );

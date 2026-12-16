@@ -21,6 +21,7 @@ import {
   PRODUCT_INQUIRY_OPTIONS,
 } from '@/data/contact';
 import { useLanguage } from '@/context/LanguageContext';
+import { trackLeadSubmission } from '@/lib/analytics';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
@@ -140,6 +141,11 @@ function QuoteFormFields({ initialProduct }: { initialProduct: string }) {
         return;
       }
 
+      trackLeadSubmission({
+        product: form.product,
+        locale,
+        pagePath: '/contact',
+      });
       setSubmitted(true);
     } catch {
       setErrorMessage(t(CONTACT_PAGE_CONTENT.form.errors.networkError));
