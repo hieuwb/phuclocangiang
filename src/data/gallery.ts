@@ -458,79 +458,22 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
 
 export const GALLERY_VIDEOS: GalleryVideoItem[] = [
   {
-    id: 'factory-overview-video',
-    youtubeId: 'dQw4w9WgXcQ',
+    id: 'product-origin-video',
+    youtubeId: '8AMrdl0v0r8',
     title: {
-      en: 'Phuc Loc An Giang Factory Walkthrough & Cold-Drying Line',
-      vi: 'Toàn Cảnh Nhà Máy Phúc Lộc An Giang & Dây Chuyền Sấy Lạnh',
+      en: 'Product Origin — An Giang Mango Orchard Sourcing',
+      vi: 'Nguồn Gốc Sản Phẩm — Vùng Nguyên Liệu Xoài Phúc Lộc An Giang',
     },
     description: {
-      en: 'A guided tour from our raw mango intake bay through stainless preparation rooms and 8+ cold-drying chambers.',
-      vi: 'Tham quan thực tế từ khu tiếp nhận xoài tươi đến phòng sơ chế inox và hệ thống 8+ buồng sấy lạnh khép kín.',
-    },
-    duration: '03:20',
-    categoryLabel: { en: 'Factory Tour', vi: 'Tham Quan Nhà Máy' },
-    posterImage: '/images/factory-entrance.webp',
-    posterAlt: {
-      en: 'Phuc Loc An Giang factory overview video thumbnail',
-      vi: 'Ảnh đại diện video toàn cảnh nhà máy Phúc Lộc An Giang',
-    },
-  },
-  {
-    id: 'cold-drying-process-video',
-    youtubeId: 'ysz5S6PUM-U',
-    title: {
-      en: 'Inside Our 8+ Cold-Drying Chambers: Moisture & Color Control',
-      vi: 'Bên Trong Hệ Thống Buồng Sấy Lạnh: Kiểm Soát Độ Ẩm & Màu Sắc',
-    },
-    description: {
-      en: 'How low-temperature dehumidification preserves natural golden hue and tender chewiness without scorching.',
-      vi: 'Cách công nghệ tách ẩm nhiệt độ thấp giữ nguyên màu vàng óng và độ dẻo mềm tự nhiên của lát xoài.',
-    },
-    duration: '02:45',
-    categoryLabel: { en: 'Production Tech', vi: 'Công Nghệ Sấy' },
-    posterImage: '/images/drying-corridor-01.webp',
-    posterAlt: {
-      en: 'Cold-drying chamber corridor video thumbnail',
-      vi: 'Ảnh đại diện video hành lang buồng sấy lạnh',
-    },
-  },
-  {
-    id: 'hygienic-sorting-video',
-    youtubeId: 'aqz-KE-bpKQ',
-    title: {
-      en: 'Cleanroom Grading & Quality Inspection of Soft-Dried Mango',
-      vi: 'Quy Trình Phân Loại & Kiểm Tra Chất Lượng Xoài Sấy Dẻo',
-    },
-    description: {
-      en: 'See how our QC team grades dried mango slices by color, softness, and uniform cut size before sealing.',
-      vi: 'Quy trình đội ngũ QC kiểm tra từng lát xoài về màu sắc, độ dẻo và kích thước trước khi đóng gói.',
-    },
-    duration: '02:15',
-    categoryLabel: { en: 'Quality Control', vi: 'Kiểm Soát Chất Lượng' },
-    posterImage: '/images/dried-mango-sorting.webp',
-    posterAlt: {
-      en: 'Dried mango sorting line video thumbnail',
-      vi: 'Ảnh đại diện video phân loại xoài sấy dẻo',
-    },
-  },
-  {
-    id: 'retail-bulk-packing-video',
-    youtubeId: 'M7lc1UVf-VE',
-    title: {
-      en: 'Retail Zipper Pouches, OEM Private Label & 10kg Export Cartons',
-      vi: 'Đóng Gói Túi Bán Lẻ, Gia Công OEM & Thùng Xuất Khẩu 10kg',
-    },
-    description: {
-      en: 'Overview of our enclosed packing room capabilities for domestic retail shelves and overseas container orders.',
-      vi: 'Giới thiệu năng lực đóng gói đa quy cách phục vụ bán lẻ nội địa và xuất khẩu quốc tế.',
+      en: 'Real footage from our partner mango orchards in An Giang, showing tree-ripened harvest selection and farm-to-factory transport for our soft-dried mango production.',
+      vi: 'Hình ảnh thực tế tại vùng trồng xoài liên kết của Phúc Lộc An Giang — từ tuyển chọn trái tươi đúng độ chín tại vườn đến thu gom vận chuyển về nhà xưởng chế biến xoài sấy dẻo.',
     },
     duration: '02:55',
-    categoryLabel: { en: 'Packaging & Dispatch', vi: 'Đóng Gói & Xuất Xưởng' },
-    posterImage: '/images/mango-sorting-packing-room-concept.webp',
+    categoryLabel: { en: 'Product Origin', vi: 'Nguồn Gốc Sản Phẩm' },
+    posterImage: '/images/orchard-mango-harvest-truck.webp',
     posterAlt: {
-      en: 'Mango sorting and packing room video thumbnail',
-      vi: 'Ảnh đại diện video phòng đóng gói xoài sấy',
+      en: 'Product origin video thumbnail showing fresh harvested mango crates in partner orchard',
+      vi: 'Ảnh đại diện video nguồn gốc sản phẩm với xe sọt xoài tươi thu hoạch tại vườn',
     },
   },
 ];

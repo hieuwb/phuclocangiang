@@ -264,7 +264,13 @@ export function GalleryPageClient({
           ) : (
             <div key={activeTab} className="animate-fade-up">
               {/* YouTube Video Grid */}
-              <div className="grid grid-cols-1 gap-7 md:grid-cols-2">
+              <div
+                className={
+                  videos.length === 1
+                    ? 'mx-auto grid max-w-2xl grid-cols-1 gap-7'
+                    : 'grid grid-cols-1 gap-7 md:grid-cols-2'
+                }
+              >
                 {videos.map((video) => {
                   const hasValidYoutubeId = YOUTUBE_ID_REGEX.test(
                     video.youtubeId.trim(),
@@ -343,10 +349,6 @@ export function GalleryPageClient({
                   );
                 })}
               </div>
-
-              <p className="mt-6 rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] px-4 py-3 text-xs text-[#475569]">
-                {t(GALLERY_PAGE_CONTENT.videoNotice)}
-              </p>
             </div>
           )}
         </Container>
