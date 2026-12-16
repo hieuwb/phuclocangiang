@@ -294,6 +294,38 @@ export const FACILITY_ZONES_CONTENT = {
       },
     },
     {
+      id: 'orchard-harvest-crates',
+      title: {
+        en: 'Farm-Gate Harvest Transport',
+        vi: 'Thu Gom Xoài Tươi Tại Vườn',
+      },
+      description: {
+        en: 'Ventilated plastic crates loaded cleanly at partner orchards for rapid farm-to-plant delivery.',
+        vi: 'Xoài tươi hái đúng độ già xếp ngay trong sọt thoáng khí, vận chuyển nhanh từ vườn về xưởng.',
+      },
+      image: '/images/orchard-mango-harvest-truck.webp',
+      imageAlt: {
+        en: 'Truck loaded with ventilated crates of fresh green mangoes in partner orchard',
+        vi: 'Xe chở đầy các sọt xoài tươi vừa thu hoạch ngay tại vườn trồng nguyên liệu',
+      },
+    },
+    {
+      id: 'orchard-mango-trees',
+      title: {
+        en: 'Contracted Mango Growing Zone',
+        vi: 'Vùng Trồng Xoài Liên Kết',
+      },
+      description: {
+        en: 'Mature orchard blocks managed for natural ripeness, clean fruit skin, and steady seasonal supply.',
+        vi: 'Vườn xoài trồng đúng quy chuẩn giúp quả sạch đẹp, độ chín đồng đều và nguồn cung ổn định quanh năm.',
+      },
+      image: '/images/orchard-mango-tree-harvest.webp',
+      imageAlt: {
+        en: 'Mature mango tree laden with fresh green mangoes in partner orchard',
+        vi: 'Cây xoài trưởng thành sai quả tại vùng nguyên liệu liên kết của nhà máy',
+      },
+    },
+    {
       id: 'covered-intake',
       title: {
         en: 'Covered Intake & Staging Bay',

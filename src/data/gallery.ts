@@ -117,6 +117,32 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     },
   },
   {
+    id: 'orchard-mango-harvest-truck',
+    category: 'intake',
+    src: '/images/orchard-mango-harvest-truck.webp',
+    title: {
+      en: 'Direct Orchard Harvest — Truckload of Mango Crates',
+      vi: 'Thu Hoạch Trực Tiếp Tại Vườn — Xe Sọt Xoài Tươi',
+    },
+    caption: {
+      en: 'Ventilated harvest crates packed with fresh green mangoes loaded straight from partner orchards.',
+      vi: 'Các sọt nhựa thoáng khí xếp đầy xoài tươi vừa thu hái ngay tại vùng nguyên liệu đối tác.',
+    },
+  },
+  {
+    id: 'orchard-mango-tree-harvest',
+    category: 'intake',
+    src: '/images/orchard-mango-tree-harvest.webp',
+    title: {
+      en: 'Mekong Delta Partner Orchard — Mature Mango Trees',
+      vi: 'Vườn Xoài Vùng Nguyên Liệu — Cây Sai Quả Đạt Chuẩn',
+    },
+    caption: {
+      en: 'Healthy mature mango trees in our contracted growing zone monitored for uniform ripeness and sweetness.',
+      vi: 'Cây xoài trưởng thành sai quả tại vùng trồng liên kết được theo dõi chặt độ già và độ ngọt.',
+    },
+  },
+  {
     id: 'covered-staging-area',
     category: 'intake',
     src: '/images/covered-staging-area.webp',
@@ -296,6 +322,19 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     caption: {
       en: 'QC operators in full protective gear hand-grade golden mango slices for color, softness, and cut quality.',
       vi: 'Nhân viên QC mặc đồ bảo hộ tuyển chọn thủ công từng lát xoài về màu sắc, độ dẻo và hình dáng.',
+    },
+  },
+  {
+    id: 'dried-mango-sorting-line-wide',
+    category: 'packing',
+    src: '/images/dried-mango-sorting-line-wide.webp',
+    title: {
+      en: 'Full Cleanroom 304 Stainless Sorting Line',
+      vi: 'Toàn Cảnh Chuyền Phân Loại Thành Phẩm Inox 304',
+    },
+    caption: {
+      en: 'Sanitized stainless-steel grading line staffed with cleanroom-attired workers inspecting batches before packing.',
+      vi: 'Đội ngũ công nhân mặc trang phục bảo hộ phòng sạch kiểm tra phân loại lô xoài sấy trên bàn inox 304.',
     },
   },
   {

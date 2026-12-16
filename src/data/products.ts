@@ -577,13 +577,13 @@ export const PRODUCTS: ProductItem[] = [
       en: 'Designed specifically for commercial kitchens, industrial bakeries, confectionery manufacturers, and beverage chains. Our diced (6x6mm, 8x8mm, 10x10mm) and narrow strip cuts hydrate evenly in batters and teas, retain natural golden mango flavor after baking, and eliminate manual prep labor on your production floor.',
       vi: 'Phát triển chuyên biệt cho bếp bánh, xưởng sản xuất ngũ cốc granola, nhà máy bánh kẹo và chuỗi đồ uống F&B. Quy cách cắt hạt lựu (6x6mm, 8x8mm, 10x10mm) và cắt sợi mảnh giúp giữ màu vàng đẹp khi nướng, ngấm hương đều khi pha chế và tiết kiệm tối đa nhân công sơ chế.',
     },
-    image: '/images/01_Xoai_say_deo_5_duong/site_dried-mango-closeup.webp',
+    image: '/images/dried-mango-sorting-line-wide.webp',
     imageAlt: {
-      en: 'Close-up of uniform cold-dried mango slices prepared for bakery and F&B ingredient supply',
-      vi: 'Cận cảnh lát xoài sấy dẻo đồng đều phục vụ nguyên liệu làm bánh và ngành F&B',
+      en: 'Cleanroom sorting team inspecting golden soft-dried mango slices on 304 stainless steel table',
+      vi: 'Đội ngũ phân loại mặc đồ bảo hộ kiểm tra những lát xoài sấy dẻo vàng óng trên bàn inox 304',
     },
     gallery: [
-      '/images/01_Xoai_say_deo_5_duong/site_dried-mango-closeup.webp',
+      '/images/dried-mango-sorting-line-wide.webp',
       '/images/01_Xoai_say_deo_5_duong/2711_12_1795748289123_33.webp',
       '/images/01_Xoai_say_deo_5_duong/album_photo_54.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_19_1793693547294_8617108833.webp',
