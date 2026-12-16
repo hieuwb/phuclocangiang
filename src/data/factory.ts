@@ -37,8 +37,8 @@ export const FACTORY_HERO_CONTENT = {
     vi: 'Hệ Thống Nhà Máy Sấy Lạnh Quy Chuẩn Cho Chất Lượng Ổn Định',
   } satisfies LocalizedText,
   subtitle: {
-    en: 'Located in Thanh Loc Commune, An Giang Province, our closed-loop processing plant combines 8+ cold-drying chambers, 304 stainless-steel preparation rooms, and strict lot traceability for domestic and export fulfillment.',
-    vi: 'Đặt tại xã Thạnh Lộc, tỉnh An Giang, nhà máy chế biến khép kín của chúng tôi vận hành hệ thống 8+ buồng sấy lạnh, phòng sơ chế inox 304 và quy trình truy xuất mã lô nghiêm ngặt cho thị trường nội địa và xuất khẩu.',
+    en: 'Located in Rach Gia, An Giang Province, our closed-loop processing plant combines 8+ cold-drying chambers, 304 stainless-steel preparation rooms, and strict lot traceability for domestic and export fulfillment.',
+    vi: 'Đặt xưởng sản xuất tại Rạch Giá, tỉnh An Giang, dây chuyền chế biến khép kín của chúng tôi vận hành hệ thống 8+ buồng sấy lạnh, phòng sơ chế inox 304 và quy trình truy xuất mã lô nghiêm ngặt cho thị trường nội địa và xuất khẩu.',
   } satisfies LocalizedText,
   primaryCta: {
     en: 'Request Factory Quote',
@@ -344,12 +344,12 @@ export const FACILITY_ZONES_CONTENT = {
     {
       id: 'plant-entrance',
       title: {
-        en: 'Thanh Loc Processing Complex',
-        vi: 'Mặt Tiền Cơ Sở Sản Xuất Thạnh Lộc',
+        en: 'Rach Gia Processing Facility',
+        vi: 'Cơ Sở Nhà Xưởng Sản Xuất Rạch Giá',
       },
       description: {
-        en: 'Located at No. 443 Phuoc Loi Hamlet, Thanh Loc Commune, An Giang Province, Vietnam.',
-        vi: 'Tọa lạc tại Số 443 ấp Phước Lợi, Xã Thạnh Lộc, Tỉnh An Giang, Việt Nam.',
+        en: 'Processing plant located at 397 170, Rach Gia, An Giang Province (Registered HQ: No. 443 Phuoc Loi Hamlet, Thanh Loc Commune).',
+        vi: 'Nhà xưởng đặt tại 397 170, Rạch Giá, Tỉnh An Giang (Trụ sở công ty: Số 443 ấp Phước Lợi, Xã Thạnh Lộc, Tỉnh An Giang).',
       },
       image: '/images/factory-entrance.webp',
       objectPosition: 'top',

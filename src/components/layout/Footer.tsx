@@ -144,7 +144,31 @@ export function Footer() {
                   className="mt-0.5 h-4 w-4 shrink-0 text-[#0B214B]"
                   aria-hidden="true"
                 />
-                <span>{t(COMPANY_INFO.address)}</span>
+                <span>
+                  <strong className="font-semibold text-[#0E1B33]">
+                    {t({ en: 'Headquarters', vi: 'Trụ sở' })}:
+                  </strong>{' '}
+                  {t(COMPANY_INFO.address)}
+                </span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <MapPin
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#0B214B]"
+                  aria-hidden="true"
+                />
+                <span>
+                  <strong className="font-semibold text-[#0E1B33]">
+                    {t({ en: 'Factory', vi: 'Nhà xưởng' })}:
+                  </strong>{' '}
+                  <a
+                    href={COMPANY_INFO.factoryMapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#0B214B] hover:underline"
+                  >
+                    {t(COMPANY_INFO.factoryAddress)}
+                  </a>
+                </span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-[#0B214B]" aria-hidden="true" />

@@ -16,7 +16,7 @@ interface LanguageContextValue {
   t: (text: LocalizedText) => string;
 }
 
-const STORAGE_KEY = 'plag-locale';
+const STORAGE_KEY = 'plag-locale-v2';
 const LOCALE_EVENT = 'plag-locale-change';
 
 const LanguageContext = createContext<LanguageContextValue | undefined>(undefined);
@@ -33,14 +33,14 @@ function subscribe(callback: () => void) {
 function getSnapshot(): Locale {
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
-    return saved === 'vi' ? 'vi' : 'en';
+    return saved === 'en' ? 'en' : 'vi';
   } catch {
-    return 'en';
+    return 'vi';
   }
 }
 
 function getServerSnapshot(): Locale {
-  return 'en';
+  return 'vi';
 }
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
@@ -60,7 +60,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const toggleLocale = useCallback(() => {
-    setLocale(locale === 'en' ? 'vi' : 'en');
+    setLocale(locale === 'vi' ? 'en' : 'vi');
   }, [locale, setLocale]);
 
   const t = useCallback((text: LocalizedText) => text[locale], [locale]);

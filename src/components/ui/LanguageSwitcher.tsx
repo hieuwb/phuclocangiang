@@ -32,18 +32,6 @@ export function LanguageSwitcher({ compact = false }: LanguageSwitcherProps) {
       ) : null}
       <button
         type="button"
-        onClick={() => handleSelect('en')}
-        aria-pressed={locale === 'en'}
-        className={`rounded-md px-2.5 py-1 text-xs font-bold tracking-wide transition-colors cursor-pointer ${
-          locale === 'en'
-            ? 'bg-[#0B214B] text-white'
-            : 'text-[#475569] hover:text-[#0B214B]'
-        }`}
-      >
-        EN
-      </button>
-      <button
-        type="button"
         onClick={() => handleSelect('vi')}
         aria-pressed={locale === 'vi'}
         className={`rounded-md px-2.5 py-1 text-xs font-bold tracking-wide transition-colors cursor-pointer ${
@@ -53,6 +41,18 @@ export function LanguageSwitcher({ compact = false }: LanguageSwitcherProps) {
         }`}
       >
         VI
+      </button>
+      <button
+        type="button"
+        onClick={() => handleSelect('en')}
+        aria-pressed={locale === 'en'}
+        className={`rounded-md px-2.5 py-1 text-xs font-bold tracking-wide transition-colors cursor-pointer ${
+          locale === 'en'
+            ? 'bg-[#0B214B] text-white'
+            : 'text-[#475569] hover:text-[#0B214B]'
+        }`}
+      >
+        EN
       </button>
     </div>
   );

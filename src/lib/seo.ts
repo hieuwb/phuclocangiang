@@ -64,7 +64,7 @@ export function buildPageMetadata(options: PageMetadataOptions): Metadata {
     `${COMPANY_INFO.brandFull.en} — ${COMPANY_INFO.brandFull.vi}`;
   const socialTitle = options.absoluteTitle
     ? options.title
-    : `${options.title} | ${COMPANY_INFO.brandName.en}`;
+    : `${options.title} | ${COMPANY_INFO.brandName.vi}`;
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -78,9 +78,9 @@ export function buildPageMetadata(options: PageMetadataOptions): Metadata {
       title: socialTitle,
       description: options.description,
       url: pageUrl,
-      siteName: `${COMPANY_INFO.brandFull.en} | ${COMPANY_INFO.brandName.vi}`,
-      locale: 'en_US',
-      alternateLocale: ['vi_VN'],
+      siteName: 'Phúc Lộc An Giang | Nhà máy sản xuất trái cây sấy - Xoài sấy dẻo',
+      locale: 'vi_VN',
+      alternateLocale: ['en_US'],
       type: options.type ?? 'website',
       images: [
         {
@@ -109,10 +109,10 @@ export function buildPageMetadata(options: PageMetadataOptions): Metadata {
 }
 
 export const HOME_METADATA: Metadata = buildPageMetadata({
-  title: `${COMPANY_INFO.brandFull.en} | Direct Cold-Dried Mango Manufacturer & Exporter`,
+  title: 'Phúc Lộc An Giang | Nhà máy sản xuất trái cây sấy - Xoài sấy dẻo',
   absoluteTitle: true,
   description:
-    'Direct cold-dried soft mango & tropical fruit plant in An Giang, Vietnam — retail packs, wholesale cartons & OEM private label. Nhà máy xoài sấy dẻo Phúc Lộc An Giang phục vụ nội địa & xuất khẩu.',
+    'Nhà máy sản xuất trái cây sấy - xoài sấy dẻo Phúc Lộc An Giang (An Giang, Việt Nam). Cung cấp túi bán lẻ, thùng sỉ 5kg–10kg và gia công OEM nội địa & xuất khẩu. Direct cold-dried soft mango manufacturer in An Giang, Vietnam.',
   path: '/',
   keywords: [
     'soft-dried mango supplier',
@@ -121,12 +121,11 @@ export const HOME_METADATA: Metadata = buildPageMetadata({
     'nhà máy xoài sấy dẻo',
   ],
   image: DEFAULT_OG_IMAGE,
-  imageAlt:
-    'Hygienic dried mango sorting and export packing room at Phuc Loc An Giang facility',
+  imageAlt: 'Xoài sấy dẻo vàng tự nhiên sản xuất trực tiếp tại nhà máy Phúc Lộc An Giang',
 });
 
 export const ABOUT_METADATA: Metadata = buildPageMetadata({
-  title: 'About Us & Cold-Drying Factory',
+  title: 'Về chúng tôi & Năng lực sản xuất',
   description:
     'Explore PHUC LOC AN GIANG ONE MEMBER CO., LTD — our closed-loop 8+ chamber cold-drying plant, HACCP & ISO 22000 standards in An Giang, Vietnam. Tìm hiểu nhà máy sấy lạnh khép kín Phúc Lộc An Giang.',
   path: '/about',
@@ -143,7 +142,7 @@ export const ABOUT_METADATA: Metadata = buildPageMetadata({
 });
 
 export const PRODUCTS_METADATA: Metadata = buildPageMetadata({
-  title: 'Dried Fruit Products & Wholesale Catalog',
+  title: 'Sản phẩm Trái Cây Sấy & Xoài Sấy Dẻo',
   description:
     'Browse low-sugar, 100% no-added-sugar, chili-salt soft-dried mango, retail OEM pouches & 5kg–10kg bulk cartons. Danh mục xoài sấy dẻo ít đường, không đường, muối ớt, đóng gói OEM và thùng sỉ.',
   path: '/products',
@@ -162,7 +161,7 @@ export const PRODUCTS_METADATA: Metadata = buildPageMetadata({
 });
 
 export const FACTORY_METADATA: Metadata = buildPageMetadata({
-  title: 'Cold-Drying Factory & Production Process',
+  title: 'Nhà xưởng Sấy Lạnh & Quy trình Sản xuất',
   description:
     'Inside Phuc Loc An Giang’s closed-loop 8+ chamber cold-drying plant in An Giang, Vietnam: 6-step hygienic processing, 304 stainless prep lines, and quality checks. Quy trình sản xuất sấy lạnh khép kín tại An Giang.',
   path: '/factory',
@@ -178,7 +177,7 @@ export const FACTORY_METADATA: Metadata = buildPageMetadata({
 });
 
 export const NEWS_METADATA: Metadata = buildPageMetadata({
-  title: 'News & Industry Insights',
+  title: 'Tin tức & Kiến thức Ngành Trái Cây Sấy',
   description:
     'Factory updates, cold-drying technology insights, Mekong Delta mango sourcing, packaging guides, and food safety documentation. Tin tức nhà máy và kiến thức ngành trái cây sấy Phúc Lộc An Giang.',
   path: '/news',
@@ -194,7 +193,7 @@ export const NEWS_METADATA: Metadata = buildPageMetadata({
 });
 
 export const GALLERY_METADATA: Metadata = buildPageMetadata({
-  title: 'Factory Photo & Video Gallery',
+  title: 'Thư viện Hình ảnh & Video Nhà máy',
   description:
     'Browse 15 authentic facility photos and factory walkthrough videos from Phuc Loc An Giang in Vietnam. Thư viện hình ảnh nhà xưởng và video dây chuyền sản xuất xoài sấy dẻo.',
   path: '/gallery',
@@ -210,7 +209,7 @@ export const GALLERY_METADATA: Metadata = buildPageMetadata({
 });
 
 export const CONTACT_METADATA: Metadata = buildPageMetadata({
-  title: 'Contact & Request a Quote',
+  title: 'Liên hệ & Nhận Báo giá Trực tiếp',
   description:
     'Request wholesale pricing, product specs, OEM private-label quotes, or samples from our An Giang factory via form, hotline, or WhatsApp. Liên hệ nhận báo giá và mẫu thử trực tiếp tại xưởng.',
   path: '/contact',
@@ -227,7 +226,7 @@ export const CONTACT_METADATA: Metadata = buildPageMetadata({
 });
 
 export function buildProductMetadata(product: ProductItem): Metadata {
-  const title = `${product.name.en} (${product.name.vi})`;
+  const title = `${product.name.vi} (${product.name.en})`;
   const description = `${product.shortDescription.en} ${product.shortDescription.vi}`;
 
   return buildPageMetadata({

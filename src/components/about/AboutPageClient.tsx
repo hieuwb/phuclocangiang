@@ -84,12 +84,27 @@ export function AboutPageClient() {
               {STORY_CONTENT.paragraphs.map((paragraph, idx) => (
                 <p key={idx}>{t(paragraph)}</p>
               ))}
-              <p className="text-sm text-[#475569]">
-                <span className="font-bold text-[#0B214B]">
-                  {t(STORY_CONTENT.factsLabels.plantLocation)}:
-                </span>{' '}
-                {t(COMPANY_INFO.address)}
-              </p>
+              <div className="space-y-1.5 text-sm text-[#475569]">
+                <p>
+                  <span className="font-bold text-[#0B214B]">
+                    {t({ en: 'Company Headquarters', vi: 'Trụ sở công ty' })}:
+                  </span>{' '}
+                  {t(COMPANY_INFO.address)}
+                </p>
+                <p>
+                  <span className="font-bold text-[#0B214B]">
+                    {t(STORY_CONTENT.factsLabels.plantLocation)}:
+                  </span>{' '}
+                  <a
+                    href={COMPANY_INFO.factoryMapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-[#0B214B] hover:underline"
+                  >
+                    {t(COMPANY_INFO.factoryAddress)}
+                  </a>
+                </p>
+              </div>
             </div>
           </ScrollReveal>
 

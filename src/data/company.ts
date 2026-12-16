@@ -50,6 +50,12 @@ export const COMPANY_INFO = {
     vi: 'Số 443 ấp Phước Lợi, Xã Thạnh Lộc, Tỉnh An Giang, Việt Nam',
     en: 'No. 443 Phuoc Loi Hamlet, Thanh Loc Commune, An Giang Province, Vietnam',
   } satisfies LocalizedText,
+  factoryAddress: {
+    vi: '397 170, Rạch Giá, Tỉnh An Giang, Việt Nam',
+    en: '397 170, Rach Gia, An Giang Province, Vietnam',
+  } satisfies LocalizedText,
+  factoryMapUrl:
+    'https://www.google.com/maps?q=C%C3%94NG+TY+TNHH+MTV+PH%C3%9AC+L%E1%BB%98C+AN+GIANG,+397+170,+R%E1%BA%A1ch+Gi%C3%A1,+An+Giang&ftid=0x31a0b7002322943b:0x95010d8e2f51233d',
   regionShort: {
     vi: 'An Giang, Việt Nam',
     en: 'An Giang, Vietnam',

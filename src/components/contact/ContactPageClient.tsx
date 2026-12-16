@@ -620,7 +620,7 @@ export function ContactPageClient() {
                     </div>
                   </div>
 
-                  {/* Factory Address */}
+                  {/* Company Headquarters Address */}
                   <div className="flex items-start gap-3.5">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] text-[#0B214B]">
                       <MapPin className="h-5 w-5" aria-hidden="true" />
@@ -636,6 +636,28 @@ export function ContactPageClient() {
                             ({COMPANY_INFO.address.en})
                           </span>
                         ) : null}
+                      </dd>
+                    </div>
+                  </div>
+
+                  {/* Processing Plant (Factory) Address */}
+                  <div className="flex items-start gap-3.5">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] text-[#0B214B]">
+                      <MapPin className="h-5 w-5" aria-hidden="true" />
+                    </div>
+                    <div className="min-w-0">
+                      <dt className="text-xs font-bold uppercase tracking-wider text-[#9E7B2F]">
+                        {t(CONTACT_PAGE_CONTENT.directCard.labels.factoryAddress)}
+                      </dt>
+                      <dd className="mt-0.5 text-sm font-semibold leading-relaxed text-[#0E1B33]">
+                        <a
+                          href={COMPANY_INFO.factoryMapUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-[#0B214B] hover:underline"
+                        >
+                          {t(COMPANY_INFO.factoryAddress)}
+                        </a>
                       </dd>
                     </div>
                   </div>

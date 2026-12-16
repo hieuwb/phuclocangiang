@@ -54,8 +54,8 @@ export const ABOUT_HERO_CONTENT = {
     vi: 'Khám Phá Nhà Máy',
   } satisfies LocalizedText,
   entranceCaption: {
-    en: 'Phuc Loc An Giang Processing Plant — Thanh Loc Commune, An Giang',
-    vi: 'Nhà máy Chế biến Phúc Lộc An Giang — Xã Thạnh Lộc, Tỉnh An Giang',
+    en: 'Phuc Loc An Giang Processing Plant — Rach Gia, An Giang',
+    vi: 'Nhà xưởng Chế biến Phúc Lộc An Giang — Rạch Giá, Tỉnh An Giang',
   } satisfies LocalizedText,
   entranceBadge: {
     en: 'Direct Manufacturer',
@@ -98,7 +98,7 @@ export const STORY_CONTENT = {
   ] satisfies LocalizedText[],
   factsLabels: {
     legalEntity: { en: 'Legal Entity', vi: 'Tên pháp lý' },
-    plantLocation: { en: 'Plant Address', vi: 'Địa chỉ nhà máy' },
+    plantLocation: { en: 'Factory Address', vi: 'Địa chỉ nhà xưởng' },
     marketsServed: { en: 'Markets Served', vi: 'Thị trường phục vụ' },
     marketsValue: {
       en: 'Vietnam Nationwide Distribution & International Export',

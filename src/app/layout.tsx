@@ -16,8 +16,8 @@ const beVietnamPro = Be_Vietnam_Pro({
 export const metadata: Metadata = {
   ...HOME_METADATA,
   title: {
-    default: `${COMPANY_INFO.brandFull.en} | Direct Cold-Dried Mango Manufacturer & Exporter`,
-    template: `%s | ${COMPANY_INFO.brandName.en}`,
+    default: 'Phúc Lộc An Giang | Nhà máy sản xuất trái cây sấy - Xoài sấy dẻo',
+    template: `%s | ${COMPANY_INFO.brandName.vi}`,
   },
   icons: {
     icon: COMPANY_INFO.assets.logo,
@@ -32,7 +32,7 @@ export default function RootLayout({
   const organizationJsonLd = buildOrganizationJsonLd();
 
   return (
-    <html lang="en" className={beVietnamPro.variable}>
+    <html lang="vi" className={beVietnamPro.variable}>
       <body
         className={`${beVietnamPro.className} font-sans min-h-screen flex flex-col bg-[#FFFFFF] text-[#0E1B33] antialiased`}
       >

@@ -105,7 +105,11 @@ export const CONTACT_PAGE_CONTENT = {
       hotlines: { en: 'Telephone Hotlines', vi: 'Đường dây nóng' } satisfies LocalizedText,
       whatsapps: { en: 'WhatsApp Direct', vi: 'Nhắn tin WhatsApp' } satisfies LocalizedText,
       zalos: { en: 'Zalo Direct', vi: 'Nhắn tin Zalo' } satisfies LocalizedText,
-      address: { en: 'Processing Plant Address', vi: 'Địa chỉ nhà máy sản xuất' } satisfies LocalizedText,
+      address: { en: 'Company Headquarters', vi: 'Trụ sở công ty' } satisfies LocalizedText,
+      factoryAddress: {
+        en: 'Processing Plant (Factory)',
+        vi: 'Địa chỉ nhà xưởng sản xuất',
+      } satisfies LocalizedText,
       hours: { en: 'Working Hours', vi: 'Giờ làm việc' } satisfies LocalizedText,
     },
     workingHours: {
@@ -121,23 +125,23 @@ export const CONTACT_PAGE_CONTENT = {
   mapCard: {
     eyebrow: {
       en: 'Factory Location',
-      vi: 'Vị Trí Nhà Máy',
+      vi: 'Vị Trí Nhà Xưởng',
     } satisfies LocalizedText,
     title: {
-      en: 'Thanh Loc, Chau Thanh, An Giang',
-      vi: 'Thạnh Lộc, Châu Thành, An Giang',
+      en: 'Processing Plant — Rach Gia, An Giang',
+      vi: 'Nhà Xưởng Sản Xuất — Rạch Giá, An Giang',
     } satisfies LocalizedText,
     subtitle: {
       en: 'Located in An Giang’s Mekong Delta fruit belt with direct logistics links to Ho Chi Minh City ports and Mekong distribution hubs.',
-      vi: 'Tọa lạc tại vùng nguyên liệu trái cây Đồng bằng sông Cửu Long, thuận tiện vận chuyển nội địa và kết nối cảng xuất khẩu TP.HCM.',
+      vi: 'Tọa lạc tại Rạch Giá, tỉnh An Giang — vùng nguyên liệu trái cây Đồng bằng sông Cửu Long, thuận tiện vận chuyển nội địa và kết nối cảng xuất khẩu TP.HCM.',
     } satisfies LocalizedText,
     embedUrl:
-      'https://maps.google.com/maps?q=Thanh%20Loc%2C%20Chau%20Thanh%2C%20An%20Giang%2C%20Vietnam&t=&z=13&ie=UTF8&iwloc=&output=embed',
+      'https://maps.google.com/maps?q=C%C3%94NG+TY+TNHH+MTV+PH%C3%9AC+L%E1%BB%98C+AN+GIANG,+397+170,+R%E1%BA%A1ch+Gi%C3%A1,+An+Giang&ftid=0x31a0b7002322943b:0x95010d8e2f51233d&t=&z=15&ie=UTF8&iwloc=&output=embed',
     openUrl:
-      'https://www.google.com/maps/search/?api=1&query=Thanh+Loc,+Chau+Thanh,+An+Giang,+Vietnam',
+      'https://www.google.com/maps?q=C%C3%94NG+TY+TNHH+MTV+PH%C3%9AC+L%E1%BB%98C+AN+GIANG,+397+170,+R%E1%BA%A1ch+Gi%C3%A1,+An+Giang&ftid=0x31a0b7002322943b:0x95010d8e2f51233d',
     iframeTitle: {
-      en: 'Map of Phuc Loc An Giang processing plant in Thanh Loc, Chau Thanh, An Giang, Vietnam',
-      vi: 'Bản đồ nhà máy Phúc Lộc An Giang tại Thạnh Lộc, Châu Thành, An Giang, Việt Nam',
+      en: 'Google Maps location of Phuc Loc An Giang processing plant in Rach Gia, An Giang',
+      vi: 'Bản đồ vị trí nhà xưởng Phúc Lộc An Giang tại Rạch Giá, An Giang',
     } satisfies LocalizedText,
     openButton: {
       en: 'Open in Google Maps',

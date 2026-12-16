@@ -69,7 +69,7 @@ export function HomeContactBanner() {
                     <Phone className="h-4 w-4 shrink-0 text-[#F4AF12]" aria-hidden="true" />
                     <a
                       href={phone.href}
-                      className="font-semibold transition-colors hover:text-[#F4AF12] hover:underline"
+                      className="font-semibold tabular-nums tracking-wide transition-colors hover:text-[#F4AF12] hover:underline"
                     >
                       {t(phone.label)}: {phone.display}
                     </a>
@@ -85,7 +85,7 @@ export function HomeContactBanner() {
                       href={wa.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-semibold transition-colors hover:text-[#F4AF12] hover:underline"
+                      className="font-semibold tabular-nums tracking-wide transition-colors hover:text-[#F4AF12] hover:underline"
                     >
                       {t(wa.label)}: {wa.display}
                     </a>
@@ -101,7 +101,7 @@ export function HomeContactBanner() {
                       href={zalo.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-semibold transition-colors hover:text-[#F4AF12] hover:underline"
+                      className="font-semibold tabular-nums tracking-wide transition-colors hover:text-[#F4AF12] hover:underline"
                     >
                       {t(zalo.label)}: {zalo.display}
                     </a>

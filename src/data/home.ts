@@ -69,8 +69,8 @@ export const HERO_SLIDES: HeroSlide[] = [
       vi: 'Đặc Sản An Giang • Nội Địa & Xuất Khẩu',
     },
     title: {
-      en: 'Premium Soft-Dried Fruits from An Giang’s Harvest Heart',
-      vi: 'Trái Cây Sấy Dẻo Cao Cấp Từ Vùng Trồng An Giang',
+      en: 'Dried Fruit & Soft-Dried Mango Manufacturing Plant',
+      vi: 'Nhà Máy Sản Xuất Trái Cây Sấy – Xoài Sấy Dẻo',
     },
     subtitle: {
       en: 'Naturally golden mango slices cold-dried at low temperature to preserve authentic flavor and tender chewiness.',
