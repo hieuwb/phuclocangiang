@@ -119,7 +119,6 @@ export const PRODUCTS: ProductItem[] = [
       '/images/01_Xoai_say_deo_5_duong/khac_00_1793629739214_8617108833.webp',
       '/images/01_Xoai_say_deo_5_duong/fx03_01-hero-golden-mango.webp',
       '/images/01_Xoai_say_deo_5_duong/site_dried-mango-closeup.webp',
-      '/images/01_Xoai_say_deo_5_duong/khac_24_1793801504549_8617108833.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_19_1793693547294_8617108833.webp',
     ],
     highlights: [
@@ -207,16 +206,17 @@ export const PRODUCTS: ProductItem[] = [
       en: 'Made exclusively from naturally sweet, vine-ripened Mekong Delta mangoes without a single gram of added cane sugar. Our gentle cold-dehydration curve concentrates the fruit’s own natural fructose and tropical aromatics, delivering a clean ingredient deck ideal for Europe, North America, Japan, Korea, and specialty organic grocers in Vietnam.',
       vi: 'Được làm hoàn toàn từ xoài chín tự nhiên vùng Đồng bằng sông Cửu Long mà không bổ sung bất kỳ gam đường nào. Quy trình sấy lạnh chậm giúp cô đọng vị ngọt tự nhiên và mùi thơm đặc trưng của xoài tươi, đáp ứng tiêu chuẩn nhãn sạch tại châu Âu, Mỹ, Nhật Bản, Hàn Quốc và các cửa hàng thực phẩm sạch trong nước.',
     },
-    image: '/images/02_Xoai_say_khong_duong/xoai-say-khong-duong_2026-12-01.webp',
+    image: '/images/02_Xoai_say_khong_duong/no-sugar-mango-plated.webp',
     imageAlt: {
       en: '100% pure no-added-sugar soft-dried mango slices from An Giang',
       vi: 'Lát xoài sấy dẻo nguyên chất 100% không đường tại Phúc Lộc An Giang',
     },
     gallery: [
+      '/images/02_Xoai_say_khong_duong/no-sugar-mango-plated.webp',
+      '/images/02_Xoai_say_khong_duong/no-sugar-mango-bulk.webp',
       '/images/02_Xoai_say_khong_duong/xoai-say-khong-duong_2026-12-01.webp',
       '/images/01_Xoai_say_deo_5_duong/album_photo_54.webp',
       '/images/orchard-mango-fresh-cut.webp',
-      '/images/dried-mango-sorting.webp',
     ],
     highlights: [
       {

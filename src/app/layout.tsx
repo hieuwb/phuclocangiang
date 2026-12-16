@@ -3,6 +3,7 @@ import { Be_Vietnam_Pro } from 'next/font/google';
 import './globals.css';
 import { LanguageProvider } from '@/context/LanguageContext';
 import { SiteShell } from '@/components/layout/SiteShell';
+import { AnalyticsScripts } from '@/components/analytics/AnalyticsScripts';
 import { COMPANY_INFO } from '@/data/company';
 import { HOME_METADATA, buildOrganizationJsonLd } from '@/lib/seo';
 
@@ -45,6 +46,7 @@ export default function RootLayout({
         <LanguageProvider>
           <SiteShell>{children}</SiteShell>
         </LanguageProvider>
+        <AnalyticsScripts />
       </body>
     </html>
   );

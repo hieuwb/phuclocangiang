@@ -295,6 +295,8 @@ export function buildOrganizationJsonLd() {
     image: toAbsoluteUrl(DEFAULT_OG_IMAGE),
     description:
       'Direct manufacturer and supplier of cold-dried soft mango and tropical dried fruits in An Giang Province, Vietnam, serving domestic Vietnam distribution, retail, OEM private label, and international export.',
+    taxID: COMPANY_INFO.taxCode,
+    hasMap: COMPANY_INFO.factoryMapUrl,
     email: COMPANY_INFO.contact.email,
     telephone: COMPANY_INFO.contact.hotlines.map((hotline) => hotline.display),
     address: {
@@ -303,6 +305,18 @@ export function buildOrganizationJsonLd() {
       addressLocality: 'Thạnh Lộc',
       addressRegion: 'An Giang',
       addressCountry: 'VN',
+    },
+    location: {
+      '@type': 'Place',
+      name: `${COMPANY_INFO.brandName.vi} Factory`,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '397 170, Rạch Giá',
+        addressLocality: 'Rạch Giá',
+        addressRegion: 'An Giang',
+        addressCountry: 'VN',
+      },
+      hasMap: COMPANY_INFO.factoryMapUrl,
     },
     contactPoint: COMPANY_INFO.contact.hotlines.map((hotline, index) => ({
       '@type': 'ContactPoint',
@@ -317,5 +331,117 @@ export function buildOrganizationJsonLd() {
           : ''
       }`,
     })),
+  };
+}
+
+export function buildBreadcrumbJsonLd(
+  items: Array<{ name: string; path: string }>,
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: toAbsoluteUrl(item.path),
+    })),
+  };
+}
+
+export function buildProductJsonLd(product: ProductItem) {
+  const images = Array.from(
+    new Set(
+      [product.image, ...(product.gallery ?? [])]
+        .filter((img): img is string => Boolean(img))
+        .map((img) => toAbsoluteUrl(img)),
+    ),
+  );
+
+  const specProperties: Array<{ name: string; value: string }> = [
+    { name: 'Ingredients / Thành phần', value: product.specs.ingredients.vi },
+    { name: 'Moisture / Độ ẩm', value: product.specs.moisture.vi },
+    { name: 'Brix / Độ Brix', value: product.specs.brix.vi },
+    { name: 'Shelf Life / Hạn sử dụng', value: product.specs.shelfLife.vi },
+    { name: 'Packaging / Quy cách đóng gói', value: product.specs.packaging.vi },
+    { name: 'MOQ / Số lượng tối thiểu', value: product.specs.moq.vi },
+    { name: 'Origin / Xuất xứ', value: product.specs.origin.vi },
+    { name: 'Storage / Bảo quản', value: product.specs.storage.vi },
+    { name: 'Cut Style / Quy cách cắt', value: product.cutStyle.vi },
+    { name: 'Trade Terms / Điều kiện giao hàng', value: product.tradeTerms.vi },
+  ];
+
+  if (product.tcbspCode) {
+    specProperties.push({
+      name: 'TCBSP / Công bố sản phẩm',
+      value: product.tcbspCode,
+    });
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: `${product.name.vi} (${product.name.en})`,
+    description: `${product.shortDescription.vi} ${product.shortDescription.en}`,
+    sku: product.slug,
+    category: `${product.categoryLabel.vi} / ${product.categoryLabel.en}`,
+    image: images.length > 0 ? images : [toAbsoluteUrl(DEFAULT_OG_IMAGE)],
+    url: toAbsoluteUrl(`/products/${product.slug}`),
+    brand: {
+      '@type': 'Brand',
+      name: COMPANY_INFO.brandName.vi,
+    },
+    manufacturer: {
+      '@type': 'Organization',
+      name: COMPANY_INFO.legalName.en,
+      url: SITE_URL,
+    },
+    countryOfOrigin: {
+      '@type': 'Country',
+      name: 'Vietnam',
+    },
+    additionalProperty: specProperties
+      .filter((prop) => prop.value.trim().length > 0)
+      .map((prop) => ({
+        '@type': 'PropertyValue',
+        name: prop.name,
+        value: prop.value,
+      })),
+  };
+}
+
+export function buildArticleJsonLd(article: NewsArticle) {
+  const articleUrl = toAbsoluteUrl(`/news/${article.slug}`);
+  const coverImage = toAbsoluteUrl(article.coverImage || DEFAULT_OG_IMAGE);
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.title.vi,
+    alternativeHeadline: article.title.en,
+    description: article.excerpt.vi,
+    image: [coverImage],
+    datePublished: article.publishedAt,
+    dateModified: article.publishedAt,
+    inLanguage: ['vi', 'en'],
+    articleSection: article.categoryLabel.vi,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': articleUrl,
+    },
+    author: {
+      '@type': 'Organization',
+      name: COMPANY_INFO.brandName.vi,
+      url: SITE_URL,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: COMPANY_INFO.legalName.en,
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: toAbsoluteUrl(COMPANY_INFO.assets.logo),
+      },
+    },
   };
 }

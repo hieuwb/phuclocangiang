@@ -383,7 +383,7 @@ export const PRODUCTS_CONTENT = {
         en: 'Single-ingredient dried mango developed for health-conscious retail markets in Europe, North America, Japan, and Korea.',
         vi: 'Sản phẩm 100% xoài tự nhiên không thêm đường, thiết kế riêng cho thị trường thực phẩm lành mạnh tại EU, Mỹ, Nhật Bản và Hàn Quốc.',
       },
-      image: '/images/02_Xoai_say_khong_duong/xoai-say-khong-duong_2026-12-01.webp',
+      image: '/images/02_Xoai_say_khong_duong/no-sugar-mango-plated.webp',
       imageAlt: {
         en: '100% pure unsweetened soft-dried mango slices produced at Phuc Loc An Giang',
         vi: 'Các lát xoài sấy dẻo nguyên chất 100% không đường sản xuất tại Phúc Lộc An Giang',

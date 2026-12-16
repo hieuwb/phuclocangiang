@@ -1,7 +1,11 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { NewsDetailClient } from '@/components/news/NewsDetailClient';
-import { buildNewsMetadata } from '@/lib/seo';
+import {
+  buildArticleJsonLd,
+  buildBreadcrumbJsonLd,
+  buildNewsMetadata,
+} from '@/lib/seo';
 import {
   getNewsArticles,
   getNewsBySlugFromCms,
@@ -43,8 +47,28 @@ export default async function NewsArticlePage({ params }: NewsArticlePageProps) 
   }
 
   const relatedArticles = await getRelatedNewsFromCms(slug, 3);
+  const articleJsonLd = buildArticleJsonLd(article);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: 'Trang chủ', path: '/' },
+    { name: 'Tin tức', path: '/news' },
+    { name: article.title.vi, path: `/news/${article.slug}` },
+  ]);
 
   return (
-    <NewsDetailClient article={article} relatedArticles={relatedArticles} />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c'),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c'),
+        }}
+      />
+      <NewsDetailClient article={article} relatedArticles={relatedArticles} />
+    </>
   );
 }

@@ -2,11 +2,11 @@ import type { NextConfig } from 'next';
 
 const CONTENT_SECURITY_POLICY = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.clarity.ms https://scripts.clarity.ms",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://cdn.sanity.io https://img.youtube.com",
+  "img-src 'self' data: blob: https://cdn.sanity.io https://img.youtube.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://c.clarity.ms https://c.bing.com",
   "font-src 'self' data:",
-  "connect-src 'self' https://*.sanity.io https://*.apicdn.sanity.io",
+  "connect-src 'self' https://*.sanity.io https://*.apicdn.sanity.io https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com",
   'frame-src https://www.youtube-nocookie.com https://www.google.com https://maps.google.com',
   "object-src 'none'",
   "base-uri 'self'",

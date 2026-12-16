@@ -405,7 +405,7 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
   {
     id: 'product-no-sugar-mango',
     category: 'products',
-    src: '/images/02_Xoai_say_khong_duong/xoai-say-khong-duong_2026-12-01.webp',
+    src: '/images/02_Xoai_say_khong_duong/no-sugar-mango-plated.webp',
     title: {
       en: '100% Pure Soft-Dried Mango — No Added Sugar',
       vi: 'Xoài Sấy Dẻo Nguyên Chất 100% — Không Đường',
@@ -413,6 +413,19 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     caption: {
       en: 'Single-ingredient dried mango slices prepared cleanly with zero added sugar or artificial coloring.',
       vi: 'Lát xoài sấy nguyên chất 100% xoài tươi không đường, không phẩm màu hay chất tạo ngọt.',
+    },
+  },
+  {
+    id: 'product-no-sugar-mango-bulk',
+    category: 'products',
+    src: '/images/02_Xoai_say_khong_duong/no-sugar-mango-bulk.webp',
+    title: {
+      en: 'No-Added-Sugar Soft-Dried Mango — Batch Selection',
+      vi: 'Xoài Sấy Dẻo Không Đường — Lô Thành Phẩm Thực Tế',
+    },
+    caption: {
+      en: 'Thick, naturally dried mango cheeks showing rich amber tone with zero added sugar.',
+      vi: 'Thành phẩm lát xoài dẻo không đường vàng hổ phách tự nhiên trước khi đóng gói.',
     },
   },
   {
