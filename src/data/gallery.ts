@@ -390,6 +390,19 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     },
   },
   {
+    id: 'dried-mango-gloved-inspection',
+    category: 'products',
+    src: '/images/dried-mango-gloved-inspection.webp',
+    title: {
+      en: 'Gloved QC Inspection — Bright Golden Cheek Slices',
+      vi: 'Kiểm Tra Thực Tế Lát Má Xoài Sấy Dẻo Vàng Tự Nhiên',
+    },
+    caption: {
+      en: 'Gloved quality inspection of uniform, supple golden mango cheek slices over a food-grade PE-lined bulk carton.',
+      vi: 'Kiểm tra trực tiếp bằng găng tay sạch những lát má xoài dẻo vàng đồng đều trên miệng thùng sỉ lót túi PE thực phẩm.',
+    },
+  },
+  {
     id: 'product-5-percent-sugar-pack',
     category: 'products',
     src: '/images/01_Xoai_say_deo_5_duong/khac_00_1793629739214_8617108833.webp',

@@ -120,10 +120,10 @@ export const HERO_SLIDES: HeroSlide[] = [
       en: 'Palletized bulk cartons of dried mango inside Phuc Loc An Giang warehouse',
       vi: 'Kho thành phẩm thùng sỉ xoài sấy xếp pallet tại nhà máy Phúc Lộc An Giang',
     },
-    secondaryImage: '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
+    secondaryImage: '/images/retail-mango-rose-jar.webp',
     secondaryImageAlt: {
-      en: 'Retail pouches and sealed master cartons ready for nationwide and export dispatch',
-      vi: 'Túi bán lẻ và thùng carton đóng sẵn chờ giao toàn quốc và xuất khẩu',
+      en: 'Flower-shaped clear retail jar filled with golden soft-dried mango slices',
+      vi: 'Hộp tròn trong xếp hoa hồng xoài sấy dẻo vàng tự nhiên đóng gói bán lẻ',
     },
     imageFit: 'cover',
     imagePosition: 'center bottom',
@@ -421,10 +421,10 @@ export const PRODUCTS_CONTENT = {
         en: 'Export-packed stand-up zipper pouches and transparent retail bags customized to your brand artwork, barcode, and nutrition panel.',
         vi: 'Đóng gói túi zipper đứng hoặc túi bán lẻ theo thiết kế thương hiệu, mã vạch và bảng thành phần dinh dưỡng của đối tác.',
       },
-      image: '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
+      image: '/images/retail-mango-rose-jar.webp',
       imageAlt: {
-        en: 'Retail zipper pouches filled with golden soft-dried mango ready for dispatch',
-        vi: 'Túi zipper bán lẻ đóng gói xoài sấy dẻo vàng tự nhiên sẵn sàng giao hàng',
+        en: 'Flower-shaped clear retail jar packed with golden soft-dried mango slices',
+        vi: 'Hộp tròn xếp hoa xoài sấy dẻo vàng óng dành cho bán lẻ và quà tặng',
       },
       specs: [
         {

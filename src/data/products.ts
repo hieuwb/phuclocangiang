@@ -307,7 +307,7 @@ export const PRODUCTS: ProductItem[] = [
       '/images/03_Xoai_say_muoi_ot/xoai-say-muoi-ot_2026-12-01.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_32_t_i_xu_ng.webp',
       '/images/orchard-mango-cluster.webp',
-      '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
+      '/images/retail-mango-rose-jar.webp',
     ],
     highlights: [
       {
@@ -394,13 +394,13 @@ export const PRODUCTS: ProductItem[] = [
       en: 'Launch or expand your dried fruit brand directly from our An Giang packing line. We handle end-to-end production—from mango formulation (Low Sugar, No Added Sugar, or Chili Salt) to pouch sealing, date coding, carton labeling, and export documentation. Ideal for supermarket private labels, specialty food brands, and regional distributors.',
       vi: 'Phát triển thương hiệu trái cây sấy riêng trực tiếp từ dây chuyền đóng gói tại An Giang của chúng tôi. Nhà máy đảm nhận trọn quy trình từ công thức xoài (Ít Đường, Không Đường hoặc Muối Ớt) đến hàn miệng túi, in hạn sử dụng, dán nhãn thùng và hồ sơ xuất khẩu. Giải pháp tối ưu cho nhãn hàng riêng siêu thị, thương hiệu đặc sản và nhà phân phối khu vực.',
     },
-    image: '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
+    image: '/images/retail-mango-rose-jar.webp',
     imageAlt: {
-      en: 'Stand-up zipper pouches filled with golden soft-dried mango alongside export master cartons',
-      vi: 'Túi zipper đứng đóng gói xoài sấy dẻo vàng tự nhiên cùng thùng carton xuất khẩu',
+      en: 'Clear flower-shaped retail jar packed with golden soft-dried mango slices',
+      vi: 'Hộp hoa trong suốt đóng gói xoài sấy dẻo vàng óng phục vụ bán lẻ và gia công OEM',
     },
     gallery: [
-      '/images/01_Xoai_say_deo_5_duong/2711_00_1795748288814_33.webp',
+      '/images/retail-mango-rose-jar.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_01_1793629745883_8617108833.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_00_1793629739214_8617108833.webp',
       '/images/export-warehouse-cartons.webp',
