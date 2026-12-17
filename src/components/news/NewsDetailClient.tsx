@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle2, Clock } from 'lucide-react';
 import { NEWS_PAGE_CONTENT, type NewsArticle } from '@/data/news';
+import type { ProductItem } from '@/data/products';
 import { useLanguage } from '@/context/LanguageContext';
 import { Container } from '@/components/ui/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
@@ -13,11 +14,13 @@ import { FramedImage } from '@/components/ui/FramedImage';
 interface NewsDetailClientProps {
   article: NewsArticle;
   relatedArticles: NewsArticle[];
+  relatedProducts?: ProductItem[];
 }
 
 export function NewsDetailClient({
   article,
   relatedArticles,
+  relatedProducts = [],
 }: NewsDetailClientProps) {
   const { locale, t } = useLanguage();
 
@@ -152,6 +155,57 @@ export function NewsDetailClient({
             </div>
           )}
 
+          {/* Related Products Mentioned */}
+          {relatedProducts.length > 0 ? (
+            <ScrollReveal>
+              <section className="rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB] p-6 sm:p-7">
+                <h2 className="text-base font-extrabold uppercase tracking-wider text-[#0B214B]">
+                  {t(NEWS_PAGE_CONTENT.relatedProductsTitle)}
+                </h2>
+                <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {relatedProducts.map((product) => (
+                    <Link
+                      key={product.slug}
+                      href={`/products/${product.slug}`}
+                      className="group flex flex-col overflow-hidden rounded-xl border border-[#DCE3EE] bg-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C9A24B] hover:shadow-md"
+                    >
+                      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F7FB]">
+                        <FramedImage
+                          src={product.image}
+                          alt={t(product.imageAlt)}
+                          fit={product.imageFit ?? 'contain'}
+                          objectPosition={product.imagePosition}
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 280px"
+                          className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                        />
+                      </div>
+                      <div className="flex flex-1 flex-col justify-between p-4">
+                        <div>
+                          <div className="text-[11px] font-bold uppercase tracking-wider text-[#9E7B2F]">
+                            {t(product.categoryLabel)}
+                          </div>
+                          <h3 className="mt-1 text-sm font-extrabold leading-snug text-[#0B214B] group-hover:underline">
+                            {t(product.name)}
+                          </h3>
+                          <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#475569]">
+                            {t(product.shortDescription)}
+                          </p>
+                        </div>
+                        <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[#0B214B] group-hover:text-[#9E7B2F]">
+                          <span>{t(NEWS_PAGE_CONTENT.viewProductLabel)}</span>
+                          <ArrowRight
+                            className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1"
+                            aria-hidden="true"
+                          />
+                        </span>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            </ScrollReveal>
+          ) : null}
+
           {/* Contact Banner */}
           <ScrollReveal>
             <div className="flex flex-col justify-between gap-5 rounded-2xl bg-[#0B214B] p-7 text-white sm:flex-row sm:items-center sm:p-8">
@@ -164,7 +218,7 @@ export function NewsDetailClient({
                 </p>
               </div>
               <Link
-                href="/contact"
+                href="/contact#quote-form"
                 className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#F4AF12] px-5 py-3 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
               >
                 <span>{t(NEWS_PAGE_CONTENT.ctaButton)}</span>

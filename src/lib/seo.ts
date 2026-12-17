@@ -255,6 +255,7 @@ export function buildNewsMetadata(article: NewsArticle): Metadata {
     path: `/news/${article.slug}`,
     type: 'article',
     keywords: [
+      ...(article.seoKeywords ?? []),
       article.categoryLabel.en,
       article.categoryLabel.vi,
       'Phuc Loc An Giang news',

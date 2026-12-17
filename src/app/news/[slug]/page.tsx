@@ -9,6 +9,7 @@ import {
 import {
   getNewsArticles,
   getNewsBySlugFromCms,
+  getProducts,
   getRelatedNewsFromCms,
 } from '@/sanity/lib/fetchers';
 
@@ -46,7 +47,15 @@ export default async function NewsArticlePage({ params }: NewsArticlePageProps) 
     notFound();
   }
 
-  const relatedArticles = await getRelatedNewsFromCms(slug, 3);
+  const [relatedArticles, allProducts] = await Promise.all([
+    getRelatedNewsFromCms(slug, 3),
+    getProducts(),
+  ]);
+  const productBySlug = new Map(allProducts.map((item) => [item.slug, item]));
+  const relatedProducts = (article.relatedProductSlugs ?? [])
+    .map((productSlug) => productBySlug.get(productSlug))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item));
+
   const articleJsonLd = buildArticleJsonLd(article);
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: 'Trang chủ', path: '/' },
@@ -68,7 +77,11 @@ export default async function NewsArticlePage({ params }: NewsArticlePageProps) 
           __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c'),
         }}
       />
-      <NewsDetailClient article={article} relatedArticles={relatedArticles} />
+      <NewsDetailClient
+        article={article}
+        relatedArticles={relatedArticles}
+        relatedProducts={relatedProducts}
+      />
     </>
   );
 }
