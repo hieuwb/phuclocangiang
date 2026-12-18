@@ -136,9 +136,11 @@ export const CONTACT_PAGE_CONTENT = {
       vi: 'Tọa lạc tại Rạch Giá, tỉnh An Giang — vùng nguyên liệu trái cây Đồng bằng sông Cửu Long, thuận tiện vận chuyển nội địa và kết nối cảng xuất khẩu TP.HCM.',
     } satisfies LocalizedText,
     embedUrl:
-      'https://maps.google.com/maps?q=C%C3%94NG+TY+TNHH+MTV+PH%C3%9AC+L%E1%BB%98C+AN+GIANG,+397+170,+R%E1%BA%A1ch+Gi%C3%A1,+An+Giang&ftid=0x31a0b7002322943b:0x95010d8e2f51233d&t=&z=15&ie=UTF8&iwloc=&output=embed',
+      'https://maps.google.com/maps?q=C%C3%94NG+TY+TNHH+MTV+PH%C3%9AC+L%E1%BB%98C+AN+GIANG@9.9853428,105.1729469&ll=9.9853428,105.1729469&z=16&ie=UTF8&iwloc=A&output=embed',
     openUrl:
       'https://www.google.com/maps?q=C%C3%94NG+TY+TNHH+MTV+PH%C3%9AC+L%E1%BB%98C+AN+GIANG,+397+170,+R%E1%BA%A1ch+Gi%C3%A1,+An+Giang&ftid=0x31a0b7002322943b:0x95010d8e2f51233d',
+    gpsCoordinates: '9.9853428, 105.1729469',
+    plusCode: 'X5PF+45 Rạch Giá, An Giang',
     iframeTitle: {
       en: 'Google Maps location of Phuc Loc An Giang processing plant in Rach Gia, An Giang',
       vi: 'Bản đồ vị trí nhà xưởng Phúc Lộc An Giang tại Rạch Giá, An Giang',

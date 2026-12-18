@@ -345,6 +345,11 @@ export function buildOrganizationJsonLd() {
         addressCountry: 'VN',
       },
       hasMap: COMPANY_INFO.factoryMapUrl,
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: COMPANY_INFO.factoryGeo.latitude,
+        longitude: COMPANY_INFO.factoryGeo.longitude,
+      },
     },
     contactPoint: COMPANY_INFO.contact.hotlines.map((hotline, index) => ({
       '@type': 'ContactPoint',
@@ -500,6 +505,11 @@ export function buildLocalBusinessJsonLd() {
       addressLocality: 'Rạch Giá',
       addressRegion: 'An Giang',
       addressCountry: 'VN',
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: COMPANY_INFO.factoryGeo.latitude,
+      longitude: COMPANY_INFO.factoryGeo.longitude,
     },
     openingHoursSpecification: [
       {

@@ -56,6 +56,11 @@ export const COMPANY_INFO = {
   } satisfies LocalizedText,
   factoryMapUrl:
     'https://www.google.com/maps?q=C%C3%94NG+TY+TNHH+MTV+PH%C3%9AC+L%E1%BB%98C+AN+GIANG,+397+170,+R%E1%BA%A1ch+Gi%C3%A1,+An+Giang&ftid=0x31a0b7002322943b:0x95010d8e2f51233d',
+  factoryGeo: {
+    latitude: 9.9853428,
+    longitude: 105.1729469,
+  },
+  factoryPlusCode: 'X5PF+45 Rạch Giá, An Giang, Việt Nam',
   regionShort: {
     vi: 'An Giang, Việt Nam',
     en: 'An Giang, Vietnam',

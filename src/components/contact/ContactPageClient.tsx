@@ -714,6 +714,21 @@ export function ContactPageClient() {
                   {t(CONTACT_PAGE_CONTENT.mapCard.subtitle)}
                 </p>
 
+                <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-[#DCE3EE] bg-[#FFFFFF] px-3 py-2 text-xs text-[#475569]">
+                  <span>
+                    <strong className="text-[#0B214B]">GPS:</strong>{' '}
+                    <span className="font-mono tabular-nums text-[#0E1B33]">
+                      {CONTACT_PAGE_CONTENT.mapCard.gpsCoordinates}
+                    </span>
+                  </span>
+                  <span>
+                    <strong className="text-[#0B214B]">Plus Code:</strong>{' '}
+                    <span className="text-[#0E1B33]">
+                      {CONTACT_PAGE_CONTENT.mapCard.plusCode}
+                    </span>
+                  </span>
+                </div>
+
                 <div className="mt-4 overflow-hidden rounded-xl border border-[#DCE3EE] bg-[#FFFFFF]">
                   <iframe
                     src={CONTACT_PAGE_CONTENT.mapCard.embedUrl}
