@@ -99,7 +99,7 @@ export function HomeFactorySummary({ tiles }: HomeFactorySummaryProps) {
                     alt={t(tile.imageAlt)}
                     fit={tile.imageFit ?? 'contain'}
                     objectPosition={tile.imagePosition}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 290px"
                     className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </div>

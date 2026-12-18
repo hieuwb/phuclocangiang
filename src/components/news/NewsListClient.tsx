@@ -15,6 +15,7 @@ import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { FramedImage } from '@/components/ui/FramedImage';
+import { formatPublishedDate } from '@/lib/format';
 
 export function NewsListClient({
   articles = NEWS_ARTICLES,
@@ -32,17 +33,7 @@ export function NewsListClient({
   const featuredArticle = filteredArticles[0];
   const remainingArticles = filteredArticles.slice(1);
 
-  const formatDate = (iso: string) => {
-    try {
-      return new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', {
-        year: 'numeric',
-        month: 'short',
-        day: 'numeric',
-      }).format(new Date(iso));
-    } catch {
-      return iso;
-    }
-  };
+  const formatDate = (iso: string) => formatPublishedDate(iso, locale, 'short');
 
   return (
     <div className="bg-[#FFFFFF] text-[#0E1B33]">

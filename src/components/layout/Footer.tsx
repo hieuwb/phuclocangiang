@@ -14,7 +14,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 
 export function Footer() {
   const { locale, t } = useLanguage();
-  const currentYear = new Date().getFullYear();
+  const currentYear = new Date().getUTCFullYear();
 
   const customerCareHeading = {
     en: 'Customer Care',
@@ -46,7 +46,7 @@ export function Footer() {
                 <div className="text-lg font-extrabold text-[#0B214B]">
                   {t(COMPANY_INFO.brandName)}
                 </div>
-                <div className="text-xs font-bold leading-snug text-[#9E7B2F]">
+                <div className="text-xs font-bold leading-snug text-[#7D5E18]">
                   {t(COMPANY_INFO.brandTagline)}
                 </div>
               </div>

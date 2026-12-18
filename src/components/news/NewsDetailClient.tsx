@@ -10,6 +10,7 @@ import { Container } from '@/components/ui/Container';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { RichText } from '@/components/ui/RichText';
 import { FramedImage } from '@/components/ui/FramedImage';
+import { formatPublishedDate } from '@/lib/format';
 
 interface NewsDetailClientProps {
   article: NewsArticle;
@@ -24,17 +25,7 @@ export function NewsDetailClient({
 }: NewsDetailClientProps) {
   const { locale, t } = useLanguage();
 
-  const formatDate = (iso: string) => {
-    try {
-      return new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', {
-        year: 'numeric',
-        month: 'long',
-        day: 'numeric',
-      }).format(new Date(iso));
-    } catch {
-      return iso;
-    }
-  };
+  const formatDate = (iso: string) => formatPublishedDate(iso, locale, 'long');
 
   return (
     <div className="bg-[#FFFFFF] text-[#0E1B33]">

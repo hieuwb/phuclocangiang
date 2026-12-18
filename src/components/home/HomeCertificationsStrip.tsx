@@ -38,7 +38,7 @@ export function HomeCertificationsStrip() {
                 <div className="mt-4 text-sm font-extrabold text-[#0B214B]">
                   {t(item.name)}
                 </div>
-                <div className="mt-1 text-xs font-medium text-[#9E7B2F]">
+                <div className="mt-1 text-xs font-medium text-[#7D5E18]">
                   {t(item.sublabel)}
                 </div>
               </div>

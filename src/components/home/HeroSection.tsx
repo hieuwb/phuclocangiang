@@ -72,6 +72,7 @@ export function HeroSection({ slides }: HeroSectionProps) {
               alt={t(slide.imageAlt)}
               fill
               priority={idx === 0}
+              fetchPriority={idx === 0 ? 'high' : 'auto'}
               sizes="100vw"
               style={
                 slide.imagePosition
@@ -94,7 +95,7 @@ export function HeroSection({ slides }: HeroSectionProps) {
             key={activeSlide.id}
             className="animate-fade-up max-w-xl rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF]/92 p-6 shadow-xl backdrop-blur-md sm:p-8"
           >
-            <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#9E7B2F]">
+            <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#7D5E18]">
               {t(activeSlide.tag)}
             </p>
 

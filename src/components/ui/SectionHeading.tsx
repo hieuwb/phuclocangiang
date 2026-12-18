@@ -18,7 +18,7 @@ export function SectionHeading({
   return (
     <div className={isCentered ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'}>
       <div
-        className={`inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.14em] text-[#9E7B2F] ${
+        className={`inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.14em] text-[#7D5E18] ${
           isCentered ? 'justify-center' : ''
         }`}
       >

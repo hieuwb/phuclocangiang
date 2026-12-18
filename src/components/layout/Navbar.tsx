@@ -140,7 +140,7 @@ export function Navbar() {
               <div className="truncate text-base font-extrabold tracking-tight text-[#0B214B] sm:text-lg">
                 {t(COMPANY_INFO.brandName)}
               </div>
-              <div className="text-[10px] font-bold leading-snug text-[#9E7B2F] sm:text-[11px]">
+              <div className="text-[10px] font-bold leading-snug text-[#7D5E18] sm:text-[11px]">
                 {t(COMPANY_INFO.brandTagline)}
               </div>
             </div>
@@ -212,7 +212,7 @@ export function Navbar() {
                       className={`block rounded-lg px-3 py-2 text-xs font-extrabold uppercase tracking-wider transition-colors ${
                         pathname === '/policies'
                           ? 'bg-[#F5F7FB] text-[#0B214B]'
-                          : 'text-[#9E7B2F] hover:bg-[#F5F7FB] hover:text-[#0B214B]'
+                          : 'text-[#7D5E18] hover:bg-[#F5F7FB] hover:text-[#0B214B]'
                       }`}
                     >
                       {cskhAllLabel}
@@ -317,7 +317,7 @@ export function Navbar() {
                 <Link
                   href="/policies"
                   onClick={() => setMobileOpen(false)}
-                  className="block px-3.5 pb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#9E7B2F] hover:text-[#0B214B]"
+                  className="block px-3.5 pb-1.5 text-xs font-extrabold uppercase tracking-wider text-[#7D5E18] hover:text-[#0B214B]"
                 >
                   {cskhLabel}
                 </Link>

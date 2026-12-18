@@ -9,6 +9,7 @@ import { Container } from '@/components/ui/Container';
 import { EditorialHeading } from '@/components/ui/EditorialHeading';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { FramedImage } from '@/components/ui/FramedImage';
+import { formatPublishedDate } from '@/lib/format';
 
 export function HomeNewsSummary({
   articles = NEWS_ARTICLES,
@@ -17,18 +18,6 @@ export function HomeNewsSummary({
 }) {
   const { locale, t } = useLanguage();
   const latestArticles = articles.slice(0, 3);
-
-  const formatDate = (iso: string) => {
-    try {
-      return new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', {
-        year: 'numeric',
-        month: 'short',
-        day: 'numeric',
-      }).format(new Date(iso));
-    } catch {
-      return iso;
-    }
-  };
 
   return (
     <section className="border-t border-[#DCE3EE] bg-[#FFFFFF] py-14 lg:py-20">
@@ -50,13 +39,13 @@ export function HomeNewsSummary({
                     alt={t(article.coverAlt)}
                     fit={article.imageFit ?? 'contain'}
                     objectPosition={article.imagePosition}
-                    sizes="(max-width: 768px) 100vw, 33vw"
+                    sizes="(max-width: 768px) 92vw, 384px"
                     className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </div>
 
                 <div className="mt-3 text-xs font-medium text-[#475569]">
-                  {formatDate(article.publishedAt)}
+                  {formatPublishedDate(article.publishedAt, locale, 'short')}
                 </div>
 
                 <h3 className="mt-1.5 line-clamp-2 text-base font-extrabold leading-snug text-[#0B214B] transition-colors group-hover:text-[#071633] sm:text-lg">

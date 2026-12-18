@@ -115,7 +115,7 @@ export function HomeProductsSummary({
                     alt={t(product.imageAlt)}
                     fit={product.imageFit ?? 'contain'}
                     objectPosition={product.imagePosition}
-                    sizes="(max-width: 768px) 100vw, 33vw"
+                    sizes="(max-width: 768px) 92vw, 384px"
                     className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </Link>

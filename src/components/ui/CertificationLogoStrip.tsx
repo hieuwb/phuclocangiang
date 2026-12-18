@@ -59,7 +59,7 @@ export function CertificationLogoStrip({
           <div className="mt-3 text-xs font-extrabold text-[#0B214B]">
             {t(item.name)}
           </div>
-          <div className="mt-0.5 text-[11px] font-medium text-[#9E7B2F]">
+          <div className="mt-0.5 text-[11px] font-medium text-[#7D5E18]">
             {t(item.sublabel)}
           </div>
         </div>
