@@ -269,7 +269,7 @@ export function AboutPageClient() {
           </div>
 
           <ScrollReveal delay={120}>
-            <div className="mt-12 text-center">
+            <div className="mt-12 flex flex-wrap items-center justify-center gap-6 text-center">
               <Link
                 href="/factory"
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
@@ -284,6 +284,17 @@ export function AboutPageClient() {
                   className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
                   aria-hidden="true"
                 />
+              </Link>
+              <Link
+                href="/catalog"
+                className="inline-flex items-center gap-2 rounded-lg border border-[#0B214B] bg-[#F5F7FB] px-4 py-2 text-sm font-bold text-[#0B214B] transition-colors hover:bg-[#0B214B] hover:text-white"
+              >
+                <span>
+                  {t({
+                    en: 'View & Download Company Profile PDF',
+                    vi: 'Xem & Tải Hồ Sơ Năng Lực PDF',
+                  })}
+                </span>
               </Link>
             </div>
           </ScrollReveal>

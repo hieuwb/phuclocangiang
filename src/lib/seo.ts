@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import { COMPANY_INFO } from '@/data/company';
-import type { ProductItem } from '@/data/products';
+import type { FaqItem } from '@/data/faq';
+import type { GalleryVideoItem } from '@/data/gallery';
 import type { NewsArticle } from '@/data/news';
 import type { PolicyDocument } from '@/data/policies';
+import type { ProductItem } from '@/data/products';
 
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || COMPANY_INFO.contact.website
@@ -225,6 +227,23 @@ export const CONTACT_METADATA: Metadata = buildPageMetadata({
     'Contact Phuc Loc An Giang dried fruit factory for domestic and export quotations',
 });
 
+export const CATALOG_METADATA: Metadata = buildPageMetadata({
+  title: 'Hồ sơ năng lực & Catalog Sản phẩm B2B (PDF)',
+  description:
+    'Download the bilingual Vietnamese–English Company Profile & B2B Product Catalog PDF from Phuc Loc An Giang — featuring 8+ cold-drying chambers, ISO 22000 & HACCP certifications, wholesale 5kg–10kg cartons, and OEM specifications. Tải Hồ sơ năng lực & Catalog sản phẩm Phúc Lộc An Giang 2026.',
+  path: '/catalog',
+  keywords: [
+    'Phuc Loc An Giang company profile PDF',
+    'dried mango B2B catalog Vietnam',
+    'hồ sơ năng lực Phúc Lộc An Giang',
+    'catalog xoài sấy dẻo PDF',
+    'báo giá sỉ xoài sấy dẻo An Giang',
+  ],
+  image: DEFAULT_OG_IMAGE,
+  imageAlt:
+    'Phuc Loc An Giang Company Profile and B2B Soft-Dried Mango Catalog 2026',
+});
+
 export function buildProductMetadata(product: ProductItem): Metadata {
   const title = `${product.name.vi} (${product.name.en})`;
   const description = `${product.shortDescription.en} ${product.shortDescription.vi}`;
@@ -300,6 +319,14 @@ export function buildOrganizationJsonLd() {
     hasMap: COMPANY_INFO.factoryMapUrl,
     email: COMPANY_INFO.contact.email,
     telephone: COMPANY_INFO.contact.hotlines.map((hotline) => hotline.display),
+    areaServed: ['VN', 'Worldwide'],
+    knowsAbout: [
+      'Soft-dried mango manufacturing',
+      'Cold-drying fruit dehydration',
+      'OEM & Private Label dried fruit packaging',
+      'ISO 22000:2018 food safety compliance',
+      'Xoài sấy dẻo An Giang',
+    ],
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Số 443 ấp Phước Lợi, Xã Thạnh Lộc',
@@ -445,4 +472,156 @@ export function buildArticleJsonLd(article: NewsArticle) {
       },
     },
   };
+}
+
+export function buildLocalBusinessJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    '@id': `${SITE_URL}/#localbusiness`,
+    name: COMPANY_INFO.legalName.vi,
+    alternateName: [COMPANY_INFO.legalName.en, COMPANY_INFO.brandName.vi],
+    description:
+      'Nhà máy sản xuất xoài sấy dẻo và trái cây sấy lạnh khép kín đạt chuẩn ISO 22000:2018 & HACCP tại Rạch Giá, tỉnh An Giang. Chuyên sỉ thùng 5kg–10kg, túi bán lẻ và gia công OEM.',
+    url: SITE_URL,
+    image: [
+      toAbsoluteUrl('/images/factory-entrance.webp'),
+      toAbsoluteUrl(DEFAULT_OG_IMAGE),
+    ],
+    logo: toAbsoluteUrl(COMPANY_INFO.assets.logo),
+    telephone: COMPANY_INFO.contact.hotlines.map((h) => h.display),
+    email: COMPANY_INFO.contact.email,
+    priceRange: '$$',
+    hasMap: COMPANY_INFO.factoryMapUrl,
+    areaServed: ['VN', 'Worldwide'],
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '397 170, Rạch Giá',
+      addressLocality: 'Rạch Giá',
+      addressRegion: 'An Giang',
+      addressCountry: 'VN',
+    },
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: [
+          'Monday',
+          'Tuesday',
+          'Wednesday',
+          'Thursday',
+          'Friday',
+          'Saturday',
+        ],
+        opens: '07:30',
+        closes: '17:00',
+      },
+    ],
+    parentOrganization: {
+      '@type': 'Organization',
+      name: COMPANY_INFO.legalName.en,
+      url: SITE_URL,
+    },
+  };
+}
+
+export function buildWebSiteJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    name: COMPANY_INFO.brandFull.vi,
+    alternateName: [COMPANY_INFO.brandFull.en, COMPANY_INFO.brandName.vi],
+    url: SITE_URL,
+    inLanguage: ['vi', 'en'],
+    publisher: {
+      '@type': 'Organization',
+      name: COMPANY_INFO.legalName.en,
+      url: SITE_URL,
+    },
+  };
+}
+
+export function buildFaqJsonLd(items: FaqItem[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.question.vi,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer.vi,
+      },
+    })),
+  };
+}
+
+export function buildProductListJsonLd(products: ProductItem[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Danh mục sản phẩm xoài sấy dẻo Phúc Lộc An Giang',
+    numberOfItems: products.length,
+    itemListElement: products.map((product, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: `${product.name.vi} (${product.name.en})`,
+      url: toAbsoluteUrl(`/products/${product.slug}`),
+      image: toAbsoluteUrl(product.image || DEFAULT_OG_IMAGE),
+    })),
+  };
+}
+
+export function buildArticleListJsonLd(articles: NewsArticle[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Tin tức & Kiến thức ngành trái cây sấy Phúc Lộc An Giang',
+    numberOfItems: articles.length,
+    itemListElement: articles.map((article, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: article.title.vi,
+      url: toAbsoluteUrl(`/news/${article.slug}`),
+      image: toAbsoluteUrl(article.coverImage || DEFAULT_OG_IMAGE),
+    })),
+  };
+}
+
+function toIsoDuration(mmss: string): string {
+  const parts = mmss
+    .trim()
+    .split(':')
+    .map((p) => Number.parseInt(p, 10));
+  if (parts.length === 2 && parts.every((n) => !Number.isNaN(n) && n >= 0)) {
+    return `PT${parts[0]}M${parts[1]}S`;
+  }
+  if (parts.length === 3 && parts.every((n) => !Number.isNaN(n) && n >= 0)) {
+    return `PT${parts[0]}H${parts[1]}M${parts[2]}S`;
+  }
+  return 'PT2M55S';
+}
+
+export function buildVideoListJsonLd(videos: GalleryVideoItem[]) {
+  return videos.map((video) => ({
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: video.title.vi,
+    alternateName: video.title.en,
+    description: video.description.vi || video.description.en,
+    thumbnailUrl: [toAbsoluteUrl(video.posterImage || DEFAULT_OG_IMAGE)],
+    uploadDate: '2026-12-16',
+    duration: toIsoDuration(video.duration),
+    embedUrl: `https://www.youtube.com/embed/${video.youtubeId}`,
+    contentUrl: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+    publisher: {
+      '@type': 'Organization',
+      name: COMPANY_INFO.legalName.en,
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: toAbsoluteUrl(COMPANY_INFO.assets.logo),
+      },
+    },
+  }));
 }

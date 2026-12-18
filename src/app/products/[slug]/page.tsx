@@ -7,6 +7,7 @@ import {
   buildProductMetadata,
 } from '@/lib/seo';
 import {
+  getNewsArticles,
   getProductBySlugFromCms,
   getProducts,
   getRelatedProductsFromCms,
@@ -48,7 +49,17 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
     notFound();
   }
 
-  const relatedProducts = await getRelatedProductsFromCms(slug, 3);
+  const [relatedProducts, allArticles] = await Promise.all([
+    getRelatedProductsFromCms(slug, 3),
+    getNewsArticles(),
+  ]);
+  const matchedArticles = allArticles.filter((article) =>
+    article.relatedProductSlugs?.includes(product.slug),
+  );
+  const remainingArticles = allArticles.filter(
+    (article) => !article.relatedProductSlugs?.includes(product.slug),
+  );
+  const relatedArticles = [...matchedArticles, ...remainingArticles].slice(0, 3);
   const productJsonLd = buildProductJsonLd(product);
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: 'Trang chủ', path: '/' },
@@ -73,6 +84,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       <ProductDetailClient
         product={product}
         relatedProducts={relatedProducts}
+        relatedArticles={relatedArticles}
       />
     </>
   );

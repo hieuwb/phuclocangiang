@@ -19,14 +19,18 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
 
   return (
     <>
-      <ScrollProgressBar />
-      <Navbar />
+      <div className="print:hidden">
+        <ScrollProgressBar />
+        <Navbar />
+      </div>
       <main className="flex-1">
         <PageTransition>{children}</PageTransition>
       </main>
-      <Footer />
-      <BackToTopButton />
-      <FloatingContactCta />
+      <div className="print:hidden">
+        <Footer />
+        <BackToTopButton />
+        <FloatingContactCta />
+      </div>
     </>
   );
 }

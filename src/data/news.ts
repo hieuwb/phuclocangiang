@@ -81,6 +81,406 @@ export const NEWS_CATEGORIES: NewsCategory[] = [
 
 export const NEWS_ARTICLES: NewsArticle[] = [
   {
+    slug: 'no-added-sugar-soft-dried-mango-clean-label-export-guide',
+    category: 'quality',
+    categoryLabel: { en: 'Clean-Label & Export', vi: 'Nhãn Sạch & Xuất Khẩu' },
+    publishedAt: '2026-12-18',
+    readTimeMinutes: 6,
+    title: {
+      en: '100% Pure No-Added-Sugar Soft-Dried Mango: Clean-Label Export Standards & Sourcing Guide',
+      vi: 'Xoài Sấy Dẻo Nguyên Chất 100% Không Đường: Xu Hướng Nhãn Sạch & Tiêu Chuẩn Xuất Khẩu',
+    },
+    excerpt: {
+      en: 'How Phuc Loc An Giang crafts single-ingredient 100% pure soft-dried mango without cane sugar, artificial color, or sulfites—meeting clean-label retail demand in Vietnam, the US, EU, Japan, and Korea.',
+      vi: 'Tìm hiểu quy trình sản xuất xoài sấy dẻo nguyên chất 100% không đường, không phẩm màu và tùy chọn không sulfite (INS 223) tại Phúc Lộc An Giang phục vụ kênh siêu thị sạch và xuất khẩu Mỹ, EU, Nhật, Hàn.',
+    },
+    coverImage: '/images/02_Xoai_say_khong_duong/no-sugar-mango-plated.webp',
+    coverAlt: {
+      en: '100% pure no-added-sugar soft-dried An Giang mango slices plated cleanly',
+      vi: 'Những lát xoài sấy dẻo nguyên chất 100% không đường từ vùng trồng An Giang',
+    },
+    seoKeywords: [
+      'xoài sấy dẻo không đường',
+      'xoài sấy nguyên chất 100%',
+      'xoài sấy dẻo ăn kiêng',
+      'no added sugar dried mango Vietnam',
+      'clean label dried mango supplier',
+      'sulfite free soft dried mango export',
+    ],
+    relatedProductSlugs: [
+      'soft-dried-mango-no-sugar',
+      'retail-oem-dried-mango-pouch',
+      'wholesale-bulk-dried-mango-carton',
+    ],
+    keyTakeaways: [
+      {
+        en: 'Single-ingredient declaration: 100% tree-ripened An Giang mango with 0% refined sugar, 0% sweeteners, and no artificial coloring.',
+        vi: 'Bảng thành phần tối giản: 100% xoài tươi chín cây An Giang, 0% đường tinh luyện, không chất tạo ngọt và không phẩm màu.',
+      },
+      {
+        en: 'Natural fruit sugars deliver 54°–60° Brix alongside balanced 14%–17% moisture for a tender, clean bite.',
+        vi: 'Độ ngọt tự nhiên đạt 54°–60° Brix kết hợp độ ẩm 14%–17% giúp lát xoài dẻo mềm thanh mát, không gắt cổ.',
+      },
+      {
+        en: 'Sulfite-free (zero INS 223) formulation meets clean-label supermarket standards and strict US, EU, Japanese, and Korean import tolerances.',
+        vi: 'Công thức không chất tẩy trắng sulfite (không INS 223) đáp ứng tiêu chuẩn nhãn sạch siêu thị và kiểm dịch Hoa Kỳ, EU, Nhật Bản, Hàn Quốc.',
+      },
+      {
+        en: 'Available in 100g–500g retail zipper pouches or 5kg–10kg vacuum/PE-lined bulk cartons backed by ISO 22000:2018 & HACCP.',
+        vi: 'Đáp ứng linh hoạt túi zipper bán lẻ 100g–500g và thùng sỉ 5kg–10kg hút chân không hoặc lót PE đạt chuẩn ISO 22000:2018 & HACCP.',
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: 'Why Clean-Label No-Added-Sugar Dried Mango Commands Premium Shelf Space',
+          vi: 'Vì Sao Xoài Sấy Dẻo 100% Không Đường Dẫn Đầu Phân Khúc Thực Phẩm Sạch',
+        },
+        paragraphs: [
+          {
+            en: 'Health-conscious consumers and overseas retail buyers are actively auditing nutrition panels for hidden cane sugar and chemical preservatives. In modern supermarkets, organic grocers, and fitness channels, single-ingredient dried fruits consistently outperform heavily candied snacks on repeat purchase velocity and margin.',
+            vi: 'Người tiêu dùng hiện đại và các chuỗi bán lẻ quốc tế ngày càng kiểm tra kỹ bảng thành phần để loại bỏ đường tinh luyện dư thừa và phụ gia hóa học. Tại hệ thống siêu thị, cửa hàng thực phẩm hữu cơ và nhóm khách hàng ăn uống lành mạnh (eat clean), dòng trái cây sấy đơn thành phần luôn đạt tốc độ quay vòng và biên lợi nhuận cao vượt trội.',
+          },
+          {
+            en: 'At PHUC LOC AN GIANG ONE MEMBER CO., LTD, our 100% Pure Soft-Dried Mango relies exclusively on natural fruit fructose concentrated during slow cold dehydration. Instead of masking unripe fruit with sugar syrup, our team harvests only mature An Giang orchard mangoes with verified natural Brix before slicing and drying.',
+            vi: 'Tại Công ty TNHH MTV Phúc Lộc An Giang, dòng Xoài Sấy Dẻo Nguyên Chất 100% Không Đường giữ độ ngọt hoàn toàn từ đường trái cây tự nhiên được cô đọng qua quá trình sấy lạnh chậm. Thay vì dùng nước đường để bù độ ngọt cho trái non, đội ngũ thu mua chỉ chọn những lô xoài An Giang đủ độ già chín sinh lý ngay tại vườn trước khi đưa vào sơ chế.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Manufacturing Discipline: Moisture 14%–17%, Brix 54°–60° & Zero Sulfites',
+          vi: 'Kỷ Luật Kỹ Thuật: Độ Ẩm 14%–17%, Brix 54°–60° & Không Sulfite',
+        },
+        paragraphs: [
+          {
+            en: 'Removing added sugar leaves zero margin for sloppy drying parameters. Inside our 8+ closed-loop cold-drying chambers, gentle dehumidified air brings finished moisture down to 14%–17%—preventing surface crystallization while protecting the warm amber-gold color and tropical aroma without bleaching agents.',
+            vi: 'Khi không có đường và chất bảo quản hỗ trợ, mọi sai số nhiệt độ trong buồng sấy đều ảnh hưởng trực tiếp tới màu sắc và hạn dùng. Bên trong hệ thống 8+ buồng sấy lạnh khép kín, luồng khí tách ẩm ở nhiệt độ thấp đưa độ ẩm về ngưỡng 14%–17%, giữ trọn sắc vàng hổ phách tự nhiên và hương xoài chín mà không cần dùng sulfite (INS 223).',
+          },
+          {
+            en: 'Finished slices achieve 54°–60° natural Brix, offering bright mango tang balanced by subtle sweetness—ideal for children, clean-eating shoppers, and overseas buyers demanding non-GMO, preservative-free fruit snacks.',
+            vi: 'Thành phẩm đạt 54°–60° Brix tự nhiên, mang vị chua thanh xen lẫn hậu ngọt dịu đặc trưng của xoài chín miền Tây—rất phù hợp cho trẻ em, người ăn kiêng đường và các nhà nhập khẩu yêu cầu nhãn sạch không phụ gia.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Packaging Protection & Shelf-Life Preservation for Natural Unsweetened Fruit',
+          vi: 'Giải Pháp Bao Bì Bảo Toàn Chất Lượng Suốt 12 Tháng Không Chất Bảo Quản',
+        },
+        paragraphs: [
+          {
+            en: 'Because no-added-sugar mango retains natural fruit acidity without sugar-based preservation, moisture barrier integrity is essential. Retail runs use high-barrier laminated zipper pouches (100g, 150g, 250g, 500g), while bulk distributors choose 5kg or 10kg master cartons equipped with food-grade PE liners or vacuum-sealed inner pouches.',
+            vi: 'Do không sử dụng đường làm chất bảo quản tự nhiên, khả năng cản ẩm và cản oxy của bao bì đóng vai trò then chốt. Với hàng bán lẻ, nhà máy dùng túi màng ghép zipper cản ẩm cao (100g, 150g, 250g, 500g); còn với khách sỉ và xuất khẩu, thùng 5kg/10kg được lót túi PE thực phẩm hoặc hút chân không để duy trì hạn sử dụng 12 tháng khi bảo quản dưới 24°C.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'MOQs, Batch Traceability & Ready Export Paperwork',
+          vi: 'MOQ Linh Hoạt, Truy Xuất Mã Lô & Bộ Chứng Từ Nhập Khẩu Quốc Tế',
+        },
+        paragraphs: [
+          {
+            en: 'Buyers can order our 100% Pure No-Added-Sugar line from 100 kg for Vietnam domestic distribution or 500 kg for trial export lots, backed by ISO 22000:2018 (No. 10282026CN, IAF & BoA VICAS 096-FSMS), HACCP controls, batch COAs, C/O, Phytosanitary Certificates, and FDA export readiness.',
+            vi: 'Đối tác có thể đặt dòng Xoài Sấy Dẻo Nguyên Chất 100% Không Đường với MOQ từ 100 kg nội địa hoặc 500 kg cho đơn thử nghiệm xuất khẩu. Mỗi lô hàng đều đi kèm năng lực chứng nhận ISO 22000:2018 (số 10282026CN, công nhận IAF & BoA VICAS 096-FSMS), HACCP, phiếu kiểm nghiệm COA theo mã lô, C/O, Kiểm dịch thực vật và hồ sơ chuẩn xuất khẩu FDA.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'chili-salt-soft-dried-mango-wholesale-retail-snacking-trend',
+    category: 'sourcing',
+    categoryLabel: { en: 'Retail Snack & Wholesale', vi: 'Ăn Vặt & Nguồn Sỉ' },
+    publishedAt: '2026-12-18',
+    readTimeMinutes: 5,
+    title: {
+      en: 'Chili & Salt Soft-Dried Mango Wholesale Guide: Fast-Turning Retail Snack SKU from An Giang',
+      vi: 'Xoài Sấy Dẻo Muối Ớt Giá Sỉ Tận Xưởng: Dòng Ăn Vặt Quay Vòng Nhanh Cho Đại Lý & Chuỗi Bán Lẻ',
+    },
+    excerpt: {
+      en: 'Why tangy-sweet chili & salt soft-dried mango drives high repeat velocity in convenience stores, duty-free gift shops, and online retail—complete with TCBSP 01 specs and OEM spice customization.',
+      vi: 'Phân tích lý do xoài sấy dẻo muối ớt luôn đứng đầu doanh số bán lẻ ăn vặt tại cửa hàng tiện lợi, điểm bán đặc sản và TMĐT — kèm thông số TCBSP số 01/PHÚC LỘC AG/2026 và tùy chỉnh độ cay.',
+    },
+    coverImage: '/images/03_Xoai_say_muoi_ot/xoai-say-muoi-ot_2026-12-01.webp',
+    coverAlt: {
+      en: 'Tangy chili and sea salt coated soft-dried An Giang mango strips at Phuc Loc factory',
+      vi: 'Thanh xoài sấy dẻo muối ớt chua ngọt áo muối biển và ớt đỏ tự nhiên tại xưởng Phúc Lộc An Giang',
+    },
+    seoKeywords: [
+      'xoài sấy muối ớt giá sỉ',
+      'nguồn sỉ xoài sấy dẻo muối ớt',
+      'xoài sấy muối ớt An Giang',
+      'chili salt dried mango wholesale',
+      'spicy dried mango Vietnam OEM',
+      'TCBSP xoài sấy muối ớt',
+    ],
+    relatedProductSlugs: [
+      'chili-salt-soft-dried-mango',
+      'soft-dried-mango-low-sugar',
+      'retail-oem-dried-mango-pouch',
+    ],
+    keyTakeaways: [
+      {
+        en: 'Full Vietnam regulatory readiness with Product Declaration TCBSP 01/PHÚC LỘC AG/2026 and batch nutrition verification.',
+        vi: 'Đã hoàn tất hồ sơ Tự công bố sản phẩm TCBSP số 01/PHÚC LỘC AG/2026 cùng bảng giá trị dinh dưỡng trên 100g rõ ràng.',
+      },
+      {
+        en: 'Clean, dry-coated finish prevents sticky clumping inside transparent retail pouches, kraft bags, or gift jars.',
+        vi: 'Kỹ thuật áo gia vị ráo bề mặt giúp thanh xoài không chảy nước hay bết dính khi đóng túi trong suốt, túi kraft hoặc hũ quà.',
+      },
+      {
+        en: 'Adjustable chili heat tiers (Mild / Standard / Extra Spicy) let distributors tailor flavor to Southern, Northern, or overseas tastes.',
+        vi: 'Tùy chỉnh linh hoạt 3 mức cay (Ít cay / Tiêu chuẩn / Cay nồng) theo khẩu vị từng vùng miền và thị trường xuất khẩu.',
+      },
+      {
+        en: 'Available from 100 kg domestic wholesale or packaged under OEM private labels from 500 decal pouches.',
+        vi: 'Cung ứng sỉ nội địa từ 100 kg (thùng 5kg/10kg lót 2 lớp túi PE) hoặc đóng túi bán lẻ OEM từ 500 túi.',
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: 'Sweet-Tangy-Spicy Appeal: The High-Velocity Snack Advantage',
+          vi: 'Sức Hút Chua – Ngọt – Mặn – Cay Tạo Tỷ Lệ Mua Lại Cao Trên Kệ Hàng',
+        },
+        paragraphs: [
+          {
+            en: 'While plain dried mango satisfies health-focused shoppers, Chili & Salt Soft-Dried Mango taps directly into Southeast Asia’s biggest snacking impulse trigger: bright sweet-tart mango paired with fine sea salt and aromatic red chili. Convenience stores, specialty gift hubs, cinema concessions, and e-commerce live-sellers consistently report faster shelf turnover and multi-pack basket sizes on this SKU.',
+            vi: 'Nếu xoài sấy không đường chinh phục nhóm khách hàng ăn sạch, thì Xoài Sấy Dẻo Muối Ớt đánh trúng gu ăn vặt phổ biến nhất tại Việt Nam và châu Á: vị xoài chua ngọt hòa quyện cùng muối biển mịn và ớt đỏ thơm cay. Nhờ hương vị dễ gây nghiện, các cửa hàng tiện lợi, điểm bán đặc sản du lịch và kênh thương mại điện tử luôn ghi nhận tốc độ chốt đơn và tỷ lệ mua lại rất cao ở mã hàng này.',
+          },
+          {
+            en: 'At Phuc Loc An Giang, we craft this line from 93.1% fresh An Giang mango balanced with 4.67% refined sugar and 2% natural sea salt and chili blend, sliced into uniform consumer-friendly strips or medium pieces.',
+            vi: 'Tại Phúc Lộc An Giang, sản phẩm được phối trộn từ 93,1% xoài tươi An Giang, 4,67% đường tinh luyện cùng 2% muối biển và ớt tự nhiên, cắt dạng thanh dài hoặc lát vừa đồng đều để dễ thưởng thức.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Preventing Clumping & Moisture Migration in Seasoned Dried Fruit',
+          vi: 'Bí Quyết Xử Lý Bề Mặt Ráo Tay, Không Chảy Nước Khi Đóng Túi',
+        },
+        paragraphs: [
+          {
+            en: 'One common headache buyers encounter with low-grade seasoned dried fruit is salt weeping moisture in humid retail climates, turning bags sticky within weeks. Our closed-loop cold-drying schedule stabilizes core moisture at 15%–18% and 60°–66° Brix before applying fine milled sea salt and dried chili evenly, keeping each strip supple inside yet cleanly dry to the touch.',
+            vi: 'Vấn đề thường gặp ở xoài muối ớt gia công thủ công là muối hút ẩm gây chảy nước, làm thanh xoài nhớt và vón cục sau vài tuần trưng bày. Nhờ buồng sấy lạnh kiểm soát độ ẩm lõi về mức 15%–18% (60°–66° Brix) trước khi áo muối ớt mịn đồng đều, thành phẩm của Phúc Lộc An Giang luôn giữ bề mặt ráo tay, bắt mắt trong túi trong suốt suốt 12 tháng.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Standardized TCBSP Specs, Nutrition & Custom Heat Profiles',
+          vi: 'Thông Số TCBSP Đầy Đủ & Tùy Chỉnh Cấp Độ Cay Theo Kênh Phân Phối',
+        },
+        paragraphs: [
+          {
+            en: 'Our Chili & Salt line carries verified nutrition metrics per 100g (321 kcal, 1.29g protein, 78.6g carbohydrate, 0.21g fat, 206mg sodium) under TCBSP 01/PHÚC LỘC AG/2026—making supermarket onboarding and food safety audits fast and transparent.',
+            vi: 'Sản phẩm đã công bố đầy đủ chỉ tiêu dinh dưỡng trên 100g (321 kcal, Đạm 1,29g, Carbohydrate 78,6g, Béo 0,21g, Natri 206mg) theo hồ sơ TCBSP 01/PHÚC LỘC AG/2026, giúp đại lý và siêu thị đưa hàng lên kệ nhanh chóng.',
+          },
+          {
+            en: 'For bulk wholesale or OEM partners, our kitchen team adjusts chili intensity (Mild for international gift shoppers, Standard for nationwide retail, or Extra Spicy for young snacking segments) and supplies double-PE lined 5kg/10kg cartons alongside 100g–1kg retail pouches.',
+            vi: 'Nhà máy cũng nhận điều chỉnh độ cay (Ít cay cho khách quốc tế, Tiêu chuẩn cho bán lẻ toàn quốc hoặc Cay nồng cho kênh ăn vặt giới trẻ), giao hàng dạng thùng sỉ 5kg/10kg lót 2 lớp túi PE hoặc túi bán lẻ 100g–1kg.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'diced-and-strips-dried-mango-bakery-granola-fb-ingredient',
+    category: 'production',
+    categoryLabel: { en: 'Bakery & F&B Supply', vi: 'Nguyên Liệu Bánh & F&B' },
+    publishedAt: '2026-12-18',
+    readTimeMinutes: 5,
+    title: {
+      en: 'Precision Diced & Strip Soft-Dried Mango (12%–16% Moisture) for Bakeries, Granola & F&B Chains',
+      vi: 'Xoài Sấy Cắt Hạt Lựu & Sợi (Độ Ẩm 12%–16%): Nguyên Liệu Tối Ưu Cho Tiệm Bánh, Granola & Chuỗi F&B',
+    },
+    excerpt: {
+      en: 'Why commercial bakeries, granola brands, ice cream makers, and specialty tea chains source calibrated 6–10mm diced mango cubes and 4–6mm strips directly from our An Giang plant.',
+      vi: 'Giải pháp nguyên liệu xoài sấy cắt hạt lựu 6–10mm và cắt sợi 4–6mm chuẩn độ ẩm 12%–16%, không hao hụt sơ chế cho xưởng bánh, sản xuất granola, kem, sữa chua và chuỗi trà trái cây.',
+    },
+    coverImage: '/images/01_Xoai_say_deo_5_duong/site_dried-mango-closeup.webp',
+    coverAlt: {
+      en: 'Precision-cut golden dried mango calibrated for commercial bakery, granola, and beverage applications',
+      vi: 'Xoài sấy dẻo An Giang vàng óng chuẩn kích thước phục vụ làm bánh, ngũ cốc granola và pha chế F&B',
+    },
+    seoKeywords: [
+      'xoài sấy cắt hạt lựu',
+      'xoài sấy làm bánh granola',
+      'nguyên liệu xoài sấy F&B',
+      'diced dried mango bakery Vietnam',
+      'dried mango cubes for granola',
+      'foodservice dried mango bulk',
+    ],
+    relatedProductSlugs: [
+      'diced-dried-mango-foodservice',
+      'wholesale-bulk-dried-mango-carton',
+      'soft-dried-mango-no-sugar',
+    ],
+    keyTakeaways: [
+      {
+        en: 'Exact uniform sizing: 6x6mm, 8x8mm, and 10x10mm mango cubes or 4–6mm narrow strips ready straight from the liner.',
+        vi: 'Kích thước cắt đồng nhất: hạt lựu 6x6mm, 8x8mm, 10x10mm hoặc sợi mảnh 4–6mm dùng ngay không cần cắt lại.',
+      },
+      {
+        en: 'Calibrated lower moisture (12%–16%) prevents soggy cereal clusters and keeps chocolate or cookie dough inclusions stable.',
+        vi: 'Độ ẩm tối ưu thấp hơn hàng ăn liền (12%–16%) giúp ngũ cốc granola, thanh năng lượng và bánh quy không bị ỉu.',
+      },
+      {
+        en: 'Available in 0% no-added-sugar or light 5% sugar recipes to fit bakery nutrition targets.',
+        vi: 'Tùy chọn công thức 0% không đường hoặc 5% đường ít ngọt phù hợp bài toán dinh dưỡng của từng xưởng.',
+      },
+      {
+        en: 'Packed in 5kg/10kg food-grade PE-lined cartons or 250g/500g kitchen pouches starting from 100 kg domestic MOQ.',
+        vi: 'Đóng thùng sỉ 5kg/10kg lót PE hoặc túi bếp 250g/500g với MOQ chỉ từ 100 kg cho đối tác F&B nội địa.',
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: 'Eliminating Prep Labor & Sizing Inconsistency on Commercial Floors',
+          vi: 'Loại Bỏ Nhân Công Cắt Tay & Hao Hụt Nguyên Liệu Tại Bếp Trung Tâm',
+        },
+        paragraphs: [
+          {
+            en: 'For central kitchens, artisan bakeries, and industrial snack makers, hand-dicing whole sticky dried mango slices wastes skilled labor and creates uneven piece weights that jam automated depositors. Ordering factory-calibrated diced cubes and narrow strips turns dried mango into a pour-ready ingredient.',
+            vi: 'Tại các bếp bánh trung tâm, xưởng làm thanh hạt và nhà máy thực phẩm, việc cắt thủ công từ lát xoài nguyên vừa tốn nhân công, dễ dính dao kéo vừa khiến kích thước hạt không đều khi trộn máy. Đặt hàng xoài cắt hạt lựu hoặc sợi chuẩn hóa ngay tại xưởng giúp quy trình sản xuất gọn sạch và định lượng chuẩn xác từng mẻ.',
+          },
+          {
+            en: 'Phuc Loc An Giang offers 6x6mm, 8x8mm, and 10x10mm cubes alongside 4–6mm strips cut cleanly on stainless food-grade equipment—delivering consistent fruit dispersion in every muffin, panettone, yogurt cup, or granola pouch.',
+            vi: 'Phúc Lộc An Giang cung ứng các quy cách hạt lựu 6x6mm, 8x8mm, 10x10mm và sợi mảnh 4–6mm trên thiết bị inox 304 chuẩn thực phẩm, đảm bảo từng lát bánh mì hoa cúc, granola hay ly sữa chua đều có lượng thịt xoài phân bố đồng đều.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Why 12%–16% Moisture Matters for Granola, Chocolate & Baking Heat',
+          vi: 'Tầm Quan Trọng Của Độ Ẩm 12%–16% Trong Granola, Sô-cô-la & Nướng Bánh',
+        },
+        paragraphs: [
+          {
+            en: 'Standard snacking dried mango sits at 14%–18% moisture for soft chewiness. However, when mixed with toasted oats or enrobed in chocolate, excess moisture slowly migrates into crispy grains. We run a dedicated drying curve for our Bakery & F&B SKU to lock moisture between 12% and 16% at 55°–65° Brix.',
+            vi: 'Xoài ăn liền thông thường có độ ẩm 14%–18% để đạt độ dẻo mềm cao nhất, nhưng khi trộn chung với yến mạch nướng giòn hay phủ sô-cô-la, lượng ẩm thừa có thể truyền ngược làm hạt ngũ cốc nhanh ỉu. Dòng nguyên liệu F&B của chúng tôi được hiệu chỉnh chu trình sấy riêng về mức 12%–16% (55°–65° Brix) để giữ độ giòn tổng thể của hỗn hợp khô.',
+          },
+          {
+            en: 'In baked doughs and cold-steeped fruit teas, cold-dried cubes rehydrate evenly without turning mushy or releasing artificial dye.',
+            vi: 'Trong công thức nướng bánh và ủ trà trái cây, xoài hạt lựu sấy lạnh ngậm ẩm tự nhiên, giữ màu vàng tươi và hương xoài thật mà không bị nát hay phai phẩm màu.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Foodservice Packaging Formats, Storage & Direct Supply Terms',
+          vi: 'Quy Cách Đóng Gói Tiện Dụng Cho Bếp & Xưởng Sản Xuất',
+        },
+        paragraphs: [
+          {
+            en: 'Industrial buyers commonly specify 5kg or 10kg PE-lined master cartons, while multi-branch bakery and beverage chains often opt for 250g or 500g resealable pouches so baristas and pastry chefs can open fresh portions daily (recommended consumption within 14 days after breaking the inner seal). Domestic F&B orders begin at just 100 kg, with export orders from 500 kg.',
+            vi: 'Các xưởng sản xuất thường chọn thùng sỉ 5kg hoặc 10kg lót túi PE thực phẩm, trong khi chuỗi trà sữa và tiệm bánh nhiều chi nhánh ưa chuộng túi 250g hoặc 500g để chia định lượng theo ca làm việc (khuyên dùng hết trong 14 ngày sau khi mở túi lót). Đơn F&B nội địa hỗ trợ từ 100 kg và xuất khẩu từ 500 kg.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'an-giang-soft-dried-mango-corporate-gifts-tet-oem-boxes',
+    category: 'packaging',
+    categoryLabel: { en: 'Corporate Gifts & OEM', vi: 'Quà Tặng & Bao Bì OEM' },
+    publishedAt: '2026-12-18',
+    readTimeMinutes: 5,
+    title: {
+      en: 'An Giang Soft-Dried Mango for Corporate Gifts & Tet Hampers: Custom OEM Boxes & VAT Support',
+      vi: 'Xoài Sấy Dẻo An Giang Quà Biếu Doanh Nghiệp & Quà Tết: Đóng Hộp OEM In Logo & Hóa Đơn VAT',
+    },
+    excerpt: {
+      en: 'How businesses, travel retailers, and gift curators source golden An Giang soft-dried mango in flower jars, stand-up zipper pouches, and branded Tet gift hampers directly from our plant.',
+      vi: 'Giải pháp đặt quà biếu doanh nghiệp, giỏ quà Tết và đặc sản An Giang tận xưởng Phúc Lộc: hũ hoa hồng sang trọng, túi zipper, hộp quà in logo riêng từ 500 phần kèm hóa đơn VAT và TCBSP.',
+    },
+    coverImage: '/images/retail-mango-rose-jar.webp',
+    coverAlt: {
+      en: 'Clear flower-shaped retail jar filled with golden soft-dried mango slices for gifting',
+      vi: 'Hũ hoa trong suốt xếp đầy xoài sấy dẻo An Giang vàng óng phục vụ quà biếu doanh nghiệp và bán lẻ',
+    },
+    seoKeywords: [
+      'xoài sấy dẻo quà tặng doanh nghiệp',
+      'quà Tết xoài sấy dẻo An Giang',
+      'gia công hộp quà trái cây sấy',
+      'corporate gift dried mango Vietnam',
+      'OEM gift box dried mango',
+      'hoa hồng xoài sấy dẻo',
+    ],
+    relatedProductSlugs: [
+      'retail-oem-dried-mango-pouch',
+      'soft-dried-mango-low-sugar',
+      'chili-salt-soft-dried-mango',
+    ],
+    keyTakeaways: [
+      {
+        en: 'Multiple presentation formats: golden mango-rose clear jars, craft/laminated zipper pouches (100g–500g), and branded gift cartons.',
+        vi: 'Đa dạng quy cách sang trọng: hũ hoa trong suốt, túi kraft/zipper cửa sổ (100g–500g) và hộp quà thiết kế theo bộ nhận diện doanh nghiệp.',
+      },
+      {
+        en: 'Turnkey flavor pairing: combine Traditional 5% Sugar, 100% No Added Sugar, and Chili & Salt in one corporate hamper.',
+        vi: 'Dễ dàng phối set 3 vị bán chạy nhất (5% Đường Truyền Thống, 100% Không Đường và Muối Ớt) trong cùng một hộp quà.',
+      },
+      {
+        en: 'Low custom branding entry from 500 units via decal labeling or 5,000 units for custom-printed film packaging.',
+        vi: 'Hỗ trợ in/dán thương hiệu doanh nghiệp chỉ từ 500 đơn vị (decal) hoặc từ 5.000 túi in trục đồng riêng.',
+      },
+      {
+        en: 'Full corporate compliance: VAT invoices, ISO 22000:2018 quality records, and published TCBSP 01 & 02 certificates.',
+        vi: 'Đầy đủ chứng từ cho doanh nghiệp: xuất hóa đơn VAT, hồ sơ ISO 22000:2018 và bản Tự công bố sản phẩm (TCBSP) hợp lệ.',
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: 'Golden Dried Fruit: A Meaningful, Healthy Alternative in Corporate & Tet Gifting',
+          vi: 'Xu Hướng Quà Biếu Nông Sản Sạch Thay Thế Bánh Kẹo Ngọt Nhiều Đường',
+        },
+        paragraphs: [
+          {
+            en: 'Corporate procurement teams, banks, hospitality brands, and local specialty stores increasingly prefer wholesome, regionally crafted gifts over generic imported biscuits. Naturally golden cold-dried mango from An Giang carries both vibrant auspicious color for Tet gifting and genuine Mekong Delta origin.',
+            vi: 'Bộ phận thu mua doanh nghiệp, ngân hàng, khách sạn và cửa hàng đặc sản ngày càng ưu tiên các dòng quà tặng nông sản tốt cho sức khỏe thay cho bánh kẹo công nghiệp truyền thống. Những lát xoài sấy dẻo An Giang sắc vàng rực rỡ không chỉ mang ý nghĩa sung túc dịp lễ Tết mà còn ghi điểm nhờ nguồn gốc đặc sản miền Tây rõ ràng.',
+          },
+          {
+            en: 'Whether arranged into delicate mango-rose clear jars for luxury hampers or sealed into matte stand-up zipper pouches, our cold-dried slices maintain vivid natural color without artificial dyes or heavy syrups.',
+            vi: 'Khi được xếp hoa khéo léo trong hũ trong suốt hoặc đóng túi zipper cửa sổ tinh tế, thành phẩm giữ màu vàng tươi tự nhiên suốt 12 tháng mà không dùng phẩm màu tổng hợp.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Balancing Flavor Profiles Across Recipients',
+          vi: 'Gợi Ý Phối Set 3 Hương Vị Phù Hợp Mọi Đối Tượng Khách Hàng',
+        },
+        paragraphs: [
+          {
+            en: 'Corporate gift lists include diverse age groups and dietary habits. Many gift partners order a curated trio from our single factory line: 5% Sugar Traditional Slices for classic family enjoyment, 100% No Added Sugar for health-conscious executives and elders, and Chili & Salt strips for younger teams.',
+            vi: 'Danh sách nhận quà của doanh nghiệp thường trải rộng nhiều độ tuổi và khẩu vị. Nhiều đối tác lựa chọn bộ 3 hương vị đồng bộ từ cùng một xưởng Phúc Lộc An Giang: Xoài 5% Đường Truyền Thống cho gia đình, Xoài Nguyên Chất 100% Không Đường cho người lớn tuổi và khách ăn kiêng, cùng Xoài Muối Ớt kích thích vị giác cho nhân sự trẻ.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Custom Branding Options, Lead Times & Complete Tax Paperwork',
+          vi: 'Quy Trình Đặt In Logo Doanh Nghiệp, Tiến Độ & Chứng Từ Kế Toán',
+        },
+        paragraphs: [
+          {
+            en: 'For seasonal corporate orders or year-round tourist gift shops, our OEM line accommodates custom sticker labels starting from 500 packs—keeping lead times fast and tooling costs near zero. High-volume retail partners can upgrade to custom rotogravure laminated pouches from 5,000 units.',
+            vi: 'Với các đơn quà tặng doanh nghiệp theo mùa vụ hoặc điểm bán quà đặc sản quanh năm, phương án dán nhãn decal thương hiệu riêng áp dụng từ chỉ 500 túi giúp triển khai nhanh và tối ưu chi phí khuôn in. Đối tác phân phối sản lượng lớn có thể nâng cấp lên túi màng ghép in riêng từ 5.000 túi.',
+          },
+          {
+            en: 'Every corporate contract is issued directly by PHUC LOC AN GIANG ONE MEMBER CO., LTD (Tax Code: 1702360950) with formal VAT invoices, batch COA/TCBSP food safety files upon request, and scheduled multi-point delivery across Vietnam.',
+            vi: 'Mọi đơn hàng doanh nghiệp đều được ký kết và xuất hóa đơn VAT trực tiếp từ Công ty TNHH MTV Phúc Lộc An Giang (MST: 1702360950), cung cấp đủ hồ sơ TCBSP/ISO 22000 và hỗ trợ giao hàng đúng tiến độ trên toàn quốc.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'wholesale-soft-dried-mango-an-giang-factory-direct-supply',
     category: 'sourcing',
     categoryLabel: { en: 'Wholesale & Supply', vi: 'Nguồn Sỉ Nhà Máy' },

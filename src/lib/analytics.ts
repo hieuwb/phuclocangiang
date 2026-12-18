@@ -104,3 +104,12 @@ export function trackLeadSubmission({
   sendClarityEvent('quote_form_submitted');
   setClarityTag('lead_product', product);
 }
+
+export function trackCatalogDownload(source: string): void {
+  sendGaEvent('catalog_download', {
+    file_name: 'Phuc-Loc-An-Giang-Company-Profile-Catalog-2026.pdf',
+    click_location: source,
+  });
+  sendClarityEvent('catalog_pdf_downloaded');
+  setClarityTag('catalog_download_source', source);
+}

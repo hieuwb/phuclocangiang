@@ -4,8 +4,14 @@ import './globals.css';
 import { LanguageProvider } from '@/context/LanguageContext';
 import { SiteShell } from '@/components/layout/SiteShell';
 import { AnalyticsScripts } from '@/components/analytics/AnalyticsScripts';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { COMPANY_INFO } from '@/data/company';
-import { HOME_METADATA, buildOrganizationJsonLd } from '@/lib/seo';
+import {
+  HOME_METADATA,
+  buildLocalBusinessJsonLd,
+  buildOrganizationJsonLd,
+  buildWebSiteJsonLd,
+} from '@/lib/seo';
 
 const beVietnamPro = Be_Vietnam_Pro({
   subsets: ['latin', 'latin-ext', 'vietnamese'],
@@ -31,6 +37,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const organizationJsonLd = buildOrganizationJsonLd();
+  const localBusinessJsonLd = buildLocalBusinessJsonLd();
+  const webSiteJsonLd = buildWebSiteJsonLd();
   const gaMeasurementId = (
     process.env.GA_MEASUREMENT_ID ||
     process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ||
@@ -49,12 +57,9 @@ export default function RootLayout({
       <body
         className={`${beVietnamPro.className} font-sans min-h-screen flex flex-col bg-[#FFFFFF] text-[#0E1B33] antialiased`}
       >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationJsonLd).replace(/</g, '\\u003c'),
-          }}
-        />
+        <JsonLd data={organizationJsonLd} />
+        <JsonLd data={localBusinessJsonLd} />
+        <JsonLd data={webSiteJsonLd} />
         <LanguageProvider>
           <SiteShell>{children}</SiteShell>
         </LanguageProvider>

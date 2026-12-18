@@ -84,6 +84,17 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/catalog"
+                  className="inline-block font-bold text-[#0B214B] transition-all duration-200 hover:translate-x-0.5 hover:text-[#9E7B2F]"
+                >
+                  {t({
+                    en: 'Company Profile & PDF Catalog',
+                    vi: 'Hồ sơ năng lực & Catalog PDF',
+                  })}
+                </Link>
+              </li>
             </ul>
           </div>
 
