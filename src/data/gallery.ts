@@ -1,7 +1,7 @@
 import type { ImageFitMode, LocalizedText } from '@/types/i18n';
 
 export type GalleryMediaTab = 'photos' | 'videos';
-export type PhotoCategoryId = 'all' | 'intake' | 'drying' | 'packing' | 'products';
+export type PhotoCategoryId = 'all' | 'visits' | 'intake' | 'drying' | 'packing' | 'products';
 
 export interface PhotoCategory {
   id: PhotoCategoryId;
@@ -69,6 +69,7 @@ export const GALLERY_PAGE_CONTENT = {
 
 export const PHOTO_CATEGORIES: PhotoCategory[] = [
   { id: 'all', label: { en: 'All Photos', vi: 'Tất Cả Ảnh' } },
+  { id: 'visits', label: { en: 'Client & Partner Visits', vi: 'Tiếp Đón Khách Hàng' } },
   { id: 'intake', label: { en: 'Orchards & Intake', vi: 'Vùng Trồng & Tiếp Nhận' } },
   { id: 'drying', label: { en: 'Cold-Drying Chambers', vi: 'Hệ Thống Buồng Sấy Lạnh' } },
   { id: 'packing', label: { en: 'Sorting & Warehouse', vi: 'Phân Loại & Kho Thùng' } },
@@ -76,6 +77,76 @@ export const PHOTO_CATEGORIES: PhotoCategory[] = [
 ];
 
 export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
+  {
+    id: 'client-visit-handshake',
+    category: 'visits',
+    src: '/images/visits/client-visit-handshake.webp',
+    objectPosition: 'top',
+    title: {
+      en: 'International Partner Reception & Cooperation',
+      vi: 'Đón Tiếp Đối Tác Quốc Tế & Trao Đổi Hợp Tác',
+    },
+    caption: {
+      en: 'Welcoming international buyers at our An Giang reception lounge for dried mango tasting and supply discussions.',
+      vi: 'Đón tiếp đối tác quốc tế tại phòng khách Phúc Lộc An Giang, dùng thử xoài sấy dẻo và trao đổi kế hoạch hợp tác.',
+    },
+  },
+  {
+    id: 'client-visit-tasting-lounge',
+    category: 'visits',
+    src: '/images/visits/client-visit-tasting-lounge.webp',
+    objectPosition: 'top',
+    title: {
+      en: 'Product Tasting Session at Reception Lounge',
+      vi: 'Buổi Dùng Thử Sản Phẩm Tại Phòng Tiếp Khách',
+    },
+    caption: {
+      en: 'Guests sampling multiple grades of golden soft-dried mango directly alongside our leadership team.',
+      vi: 'Khách hàng trực tiếp trải nghiệm và đánh giá các dòng xoài sấy dẻo vàng tự nhiên cùng đại diện nhà máy.',
+    },
+  },
+  {
+    id: 'client-visit-drying-tray-tasting',
+    category: 'visits',
+    src: '/images/visits/client-visit-drying-tray-tasting.webp',
+    objectPosition: 'top',
+    title: {
+      en: 'Inspecting Freshly Cold-Dried Mango Trays',
+      vi: 'Kiểm Tra Trực Tiếp Khay Xoài Sau Sấy Lạnh',
+    },
+    caption: {
+      en: 'Visiting buyers inspecting color, aroma, and texture right off the drying tray beside Chamber 06.',
+      vi: 'Đối tác nước ngoài cùng đại diện xưởng kiểm tra màu sắc, độ dẻo và dùng thử xoài ngay trên khay sấy.',
+    },
+  },
+  {
+    id: 'client-visit-sorting-tour',
+    category: 'visits',
+    src: '/images/visits/client-visit-sorting-tour.webp',
+    objectPosition: 'top',
+    title: {
+      en: 'Guided Factory Tour — Sorting & Packing Area',
+      vi: 'Tham Quan Thực Tế Khu Phân Loại Thành Phẩm',
+    },
+    caption: {
+      en: 'Walkthrough of our hygienic grading tables and cleanroom sorting workflow with international partners.',
+      vi: 'Hướng dẫn khách hàng tham quan trực tiếp quy trình phân loại và kiểm soát chất lượng tại xưởng.',
+    },
+  },
+  {
+    id: 'client-visit-orchard-tour',
+    category: 'visits',
+    src: '/images/visits/client-visit-orchard-tour.webp',
+    objectPosition: 'top',
+    title: {
+      en: 'Partner Orchard Field Visit in An Giang',
+      vi: 'Tham Quan Vùng Trồng Trái Cây Liên Kết Tại An Giang',
+    },
+    caption: {
+      en: 'Taking visiting partners straight to our local Mekong Delta fruit orchards to verify raw material origin.',
+      vi: 'Đưa đối tác đến tận vườn trái cây liên kết tại An Giang để trực tiếp kiểm chứng nguồn gốc nguyên liệu.',
+    },
+  },
   {
     id: 'factory-entrance',
     category: 'intake',
@@ -91,55 +162,107 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     },
   },
   {
-    id: 'orchard-mango-fresh-cut',
+    id: 'orchard-mango-cluster-clean',
     category: 'intake',
-    src: '/images/orchard-mango-fresh-cut.webp',
+    src: '/images/orchard-mango-cluster-clean.webp',
     title: {
-      en: 'An Giang Orchard Mango — Fresh Cut Inspection',
-      vi: 'Xoài Tươi Tại Vườn An Giang — Kiểm Tra Thịt Quả',
+      en: 'Uniform Mango Cluster at Partner Orchard',
+      vi: 'Chùm Xoài Tươi Đều Trái Tại Vườn Liên Kết',
     },
     caption: {
-      en: 'Tree-ripened green-skinned mango sliced right in our partner orchard showing bright golden flesh.',
-      vi: 'Kiểm tra trực tiếp trái xoài chín cây tại vườn đối tác An Giang với phần thịt vàng sáng đồng đều.',
+      en: 'Tree-ripened An Giang mangoes developing smooth golden-green skin and consistent maturity on the branch.',
+      vi: 'Chùm xoài chín tự nhiên căng bóng trên cây tại vùng nguyên liệu liên kết An Giang.',
     },
   },
   {
-    id: 'orchard-mango-cluster',
+    id: 'orchard-mango-sunlit-branch',
     category: 'intake',
-    src: '/images/orchard-mango-cluster.webp',
+    src: '/images/orchard-mango-sunlit-branch.webp',
     title: {
-      en: 'Bagged Mango Cluster on Tree',
-      vi: 'Chùm Xoài Bao Trái Sạch Trên Cây',
+      en: 'Sunlit Mango Orchard in An Giang',
+      vi: 'Vườn Xoài Đón Nắng Tại Vùng Nguyên Liệu An Giang',
     },
     caption: {
-      en: 'Protected mango clusters bagged during cultivation to prevent pests and ensure clean skin quality.',
-      vi: 'Những chùm xoài được bao trái kỹ lưỡng trong quá trình canh tác giúp vỏ sạch đẹp và an toàn.',
+      en: 'Healthy fruit clusters soaking in Mekong Delta sunshine prior to peak-maturity harvesting.',
+      vi: 'Những chùm xoài sai quả vươn mình dưới nắng sớm miền Tây trước kỳ thu hoạch đúng độ già.',
     },
   },
   {
-    id: 'orchard-mango-harvest-truck',
+    id: 'orchard-mango-canopy',
     category: 'intake',
-    src: '/images/orchard-mango-harvest-truck.webp',
+    src: '/images/orchard-mango-canopy.webp',
     title: {
-      en: 'Direct Orchard Harvest — Truckload of Mango Crates',
-      vi: 'Thu Hoạch Trực Tiếp Tại Vườn — Xe Sọt Xoài Tươi',
+      en: 'Mature Lush Mango Canopy',
+      vi: 'Tán Cây Xoài Trưởng Thành Sai Quả',
     },
     caption: {
-      en: 'Ventilated harvest crates packed with fresh green mangoes loaded straight from partner orchards.',
-      vi: 'Các sọt nhựa thoáng khí xếp đầy xoài tươi vừa thu hái ngay tại vùng nguyên liệu đối tác.',
+      en: 'Abundant, well-tended mango trees supplying steady seasonal raw material directly to our plant.',
+      vi: 'Vườn xoài canh tác bài bản, tán lá xanh tốt cho sản lượng ổn định quanh năm.',
     },
   },
   {
-    id: 'orchard-mango-tree-harvest',
+    id: 'orchard-mango-golden-sunlight',
     category: 'intake',
-    src: '/images/orchard-mango-tree-harvest.webp',
+    src: '/images/orchard-mango-golden-sunlight.webp',
     title: {
-      en: 'Mekong Delta Partner Orchard — Mature Mango Trees',
-      vi: 'Vườn Xoài Vùng Nguyên Liệu — Cây Sai Quả Đạt Chuẩn',
+      en: 'Golden-Tinged Mangoes Ready for Harvest',
+      vi: 'Xoài Chín Nắng Chuẩn Độ Ngọt Thu Hoạch',
     },
     caption: {
-      en: 'Healthy mature mango trees in our contracted growing zone monitored for uniform ripeness and sweetness.',
-      vi: 'Cây xoài trưởng thành sai quả tại vùng trồng liên kết được theo dõi chặt độ già và độ ngọt.',
+      en: 'Close-up of clean-skinned mangoes reaching optimal Brix sweetness in our contracted growing zone.',
+      vi: 'Cận cảnh trái xoài vỏ sạch, ngả sắc vàng tươi đạt độ ngọt tự nhiên lý tưởng để sấy dẻo.',
+    },
+  },
+  {
+    id: 'orchard-fresh-mango-crate',
+    category: 'intake',
+    src: '/images/orchard-fresh-mango-crate.webp',
+    title: {
+      en: 'Freshly Harvested Mango Crate',
+      vi: 'Sọt Xoài Tươi Vừa Thu Hoạch Tại Vườn',
+    },
+    caption: {
+      en: 'Clean, uniformly sized green-gold mangoes selected in ventilated harvest crates right after picking.',
+      vi: 'Những trái xoài tươi đồng đều, vỏ sáng sạch được tuyển chọn vào sọt thoáng khí ngay tại vườn.',
+    },
+  },
+  {
+    id: 'fresh-peeled-mangoes',
+    category: 'intake',
+    src: '/images/fresh-peeled-mangoes.webp',
+    title: {
+      en: 'Freshly Peeled Golden Mango Flesh',
+      vi: 'Xoài Tươi Đã Gọt Vỏ Sẵn Sàng Thái Lát',
+    },
+    caption: {
+      en: 'Hand-peeled ripe mangoes revealing bright, firm golden flesh before uniform cheek slicing.',
+      vi: 'Xoài tươi được gọt vỏ sạch sẽ, phần thịt vàng sáng và chắc trái trước khi đưa vào cắt lát.',
+    },
+  },
+  {
+    id: 'fresh-mango-sliced-cheeks',
+    category: 'intake',
+    src: '/images/fresh-mango-sliced-cheeks.webp',
+    title: {
+      en: 'Freshly Sliced Mango Cheeks',
+      vi: 'Lát Má Xoài Tươi Vàng Óng Mới Cắt',
+    },
+    caption: {
+      en: 'Plump, uniform fresh mango cheek slices prepared for gentle low-temperature cold dehydration.',
+      vi: 'Từng lát má xoài tươi dày dặn, vàng rực đồng đều sẵn sàng chuyển sang công đoạn sấy lạnh.',
+    },
+  },
+  {
+    id: 'fresh-mango-slicing-line',
+    category: 'intake',
+    src: '/images/fresh-mango-slicing-line.webp',
+    title: {
+      en: 'Stainless-Steel Mango Slicing & Wash Chute',
+      vi: 'Máng Inox Rửa & Kiểm Tra Lát Xoài Tươi',
+    },
+    caption: {
+      en: 'Gloved operators inspecting bright golden fresh mango slices along our stainless preparation chute.',
+      vi: 'Nhân viên mang găng tay chuyên dụng kiểm tra và chuyển lát xoài tươi qua máng inox sạch.',
     },
   },
   {
@@ -153,19 +276,6 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     caption: {
       en: 'Shaded, ventilated receiving area protecting freshly harvested mangoes from direct sun and rain.',
       vi: 'Khu tiếp nhận thông thoáng có mái che bảo vệ xoài tươi vừa thu hoạch khỏi nắng mưa trực tiếp.',
-    },
-  },
-  {
-    id: 'fresh-mango-crates',
-    category: 'intake',
-    src: '/images/fresh-mango-crates.webp',
-    title: {
-      en: 'Fresh Harvested Mango Crates',
-      vi: 'Xoài Tươi Thu Hoạch Trong Sọt Nhựa',
-    },
-    caption: {
-      en: 'Ripe An Giang mangoes sorted in ventilated plastic crates for ripeness uniformity prior to washing.',
-      vi: 'Xoài chín từ vùng trồng An Giang được phân loại trong sọt nhựa thoáng khí trước khi rửa sạch.',
     },
   },
   {
@@ -470,10 +580,10 @@ export const GALLERY_VIDEOS: GalleryVideoItem[] = [
     },
     duration: '02:55',
     categoryLabel: { en: 'Product Origin', vi: 'Nguồn Gốc Sản Phẩm' },
-    posterImage: '/images/orchard-mango-harvest-truck.webp',
+    posterImage: '/images/orchard-mango-sunlit-branch.webp',
     posterAlt: {
-      en: 'Product origin video thumbnail showing fresh harvested mango crates in partner orchard',
-      vi: 'Ảnh đại diện video nguồn gốc sản phẩm với xe sọt xoài tươi thu hoạch tại vườn',
+      en: 'Product origin video thumbnail showing sunlit fresh mango clusters at partner orchard in An Giang',
+      vi: 'Ảnh đại diện video nguồn gốc sản phẩm với chùm xoài tươi đón nắng tại vùng trồng An Giang',
     },
   },
 ];

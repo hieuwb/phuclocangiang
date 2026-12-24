@@ -4,4 +4,5 @@ node_modules
 .env*
 .git
 public/video
+public/media-goc
 content-studio

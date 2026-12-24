@@ -21,10 +21,10 @@ export function AboutPageClient() {
 
   const photoStrip = [
     {
-      src: '/images/fresh-mango-crates.webp',
+      src: '/images/orchard-fresh-mango-crate.webp',
       alt: {
-        en: 'Fresh mangoes harvested in An Giang',
-        vi: 'Xoài tươi thu hoạch tại vùng nguyên liệu An Giang',
+        en: 'Clean freshly harvested mangoes in An Giang',
+        vi: 'Sọt xoài tươi vỏ sáng sạch vừa thu hoạch tại An Giang',
       },
       caption: {
         en: 'Selected ripe An Giang mangoes',
@@ -149,10 +149,10 @@ export function AboutPageClient() {
             <ScrollReveal direction="right" delay={80} className="lg:col-span-6">
               <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DCE3EE] bg-[#FFFFFF] transition-shadow duration-300 hover:shadow-[0_16px_34px_-14px_rgba(11,33,75,0.2)]">
                 <FramedImage
-                  src="/images/orchard-mango-fresh-cut.webp"
+                  src="/images/orchard-mango-cluster-clean.webp"
                   alt={t({
-                    en: 'Fresh An Giang mango harvested directly at the orchard',
-                    vi: 'Xoài tươi An Giang thu hoạch trực tiếp tại vườn trồng',
+                    en: 'Uniform fresh mango cluster at An Giang partner orchard',
+                    vi: 'Chùm xoài tươi đều trái tại vùng nguyên liệu An Giang',
                   })}
                   fit="contain"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -224,10 +224,104 @@ export function AboutPageClient() {
         </Container>
       </section>
 
-      {/* 3. Quality Certifications (Clean & Airy, Zero Clutter) */}
+      {/* 3. Client & Partner Factory Visits */}
+      <section className="border-t border-[#DCE3EE] bg-[#FFFFFF] py-14 lg:py-18">
+        <Container>
+          <ScrollReveal>
+            <EditorialHeading
+              title={t({
+                en: 'Client & Partner Factory Visits',
+                vi: 'Đón Tiếp Khách Hàng & Đối Tác Tham Quan',
+              })}
+              subtitle={t({
+                en: 'We welcome domestic distributors and international buyers to inspect our orchards, drying chambers, and sorting line in person.',
+                vi: 'Phúc Lộc An Giang luôn sẵn sàng đón tiếp đại lý và đối tác trong nước, quốc tế đến tham quan vùng trồng, buồng sấy lạnh và dùng thử trực tiếp tại xưởng.',
+              })}
+            />
+          </ScrollReveal>
+
+          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-3">
+            {[
+              {
+                src: '/images/visits/client-visit-handshake.webp',
+                alt: {
+                  en: 'Welcoming international partners at Phuc Loc An Giang reception lounge',
+                  vi: 'Đón tiếp đối tác quốc tế tại phòng khách Phúc Lộc An Giang',
+                },
+                caption: {
+                  en: 'Partner reception & cooperation meetings',
+                  vi: 'Đón tiếp & trao đổi hợp tác cùng đối tác',
+                },
+              },
+              {
+                src: '/images/visits/client-visit-drying-tray-tasting.webp',
+                alt: {
+                  en: 'Partners inspecting freshly cold-dried mango tray at the factory',
+                  vi: 'Khách hàng kiểm tra và dùng thử xoài trực tiếp trên khay sấy lạnh',
+                },
+                caption: {
+                  en: 'Hands-on tray inspection & product tasting',
+                  vi: 'Kiểm tra khay sấy & dùng thử tại xưởng',
+                },
+              },
+              {
+                src: '/images/visits/client-visit-sorting-tour.webp',
+                alt: {
+                  en: 'Guided tour of our hygienic mango sorting and packing line',
+                  vi: 'Tham quan trực tiếp khu phân loại xoài sấy dẻo tại nhà máy',
+                },
+                caption: {
+                  en: 'Live tour of our clean sorting line',
+                  vi: 'Tham quan chuyền phân loại thành phẩm',
+                },
+              },
+            ].map((visit, idx) => (
+              <ScrollReveal key={visit.src} delay={idx * 90}>
+                <figure>
+                  <div className="group relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#DCE3EE] bg-[#F5F7FB] transition-shadow duration-300 hover:shadow-[0_14px_30px_-14px_rgba(11,33,75,0.2)]">
+                    <FramedImage
+                      src={visit.src}
+                      alt={t(visit.alt)}
+                      fit="contain"
+                      objectPosition="center top"
+                      sizes="(max-width: 640px) 100vw, 33vw"
+                      className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <figcaption className="mt-2.5 text-center text-xs font-medium text-[#475569] sm:text-sm">
+                    {t(visit.caption)}
+                  </figcaption>
+                </figure>
+              </ScrollReveal>
+            ))}
+          </div>
+
+          <ScrollReveal delay={120}>
+            <div className="mt-8 text-center">
+              <Link
+                href="/gallery"
+                className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#0B214B] transition-colors hover:text-[#9E7B2F]"
+              >
+                <span>
+                  {t({
+                    en: 'View More Photos & Videos',
+                    vi: 'Xem thêm tại Thư viện ảnh & video',
+                  })}
+                </span>
+                <ArrowRight
+                  className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
+                  aria-hidden="true"
+                />
+              </Link>
+            </div>
+          </ScrollReveal>
+        </Container>
+      </section>
+
+      {/* 4. Quality Certifications (Clean & Airy, Zero Clutter) */}
       <section
         id="certifications"
-        className="border-t border-[#DCE3EE] bg-[#FFFFFF] py-14 lg:py-18"
+        className="border-t border-[#DCE3EE] bg-[#F5F7FB] py-14 lg:py-18"
       >
         <Container>
           <ScrollReveal>

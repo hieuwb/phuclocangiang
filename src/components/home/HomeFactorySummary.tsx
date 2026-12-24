@@ -26,10 +26,10 @@ const DEFAULT_FACTORY_TILES: SiteFactoryTile[] = [
   },
   {
     id: 'orchards',
-    image: '/images/orchard-mango-cluster.webp',
+    image: '/images/orchard-mango-sunlit-branch.webp',
     imageAlt: {
-      en: 'Fresh mangoes growing on trees in An Giang orchard',
-      vi: 'Xoài tươi chín tự nhiên tại vùng nguyên liệu An Giang',
+      en: 'Sunlit fresh mango clusters growing on trees in An Giang orchard',
+      vi: 'Chùm xoài tươi đón nắng tại vùng nguyên liệu An Giang',
     },
     caption: {
       en: 'An Giang Mango Orchards',

@@ -39,6 +39,7 @@ export const galleryItemType = defineType({
       type: 'string',
       options: {
         list: [
+          { title: 'Tiếp đón khách hàng & Đối tác / Client & Partner Visits', value: 'visits' },
           { title: 'Vùng trồng & Tiếp nhận / Orchards & Intake', value: 'intake' },
           { title: 'Buồng sấy lạnh / Cold-Drying Chambers', value: 'drying' },
           { title: 'Phân loại & Kho thùng / Sorting & Warehouse', value: 'packing' },

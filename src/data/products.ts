@@ -216,7 +216,7 @@ export const PRODUCTS: ProductItem[] = [
       '/images/02_Xoai_say_khong_duong/no-sugar-mango-bulk.webp',
       '/images/02_Xoai_say_khong_duong/xoai-say-khong-duong_2026-12-01.webp',
       '/images/01_Xoai_say_deo_5_duong/album_photo_54.webp',
-      '/images/orchard-mango-fresh-cut.webp',
+      '/images/fresh-mango-sliced-cheeks.webp',
     ],
     highlights: [
       {
@@ -306,7 +306,7 @@ export const PRODUCTS: ProductItem[] = [
     gallery: [
       '/images/03_Xoai_say_muoi_ot/xoai-say-muoi-ot_2026-12-01.webp',
       '/images/01_Xoai_say_deo_5_duong/khac_32_t_i_xu_ng.webp',
-      '/images/orchard-mango-cluster.webp',
+      '/images/orchard-mango-cluster-clean.webp',
       '/images/retail-mango-rose-jar.webp',
     ],
     highlights: [

@@ -21,10 +21,10 @@ const DEFAULT_ABOUT_PHOTOS: SiteAboutPhoto[] = [
     imageFit: 'contain',
   },
   {
-    src: '/images/orchard-mango-fresh-cut.webp',
+    src: '/images/orchard-mango-cluster-clean.webp',
     alt: {
-      en: 'Fresh An Giang mango harvested at peak maturity',
-      vi: 'Xoài tươi An Giang thu hoạch đúng độ chín tại vườn',
+      en: 'Fresh An Giang mango cluster ripened on the tree',
+      vi: 'Chùm xoài tươi chín tự nhiên tại vùng nguyên liệu An Giang',
     },
     imageFit: 'contain',
   },

@@ -264,10 +264,10 @@ export const CAPABILITIES_CONTENT = {
         en: 'Fresh mangoes harvested at optimal maturity are sorted in ventilated crates to guarantee uniform slice texture and natural sweetness.',
         vi: 'Xoài tươi thu hái đúng độ già được phân loại trực tiếp trong sọt thông thoáng để đảm bảo độ dẻo và vị ngọt đồng nhất.',
       },
-      image: '/images/fresh-mango-crates.webp',
+      image: '/images/orchard-fresh-mango-crate.webp',
       imageAlt: {
-        en: 'Fresh harvested mangoes in crates at Phuc Loc An Giang intake yard',
-        vi: 'Nguyên liệu xoài tươi trong sọt tại khu tiếp nhận Phúc Lộc An Giang',
+        en: 'Clean freshly harvested mangoes packed in ventilated crates',
+        vi: 'Sọt xoài tươi vỏ sáng sạch vừa thu hoạch tại vườn An Giang',
       },
     },
     {

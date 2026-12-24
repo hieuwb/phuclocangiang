@@ -1015,10 +1015,10 @@ export const NEWS_ARTICLES: NewsArticle[] = [
       en: 'Consistent dried mango starts on the tree. Learn how our intake team screens fresh An Giang mangoes for maturity, soluble solids, and physical integrity.',
       vi: 'Xoài sấy ngon bắt đầu từ độ chín đạt chuẩn ngay tại vườn. Tìm hiểu cách đội ngũ thu mua kiểm tra độ già, độ ngọt Brix và phân loại nguyên liệu đầu vào.',
     },
-    coverImage: '/images/orchard-mango-harvest-truck.webp',
+    coverImage: '/images/orchard-mango-sunlit-branch.webp',
     coverAlt: {
-      en: 'Truckload of fresh green mangoes in harvest crates straight from partner orchards',
-      vi: 'Xe chở các sọt xoài tươi thu hái trực tiếp tại vùng nguyên liệu đối tác',
+      en: 'Sunlit fresh mango clusters growing at partner orchard in An Giang',
+      vi: 'Chùm xoài tươi đón nắng tại vùng nguyên liệu liên kết An Giang',
     },
     keyTakeaways: [
       {

@@ -130,10 +130,10 @@ export const FACTORY_PROCESS_CONTENT = {
         en: 'QC Check: Orchard batch logging & ripeness sorting',
         vi: 'Kiểm soát QC: Ghi nhận mã lô vườn & phân độ chín',
       },
-      image: '/images/fresh-mango-crates.webp',
+      image: '/images/orchard-fresh-mango-crate.webp',
       imageAlt: {
-        en: 'Fresh harvested mangoes arranged in ventilated crates at raw intake',
-        vi: 'Xoài tươi thu hoạch xếp trong sọt thông thoáng tại khu tiếp nhận nguyên liệu',
+        en: 'Clean freshly harvested mangoes packed in ventilated crate at raw intake',
+        vi: 'Sọt xoài tươi vỏ sáng sạch thu hoạch tại vườn trước khi vào xưởng',
       },
     },
     {
@@ -284,13 +284,13 @@ export const FACILITY_ZONES_CONTENT = {
         vi: 'Vùng Nguyên Liệu Xoài An Giang',
       },
       description: {
-        en: 'Tree-bagged mangoes inspected right on the branch before covered intake staging.',
-        vi: 'Xoài bao trái sạch được kiểm tra độ chín trực tiếp tại vườn trước khi tập kết về xưởng.',
+        en: 'Tree-ripened mangoes inspected right on the branch before covered intake staging.',
+        vi: 'Xoài chín tự nhiên đều trái được kiểm tra trực tiếp trên cây trước khi tập kết về xưởng.',
       },
-      image: '/images/orchard-mango-cluster.webp',
+      image: '/images/orchard-mango-cluster-clean.webp',
       imageAlt: {
-        en: 'Fresh green mango cluster in partner orchard in An Giang',
-        vi: 'Chùm xoài tươi bao trái tại vùng nguyên liệu An Giang',
+        en: 'Uniform fresh mango cluster at partner orchard in An Giang',
+        vi: 'Chùm xoài tươi đều trái tại vùng nguyên liệu An Giang',
       },
     },
     {
@@ -300,13 +300,13 @@ export const FACILITY_ZONES_CONTENT = {
         vi: 'Thu Gom Xoài Tươi Tại Vườn',
       },
       description: {
-        en: 'Ventilated plastic crates loaded cleanly at partner orchards for rapid farm-to-plant delivery.',
-        vi: 'Xoài tươi hái đúng độ già xếp ngay trong sọt thoáng khí, vận chuyển nhanh từ vườn về xưởng.',
+        en: 'Clean, uniformly sized mangoes packed in ventilated crates right after orchard picking.',
+        vi: 'Xoài tươi hái đúng độ già, vỏ sáng sạch xếp trong sọt thoáng khí để chuyển nhanh về xưởng.',
       },
-      image: '/images/orchard-mango-harvest-truck.webp',
+      image: '/images/orchard-fresh-mango-crate.webp',
       imageAlt: {
-        en: 'Truck loaded with ventilated crates of fresh green mangoes in partner orchard',
-        vi: 'Xe chở đầy các sọt xoài tươi vừa thu hoạch ngay tại vườn trồng nguyên liệu',
+        en: 'Ventilated harvest crate filled with clean freshly picked An Giang mangoes',
+        vi: 'Sọt xoài tươi vỏ sáng sạch vừa thu hái tại vườn nguyên liệu An Giang',
       },
     },
     {
@@ -316,13 +316,13 @@ export const FACILITY_ZONES_CONTENT = {
         vi: 'Vùng Trồng Xoài Liên Kết',
       },
       description: {
-        en: 'Mature orchard blocks managed for natural ripeness, clean fruit skin, and steady seasonal supply.',
-        vi: 'Vườn xoài trồng đúng quy chuẩn giúp quả sạch đẹp, độ chín đồng đều và nguồn cung ổn định quanh năm.',
+        en: 'Lush mature mango canopies managed for natural ripeness, clean fruit skin, and steady seasonal supply.',
+        vi: 'Vườn xoài tán lá xanh tốt, trồng đúng quy chuẩn giúp quả sạch đẹp và nguồn cung ổn định quanh năm.',
       },
-      image: '/images/orchard-mango-tree-harvest.webp',
+      image: '/images/orchard-mango-canopy.webp',
       imageAlt: {
-        en: 'Mature mango tree laden with fresh green mangoes in partner orchard',
-        vi: 'Cây xoài trưởng thành sai quả tại vùng nguyên liệu liên kết của nhà máy',
+        en: 'Lush mature mango canopy laden with fresh fruit in partner orchard',
+        vi: 'Tán cây xoài trưởng thành sai quả tại vùng nguyên liệu liên kết của nhà máy',
       },
     },
     {
