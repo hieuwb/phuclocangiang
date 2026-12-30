@@ -81,6 +81,398 @@ export const NEWS_CATEGORIES: NewsCategory[] = [
 
 export const NEWS_ARTICLES: NewsArticle[] = [
   {
+    slug: 'bang-gia-si-xoai-say-deo-tan-xuong-an-giang-moq-2027',
+    category: 'sourcing',
+    categoryLabel: { en: 'Wholesale Pricing & MOQ', vi: 'Bảng Giá Sỉ & MOQ' },
+    publishedAt: '2026-12-28',
+    readTimeMinutes: 7,
+    title: {
+      en: 'Wholesale Soft-Dried Mango Pricing Factors & MOQ Guide 2027',
+      vi: 'Bảng Giá Sỉ Xoài Sấy Dẻo Tận Xưởng An Giang & MOQ 2027',
+    },
+    excerpt: {
+      en: 'How direct-factory wholesale soft-dried mango pricing is structured for 2027: seasonal Brix drivers, recipes, packaging formats, MOQ tiers from 100kg, VAT invoicing, and 24-hour sample dispatch.',
+      vi: 'Cấu trúc giá sỉ xoài sấy dẻo tận xưởng An Giang 2027: phân tích mùa vụ, công thức, bao bì, bậc MOQ từ 100kg và quy trình nhận mẫu thử trong 24h.',
+    },
+    coverImage: '/images/bulk-carton-mango-stacked-01.webp',
+    coverAlt: {
+      en: 'Golden wholesale soft-dried mango slices neatly stacked in a PE-lined bulk export carton',
+      vi: 'Xoài sấy dẻo giá sỉ xếp lớp gọn gàng trong thùng carton lót túi PE chuẩn xuất khẩu tại Phúc Lộc An Giang',
+    },
+    seoKeywords: [
+      'giá sỉ xoài sấy dẻo',
+      'xoài sấy dẻo giá sỉ tận xưởng',
+      'nguồn hàng xoài sấy dẻo An Giang',
+      'wholesale dried mango Vietnam price',
+      'bulk dried mango 10kg MOQ',
+    ],
+    relatedProductSlugs: [
+      'wholesale-bulk-dried-mango-carton',
+      'soft-dried-mango-low-sugar',
+      'chili-salt-soft-dried-mango',
+    ],
+    keyTakeaways: [
+      {
+        en: 'Factory-direct quotes reflect live seasonal mango harvest costs and Brix rather than fixed static catalogs—protecting buyers from hidden trading markups.',
+        vi: 'Báo giá trực tiếp tại nhà máy cập nhật theo mùa vụ xoài và độ ngọt Brix thực tế, giúp đại lý và nhà nhập khẩu tối ưu biên lợi nhuận không qua trung gian.',
+      },
+      {
+        en: 'Four primary variables shape unit cost: raw fruit season/Brix, recipe (5% sugar, 100% pure, or chili & salt), packaging format, and order volume tier.',
+        vi: 'Bốn yếu tố chính cấu thành đơn giá gồm: mùa vụ & độ Brix, công thức chế biến, quy cách đóng gói và bậc sản lượng đặt hàng (MOQ).',
+      },
+      {
+        en: 'Clear volume tiers scale from 100 kg domestic wholesale and 500 kg export trials to 1,000 kg bulk lots and full 20ft/40ft container loads.',
+        vi: 'Bậc MOQ minh bạch từ 100 kg nội địa, 500 kg xuất khẩu thử nghiệm, 1.000 kg hàng xá xuất khẩu đến nguyên container 20ft/40ft.',
+      },
+      {
+        en: 'Full VAT invoicing under Tax Code 1702360950 and physical sample dispatch within 24 business hours for verified B2B buyers.',
+        vi: 'Xuất hóa đơn VAT đầy đủ theo MST 1702360950 và hỗ trợ gửi mẫu thử đối chiếu trong vòng 24 giờ làm việc.',
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: '1. Seasonality, Harvest Ripeness & Brix: The Core Cost Driver',
+          vi: '1. Mùa Vụ Thu Hoạch, Độ Chín & Chỉ Số Brix Nguyên Liệu',
+        },
+        paragraphs: [
+          {
+            en: 'Because soft-dried mango relies primarily on fresh fruit—between 93.1% and 100% of the recipe depending on SKU—live orchard supply is the single largest factor behind any 2027 wholesale price sheet. Publishing a static annual price often misleads buyers or forces suppliers to compromise on raw ripeness when off-season fruit tightens.',
+            vi: 'Với tỷ lệ xoài tươi chiếm từ 93,1% đến 100% trong từng công thức, giá nguyên liệu theo mùa vụ là biến số lớn nhất quyết định bảng giá sỉ xoài sấy dẻo 2027. Thay vì niêm yết một mức giá cố định thiếu thực tế khiến chất lượng bấp bênh giữa các đợt trái vụ, nhà máy xây dựng cơ chế báo giá linh hoạt gắn chặt với từng lô thu hoạch.',
+          },
+          {
+            en: 'Operating directly in An Giang Province keeps transport distance short between Mekong Delta orchards and our Rạch Giá plant (397 170, Rạch Giá, An Giang). Selecting naturally mature fruit delivers consistent finished sweetness—54°–60° Brix for 100% pure mango, 60°–66° Brix for chili-salt, and 62°–68° Brix for 5% sugar—reducing sorting loss and stabilizing year-round wholesale quoting.',
+            vi: 'Lợi thế đặt trụ sở tại Số 443 ấp Phước Lợi, Xã Thạnh Lộc và xưởng sản xuất tại 397 170, Rạch Giá, Tỉnh An Giang giúp rút ngắn tối đa quãng đường từ vườn tới dây chuyền sơ chế. Việc tuyển chọn đúng độ chín tự nhiên đảm bảo độ ngọt thành phẩm ổn định (54°–60° Brix với dòng không đường, 60°–66° Brix với muối ớt và 62°–68° Brix với dòng 5% đường), giảm tỷ lệ hao hụt và giữ giá gốc cạnh tranh quanh năm.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '2. Formulation Differences: 5% Sugar vs. 100% Pure vs. Chili & Salt',
+          vi: '2. Khác Biệt Công Thức: 5% Đường, 100% Nguyên Chất & Muối Ớt',
+        },
+        paragraphs: [
+          {
+            en: 'Not every mango SKU consumes the same fresh-to-dried conversion ratio or processing time inside our 8+ closed-loop cold-drying chambers. Understanding recipe-level cost structure helps procurement teams select the right mix for each sales channel:',
+            vi: 'Mỗi dòng xoài sấy dẻo có tỷ lệ quy đổi từ trái tươi sang thành phẩm, định mức phụ liệu và thời lượng sấy khác nhau trong hệ thống 8+ buồng sấy lạnh khép kín. Hiểu rõ sự khác biệt này giúp đội thu mua phối hợp danh mục sản phẩm tối ưu cho từng kênh phân phối:',
+          },
+          {
+            en: 'Traditional 5% Sugar Soft-Dried Mango (TCBSP 02/PHÚC LỘC AG/2026, moisture 15%–18%) offers the widest mass-market balance for supermarkets and distributors. 100% Pure No-Added-Sugar Mango (moisture 14%–17%, sulfite-free INS 223 option) requires higher ripeness grading and stricter drying discipline, positioning it in higher-margin clean-label and export retail tiers. Chili & Salt Soft-Dried Mango (TCBSP 01/PHÚC LỘC AG/2026, moisture 15%–18%) adds fine sea salt, red chili seasoning, and surface-conditioning steps for fast-turning snack velocity.',
+            vi: 'Xoài sấy dẻo 5% đường truyền thống (TCBSP 02/PHÚC LỘC AG/2026, độ ẩm 15%–18%) là lựa chọn cân bằng nhất cho siêu thị, đại lý sỉ và kênh quà tặng. Xoài nguyên chất 100% không đường (độ ẩm 14%–17%, tùy chọn không sulfite INS 223) đòi hỏi tuyển trái chín kỹ và kiểm soát sấy khắt khe hơn nên phù hợp phân khúc nhãn sạch, xuất khẩu cao cấp. Riêng xoài sấy muối ớt (TCBSP 01/PHÚC LỘC AG/2026, độ ẩm 15%–18%) bổ sung công đoạn phối trộn gia vị và xử lý khô ráo bề mặt phục vụ kênh ăn vặt quay vòng nhanh.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '3. Packaging Format Impact: 5kg–10kg Bulk Cartons vs. Retail Pouches',
+          vi: '3. Quy Cách Đóng Gói: Thùng Sỉ 5kg–10kg So Với Túi Bán Lẻ 100g–500g',
+        },
+        paragraphs: [
+          {
+            en: 'Packaging material, labor, and seal specification represent a substantial portion of finished landed cost. For wholesalers, repackers, and container buyers, 5-ply export cartons in 5kg or 10kg net weight (inner food-grade PE liner or vacuum pouch) minimize packaging overhead per kilogram while protecting moisture stability across a 12-month shelf life.',
+            vi: 'Chi phí bao bì, nhân công đóng gói và công nghệ hàn kín chiếm tỷ trọng đáng kể trong đơn giá giao tận nơi. Đối với đại lý phân phối, cơ sở đóng gói lại và khách nhập khẩu container, thùng carton 5 lớp quy cách 5kg hoặc 10kg (lót túi PE thực phẩm hoặc hút chân không) giúp tối ưu chi phí bao bì trên mỗi kg đồng thời giữ trọn hạn sử dụng 12 tháng.',
+          },
+          {
+            en: 'Shelf-ready retail pouches (100g, 150g, 200g, 250g, 500g, or 1kg) require additional sealing labor, barrier film, date coding, and labeling. Buyers launching private labels can choose cost-efficient plain barrier pouches with custom decal stickers during early market testing before transitioning to custom rotogravure-printed film at scale. Precision-cut diced mango (6–10mm, 12%–16% moisture) is quoted separately by cut specification for bakeries and F&B plants.',
+            vi: 'Với túi bán lẻ sẵn sàng lên kệ (100g, 150g, 200g, 250g, 500g hoặc 1kg), đơn giá phản ánh thêm màng ghép cản ẩm, công chiết rót, in date và dán nhãn. Khách hàng xây dựng thương hiệu riêng có thể bắt đầu bằng túi trơn dán decal để tối ưu vốn thử nghiệm trước khi chuyển sang màng in trục đồng. Các quy cách cắt hạt lựu 6–10mm hoặc cắt sợi (độ ẩm 12%–16%) cho xưởng bánh và F&B được báo giá riêng theo kích thước cắt.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '4. Volume Tiers & MOQ Structure for 2027 Orders',
+          vi: '4. Cơ Cấu Bậc Sản Lượng & MOQ Cho Đơn Hàng 2027',
+        },
+        paragraphs: [
+          {
+            en: 'Dedicated batch scheduling across our 304 stainless steel prep/sorting lines and insulated cold-drying chambers allows tiered factory pricing aligned with order commitment. Standard MOQ brackets include: 100 kg for Vietnam domestic wholesale and F&B kitchens, 500 kg for export trial orders, and 1,000 kg for export bulk carton shipments.',
+            vi: 'Nhờ chủ động sắp xếp mẻ sấy riêng biệt trên dây chuyền sơ chế – phân loại inox 304 và hệ thống buồng sấy lạnh, nhà máy áp dụng bậc giá minh bạch theo sản lượng cam kết: MOQ 100 kg cho khách sỉ nội địa và bếp F&B, 500 kg cho đơn hàng xuất khẩu thử nghiệm và 1.000 kg cho hàng xá thùng xuất khẩu.',
+          },
+          {
+            en: 'For OEM private-label projects, minimum runs start at 500 pouches for decal-labeled packs and 5,000 pouches for custom rotogravure-printed film. Full-container (20ft/40ft FCL) contracts lock in priority drying chamber allocation and favorable EXW Rạch Giá, FOB Cát Lái, or CIF shipping terms. Final unit prices are calculated individually based on volume tier, cut grade, destination port, and active harvest window.',
+            vi: 'Với đơn hàng gia công OEM nhãn riêng, MOQ khởi điểm từ 500 túi (dán nhãn decal) và 5.000 túi (in màng ghép trục đồng riêng). Các hợp đồng nguyên container (20ft/40ft FCL) được ưu tiên bố trí công suất buồng sấy và tối ưu chi phí giao hàng theo điều kiện EXW Rạch Giá, FOB Cát Lái hoặc CIF. Đơn giá chính thức luôn được lập riêng theo sản lượng, phân hạng lát, cảng đích và thời điểm thu hoạch.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '5. VAT Invoicing, 24-Hour Sample Dispatch & How to Request a Live Quote',
+          vi: '5. Hóa Đơn VAT, Gửi Mẫu Trong 24h & Cách Nhận Báo Giá Mùa Vụ',
+        },
+        paragraphs: [
+          {
+            en: 'All domestic B2B orders are supplied with compliant VAT invoices and full legal documentation under PHUC LOC AN GIANG ONE MEMBER CO., LTD (Tax Code: 1702360950), supported by ISO 22000:2018 (No. 10282026CN, SAINCO, IAF & BoA VICAS 096-FSMS), HACCP, and TCBSP dossiers 01 & 02/PHÚC LỘC AG/2026. Export buyers receive matching batch COAs and customs paperwork.',
+            vi: 'Mọi đơn hàng sỉ nội địa đều được xuất hóa đơn VAT hợp lệ bởi CÔNG TY TNHH MTV PHÚC LỘC AN GIANG (MST: 1702360950), kèm hồ sơ chất lượng ISO 22000:2018 (số 10282026CN, SAINCO, công nhận IAF & BoA VICAS 096-FSMS), HACCP và bản Tự công bố TCBSP số 01 & 02/PHÚC LỘC AG/2026. Đơn hàng xuất khẩu đi kèm phiếu kiểm nghiệm COA theo lô và chứng từ thông quan đồng bộ.',
+          },
+          {
+            en: 'Physical product samples are dispatched within 24 business hours so buyers can verify texture, Brix balance, and slice grading before locking in production. To receive a live seasonal 2027 factory quote, send your target SKU, estimated volume, packaging format, and delivery location to sales@phuclocangiang.com or message our team via Hotline / WhatsApp / Zalo at +84 378 763 462 or +84 397 132 572.',
+            vi: 'Mẫu thử thực tế được đóng gói và gửi đi trong vòng 24 giờ làm việc để đối tác trực tiếp đánh giá độ dẻo, độ ngọt Brix và ngoại quan lát xoài trước khi chốt lô. Để nhận báo giá sỉ mùa vụ 2027 trực tiếp từ xưởng, vui lòng gửi thông tin dòng sản phẩm, sản lượng dự kiến, quy cách bao bì và địa điểm giao hàng qua email sales@phuclocangiang.com hoặc Hotline / WhatsApp / Zalo: +84 378 763 462 – +84 397 132 572.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'huong-dan-xuat-khau-xoai-say-deo-viet-nam-my-eu-nhat-han',
+    category: 'quality',
+    categoryLabel: { en: 'Export Compliance & QA', vi: 'Chuẩn Xuất Khẩu & QA' },
+    publishedAt: '2026-12-28',
+    readTimeMinutes: 7,
+    title: {
+      en: 'Exporting Vietnam Dried Mango to US, EU, Japan & Korea: Compliance Guide',
+      vi: 'Xuất Khẩu Xoài Sấy Dẻo Đi Mỹ, EU, Nhật, Hàn: Chứng Từ & Chuẩn',
+    },
+    excerpt: {
+      en: 'Practical compliance guide for importing Vietnamese soft-dried mango into the US, EU, Japan, and Korea: FDA readiness, sulfite-free options, ISO 22000:2018, full export dossier, and Incoterms.',
+      vi: 'Hướng dẫn chuẩn xuất khẩu xoài sấy dẻo đi Mỹ, EU, Nhật, Hàn: sẵn sàng FDA, không sulfite, ISO 22000:2018, HACCP, COA, C/O và điều kiện FOB Cát Lái.',
+    },
+    coverImage: '/images/export-warehouse-cartons.webp',
+    coverAlt: {
+      en: 'Palletized export cartons of soft-dried mango staged inside the Phuc Loc An Giang warehouse',
+      vi: 'Lô thùng carton xoài sấy dẻo chuẩn xuất khẩu xếp gọn tại kho thành phẩm Phúc Lộc An Giang',
+    },
+    seoKeywords: [
+      'xuất khẩu xoài sấy dẻo',
+      'tiêu chuẩn xuất khẩu trái cây sấy',
+      'export dried mango from Vietnam',
+      'Vietnam dried mango FDA ISO 22000',
+      'sulfite free dried mango exporter',
+    ],
+    relatedProductSlugs: [
+      'soft-dried-mango-no-sugar',
+      'wholesale-bulk-dried-mango-carton',
+      'soft-dried-mango-low-sugar',
+    ],
+    keyTakeaways: [
+      {
+        en: 'Destination markets impose distinct rules: US FDA facility/label readiness, EU sulfite-free & moisture limits, and strict Japan/Korea clean-label traceability.',
+        vi: 'Mỗi thị trường trọng điểm có yêu cầu riêng: Mỹ chú trọng FDA & nhãn dinh dưỡng, EU siết sulfite & độ ẩm, Nhật – Hàn ưu tiên nhãn sạch & truy xuất mã lô.',
+      },
+      {
+        en: 'Sulfite-free (zero INS 223) cold-dried formulations protect golden appearance naturally while clearing strict clean-label retail checks.',
+        vi: 'Tùy chọn công thức không sulfite (không INS 223) giúp giữ sắc vàng tự nhiên bằng công nghệ sấy lạnh, dễ dàng thông quan vào chuỗi bán lẻ khó tính.',
+      },
+      {
+        en: 'Complete export dossiers backed by ISO 22000:2018 (No. 10282026CN, SAINCO, IAF & BoA VICAS 096-FSMS), HACCP, COA, C/O, Phytosanitary, and Health Certificate.',
+        vi: 'Trọn bộ chứng từ xuất khẩu gồm ISO 22000:2018 (số 10282026CN, SAINCO, IAF & BoA VICAS 096-FSMS), HACCP, COA, C/O, Kiểm dịch thực vật và Chứng thư y tế.',
+      },
+      {
+        en: 'Standard export MOQ starts at 500 kg trial / 1,000 kg bulk under EXW Rạch Giá, FOB Cát Lái, or CIF container shipping terms.',
+        vi: 'MOQ xuất khẩu linh hoạt từ 500 kg đơn thử / 1.000 kg hàng xá theo điều kiện EXW Rạch Giá, FOB Cát Lái hoặc CIF.',
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: '1. United States Market: FDA Export Readiness & Nutrition Facts',
+          vi: '1. Thị Trường Hoa Kỳ: Sẵn Sàng FDA & Chuẩn Nhãn Dinh Dưỡng',
+        },
+        paragraphs: [
+          {
+            en: 'Importers bringing Vietnamese dried mango into the United States must verify facility sanitation protocols, allergen controls, and compliant labeling before cargo departs. At PHUC LOC AN GIANG ONE MEMBER CO., LTD, our FDA export readiness program covers hygienic 304 stainless steel processing zones, pest and allergen management, and lot coding across raw intake, drying, and packing.',
+            vi: 'Nhà nhập khẩu đưa xoài sấy dẻo Việt Nam vào Hoa Kỳ cần kiểm tra kỹ điều kiện vệ sinh nhà xưởng, kiểm soát dị ứng và tính tuân thủ của nhãn mác trước khi tàu rời cảng. Hệ thống sẵn sàng xuất khẩu FDA của Công ty TNHH MTV Phúc Lộc An Giang bao gồm phân khu sơ chế inox 304 khép kín, kiểm soát dị ứng chéo và mã hóa lô sản xuất xuyên suốt từ tiếp nhận đến đóng gói.',
+          },
+          {
+            en: 'For retail-ready pouches, our team supports US Nutrition Facts panel preparation—accurately distinguishing naturally occurring fruit sugars in 100% pure mango (54°–60° Brix) from added cane sugar in our 5% sugar line (62°–68° Brix, TCBSP 02/PHÚC LỘC AG/2026)—while maintaining 14%–18% moisture for a dependable 12-month shelf life.',
+            vi: 'Đối với dòng túi bán lẻ nhãn riêng, nhà máy hỗ trợ đối chiếu dữ liệu để thiết lập bảng Nutrition Facts chuẩn Hoa Kỳ—tách bạch rõ đường trái cây tự nhiên ở dòng nguyên chất 100% (54°–60° Brix) và đường bổ sung ở dòng 5% đường (62°–68° Brix, TCBSP 02/PHÚC LỘC AG/2026)—đồng thời duy trì độ ẩm 14%–18% đảm bảo hạn sử dụng 12 tháng.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '2. European Union Market: Sulfite-Free (Zero INS 223) & Moisture 14%–17%',
+          vi: '2. Thị Trường Châu Âu (EU): Tùy Chọn Không Sulfite & Độ Ẩm 14%–17%',
+        },
+        paragraphs: [
+          {
+            en: 'European food safety regulations strictly monitor sulfur dioxide (sulfite / INS 223) residues and allergen declarations, with specialty grocers strongly preferring sulfite-free dried fruit. To remove customs friction and satisfy EU clean-label buyers, we manufacture a dedicated 100% pure, no-added-sugar, sulfite-free specification inside our 8+ closed-loop cold-drying chambers.',
+            vi: 'Quy định an toàn thực phẩm EU kiểm soát chặt chẽ dư lượng lưu huỳnh điôxít (sulfite / INS 223) và yêu cầu cảnh báo dị ứng trên nhãn, khiến các chuỗi siêu thị đặc sản ưu tiên tuyệt đối sản phẩm không tẩy trắng. Để tối ưu thông quan và đáp ứng tiêu chuẩn nhãn sạch châu Âu, Phúc Lộc An Giang sản xuất riêng dòng xoài nguyên chất 100% không đường, không sulfite trong 8+ buồng sấy lạnh khép kín.',
+          },
+          {
+            en: 'Controlled moisture between 14% and 17% prevents mold development, fermentation, and surface stickiness during humid sea voyages from Vietnam to European ports. High-barrier inner PE liners or vacuum pouches safeguard product integrity inside every 5kg and 10kg export carton.',
+            vi: 'Ngưỡng độ ẩm chuẩn 14%–17% giúp ngăn ngừa nấm mốc, lên men và hiện tượng chảy đường trong suốt hành trình vận tải biển dài ngày. Bên trong mỗi thùng xuất khẩu 5kg hoặc 10kg đều có túi lót PE thực phẩm kín khí hoặc hút chân không giúp giữ nguyên hương vị và cấu trúc lát xoài.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '3. Japan & South Korea: Clean-Label Purity & Lot Traceability',
+          vi: '3. Thị Trường Nhật Bản & Hàn Quốc: Nhãn Sạch & Truy Xuất Mã Lô',
+        },
+        paragraphs: [
+          {
+            en: 'Japanese and Korean retail buyers place exceptional weight on visual consistency, subtle natural sweetness, and transparent farm-to-carton records. Artificial coloring, excessive cane sugar, or inconsistent slice grading routinely disqualify suppliers during incoming inspection.',
+            vi: 'Các nhà mua hàng Nhật Bản và Hàn Quốc đặc biệt khắt khe về độ đồng đều ngoại quan, vị ngọt thanh tự nhiên và hồ sơ truy xuất rõ ràng từ vùng trồng đến thùng thành phẩm. Sản phẩm dùng phẩm màu nhân tạo, quá ngọt hoặc lát cắt không đều thường rất khó vượt qua vòng đánh giá đầu vào.',
+          },
+          {
+            en: 'Our An Giang processing lines inspect every dried slice manually on sanitized 304 stainless steel sorting tables to remove bruised edges or uneven pieces. Batch coding links finished cartons back to raw harvest intake dates, drying chamber logs, and moisture/Brix checks—delivering the audit trail required by Northeast Asian importers.',
+            vi: 'Tại nhà máy An Giang, từng lát xoài sau sấy đều được phân loại thủ công trên bàn inox 304 nhằm loại bỏ lát sẫm màu hoặc sai lệch kích cỡ. Hệ thống mã lô cho phép truy xuất ngược về ngày tiếp nhận xoài tươi, nhật ký buồng sấy lạnh và kết quả kiểm tra độ ẩm/Brix—đáp ứng trọn vẹn yêu cầu khắt khe từ đối tác Đông Bắc Á.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '4. Complete Export Dossier & Verified Certification Stack',
+          vi: '4. Trọn Bộ Chứng Từ Xuất Khẩu & Hệ Thống Chứng Nhận Đã Kiểm Chứng',
+        },
+        paragraphs: [
+          {
+            en: 'Smooth customs clearance depends on paperwork matching the exact shipment lot. Phuc Loc An Giang backs every export run with verified management credentials: ISO 22000:2018 (Certificate No. 10282026CN issued by SAINCO), IAF & BoA international accreditation (VICAS 096-FSMS), HACCP critical control systems, and domestic product declarations TCBSP 01/PHÚC LỘC AG/2026 (chili-salt) and 02/PHÚC LỘC AG/2026 (5% sugar).',
+            vi: 'Thông quan thuận lợi đòi hỏi hồ sơ chứng từ khớp tuyệt đối với từng lô hàng xuất đi. Phúc Lộc An Giang vận hành trên nền tảng chứng nhận minh bạch gồm: ISO 22000:2018 (Số 10282026CN do SAINCO cấp), công nhận quốc tế IAF & BoA (VICAS 096-FSMS), hệ thống kiểm soát mối nguy HACCP cùng hồ sơ Tự công bố TCBSP 01/PHÚC LỘC AG/2026 (muối ớt) và 02/PHÚC LỘC AG/2026 (5% đường).',
+          },
+          {
+            en: 'For each container or LCL shipment, our export team prepares the complete customs dossier: batch-matched Certificate of Analysis (COA), Certificate of Origin (C/O), Phytosanitary Certificate, Health Certificate, Commercial Invoice, and Packing List—ready for importer broker review prior to vessel booking.',
+            vi: 'Với mỗi lô hàng LCL hoặc container xuất khẩu, bộ phận xuất nhập khẩu chuẩn bị đầy đủ: Phiếu kiểm nghiệm COA theo mã lô, Giấy chứng nhận xuất xứ (C/O), Giấy chứng nhận kiểm dịch thực vật (Phytosanitary), Chứng thư y tế (Health Certificate), Hóa đơn thương mại và Phiếu đóng gói—sẵn sàng gửi trước để đại lý hải quan đối tác kiểm tra.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: '5. Container Packing, Storage Conditions & Incoterms (EXW / FOB / CIF)',
+          vi: '5. Đóng Gói Container, Bảo Quản & Điều Kiện Giao Hàng (EXW / FOB / CIF)',
+        },
+        paragraphs: [
+          {
+            en: 'Finished goods are packed in 5-ply export-grade master cartons (5kg or 10kg net) lined with food-grade PE or vacuum-sealed inner bags, or inside retail stand-up zipper pouches (100g–500g) packed into master cartons. Palletized staging in dry storage below 25°C (18°C–24°C, RH < 65% for no-added-sugar lines) preserves texture across a 12-month shelf life.',
+            vi: 'Thành phẩm được đóng trong thùng carton 5 lớp chuẩn xuất khẩu (5kg hoặc 10kg tịnh) lót túi PE thực phẩm hoặc hút chân không, hoặc túi zipper bán lẻ (100g–500g) xếp vào thùng ngoài chắc chắn. Bảo quản trên pallet tại kho khô mát dưới 25°C (18°C–24°C, độ ẩm < 65% cho dòng không đường) giúp giữ chất lượng ổn định suốt 12 tháng.',
+          },
+          {
+            en: 'Export buyers can begin with a 500 kg trial order or 1,000 kg bulk shipment under flexible Incoterms: EXW Rạch Giá (397 170, Rạch Giá, An Giang), FOB Cát Lái (Ho Chi Minh City), or CIF destination port. Request export specs, sample packs (dispatched within 24 business hours), and a tailored shipment schedule via sales@phuclocangiang.com or WhatsApp / Hotline +84 378 763 462 / +84 397 132 572.',
+            vi: 'Đối tác quốc tế có thể bắt đầu từ đơn thử nghiệm 500 kg hoặc đơn hàng xá 1.000 kg theo các điều kiện Incoterms linh hoạt: EXW Rạch Giá (397 170, Rạch Giá, An Giang), FOB Cát Lái hoặc CIF đến cảng đích. Liên hệ sales@phuclocangiang.com hoặc WhatsApp / Hotline +84 378 763 462 – +84 397 132 572 để nhận mẫu thử gửi đi trong 24 giờ làm việc và lịch giao hàng chi tiết.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'cach-chon-xuong-gia-cong-oem-trai-cay-say-uy-tin-viet-nam',
+    category: 'packaging',
+    categoryLabel: { en: 'OEM & Factory Audit', vi: 'Gia Công OEM & Kiểm Xưởng' },
+    publishedAt: '2026-12-28',
+    readTimeMinutes: 7,
+    title: {
+      en: '7-Point Factory Audit Checklist for OEM Dried Mango in Vietnam',
+      vi: '7 Tiêu Chí Chọn Xưởng Gia Công OEM Xoài Sấy Dẻo Uy Tín',
+    },
+    excerpt: {
+      en: 'Use this 7-point factory audit checklist to vet OEM and private-label dried mango manufacturers in Vietnam—covering cold-drying capacity, ISO 22000:2018, R&D flexibility, MOQ, cleanroom QC, and sample checks.',
+      vi: 'Checklist 7 tiêu chí kiểm định xưởng gia công OEM xoài sấy dẻo tại Việt Nam: 8+ buồng sấy lạnh, ISO 22000:2018, MOQ từ 500 túi và kiểm soát QC.',
+    },
+    coverImage: '/images/dried-mango-sorting-line-wide.webp',
+    coverAlt: {
+      en: 'Cleanroom quality team inspecting golden soft-dried mango slices on 304 stainless steel sorting tables',
+      vi: 'Đội ngũ QC mặc đồ bảo hộ kiểm tra phân loại xoài sấy dẻo trên bàn inox 304 tại nhà máy Phúc Lộc An Giang',
+    },
+    seoKeywords: [
+      'gia công OEM xoài sấy dẻo',
+      'xưởng gia công trái cây sấy',
+      'nhận gia công xoài sấy nhãn riêng',
+      'OEM dried mango manufacturer Vietnam',
+      'private label dried fruit Vietnam',
+    ],
+    relatedProductSlugs: [
+      'retail-oem-dried-mango-pouch',
+      'soft-dried-mango-low-sugar',
+      'diced-dried-mango-foodservice',
+    ],
+    keyTakeaways: [
+      {
+        en: 'Always distinguish direct manufacturers running their own cold-drying chambers from trading brokers who outsource production without batch control.',
+        vi: 'Phân biệt rõ xưởng sản xuất trực tiếp sở hữu buồng sấy lạnh với đơn vị thương mại trung gian khó kiểm soát đồng nhất chất lượng giữa các lô.',
+      },
+      {
+        en: 'Verify active certification numbers—ISO 22000:2018 (No. 10282026CN, IAF & BoA VICAS 096-FSMS), HACCP, FDA readiness, and TCBSP declarations.',
+        vi: 'Đối chiếu số hiệu chứng nhận thực tế: ISO 22000:2018 (10282026CN, công nhận IAF & BoA VICAS 096-FSMS), HACCP, sẵn sàng FDA và hồ sơ TCBSP.',
+      },
+      {
+        en: 'A strong OEM partner supports low-risk piloting (500 decal pouches) before scaling to 5,000 custom rotogravure pouches and multiple recipes.',
+        vi: 'Đối tác OEM uy tín cho phép thử nghiệm rủi ro thấp (500 túi dán decal) trước khi nâng lên 5.000 túi in trục đồng riêng cùng đa dạng công thức.',
+      },
+      {
+        en: 'Demand raw material proximity, 304 stainless steel sorting discipline, transparent factory tours, and 24-hour physical sample matching.',
+        vi: 'Ưu tiên xưởng gần vùng nguyên liệu ĐBSCL, dây chuyền inox 304 khép kín, sẵn sàng cho tham quan kiểm xưởng và đối chiếu mẫu gửi trong 24h.',
+      },
+    ],
+    sections: [
+      {
+        heading: {
+          en: 'Criteria 1 & 2: Direct Cold-Drying Capacity & Verified Certifications',
+          vi: 'Tiêu Chí 1 & 2: Năng Lực Sấy Lạnh Trực Tiếp & Chứng Nhận Đã Xác Thực',
+        },
+        paragraphs: [
+          {
+            en: 'Criterion 1 — Direct Manufacturer vs. Middleman: Many online listings advertise OEM dried fruit without operating drying rooms. Working through brokers slows R&D adjustments, obscures lot origins, and exposes brands to inconsistent moisture across repeat orders. Phuc Loc An Giang operates 8+ insulated closed-loop cold-drying chambers directly at 397 170, Rạch Giá, An Giang—giving brand owners direct scheduling control and consistent golden texture.',
+            vi: 'Tiêu chí 1 — Xưởng sản xuất trực tiếp thay vì trung gian thương mại: Nhiều đơn vị nhận gia công trên mạng nhưng không sở hữu hệ thống buồng sấy, dẫn tới phản hồi R&D chậm, khó kiểm soát độ ẩm đồng đều và mập mờ nguồn gốc lô hàng. Phúc Lộc An Giang trực tiếp vận hành hệ thống 8+ buồng sấy lạnh khép kín tại 397 170, Rạch Giá, Tỉnh An Giang, đảm bảo chủ động tiến độ và độ dẻo vàng ổn định giữa mọi đợt hàng.',
+          },
+          {
+            en: 'Criterion 2 — Auditable Food Safety Stack: Request certificate numbers, issuer details, and accreditation scope rather than generic badges. Our plant holds ISO 22000:2018 (No. 10282026CN, issued by SAINCO, accredited by IAF & BoA VICAS 096-FSMS), HACCP critical control systems, FDA export readiness, and Vietnamese product declarations TCBSP 01/PHÚC LỘC AG/2026 (Chili & Salt) and 02/PHÚC LỘC AG/2026 (5% Sugar).',
+            vi: 'Tiêu chí 2 — Chứng nhận an toàn thực phẩm có thể tra cứu: Brand nên yêu cầu số hiệu giấy phép, tổ chức cấp và phạm vi công nhận thay vì chỉ xem biểu tượng chung chung. Nhà máy chúng tôi sở hữu chứng nhận ISO 22000:2018 (Số 10282026CN do SAINCO cấp, công nhận IAF & BoA VICAS 096-FSMS), hệ thống HACCP, tiêu chuẩn sẵn sàng xuất khẩu FDA cùng TCBSP 01/PHÚC LỘC AG/2026 (muối ớt) và 02/PHÚC LỘC AG/2026 (5% đường).',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Criteria 3 & 4: Flexible R&D Recipes & Low-Barrier Trial MOQ',
+          vi: 'Tiêu Chí 3 & 4: Tùy Biến Công Thức R&D & MOQ Thử Nghiệm Linh Hoạt',
+        },
+        paragraphs: [
+          {
+            en: 'Criterion 3 — Multi-Recipe & Cut Flexibility: Consumer preferences shift rapidly across retail, gift sets, and foodservice. An adaptable OEM factory should let you build a full SKU family under one roof: 5% Sugar traditional slices, 100% Pure No-Added-Sugar (sulfite-free option), Chili & Salt with adjustable heat levels, and diced/strip cuts (6–10mm cubes or 4–6mm strips at 12%–16% moisture) for bakery and beverage applications.',
+            vi: 'Tiêu chí 3 — Khả năng phát triển đa công thức và quy cách cắt: Một xưởng OEM bài bản giúp thương hiệu mở rộng trọn bộ danh mục ngay trên cùng một dây chuyền: xoài 5% đường truyền thống, xoài 100% nguyên chất không đường (tùy chọn không sulfite), xoài muối ớt tùy chỉnh cấp độ cay và xoài cắt hạt lựu 6–10mm hoặc sợi 4–6mm (độ ẩm 12%–16%) cho ngành bánh và đồ uống.',
+          },
+          {
+            en: 'Criterion 4 — Realistic Entry MOQ with Scaling Path: Locking massive packaging inventory before validating shelf velocity creates unnecessary risk. Our OEM program supports market testing starting from 500 pouches with custom decal labels, then scales seamlessly to 5,000 custom rotogravure-printed pouches (100g–500g) alongside 5kg–10kg bulk cartons (MOQ 100 kg domestic, 500 kg export trial, 1,000 kg export bulk).',
+            vi: 'Tiêu chí 4 — MOQ khởi điểm hợp lý và lộ trình mở rộng rõ ràng: Việc đặt trước hàng chục nghìn vỏ túi in trục đồng khi chưa kiểm chứng thị trường tiềm ẩn rủi ro tồn kho lớn. Tại Phúc Lộc An Giang, thương hiệu có thể khởi động nhanh từ 500 túi dán nhãn decal, sau đó nâng cấp lên 5.000 túi in màng ghép trục đồng riêng (100g–500g), song song với dòng thùng sỉ 5kg–10kg (MOQ 100 kg nội địa, 500 kg xuất khẩu thử, 1.000 kg xuất khẩu hàng xá).',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Criterion 5: 304 Stainless Steel Cleanroom & Batch-Level QC',
+          vi: 'Tiêu Chí 5: Phòng Sạch Inox 304 & Kiểm Soát Chất Lượng Theo Từng Lô',
+        },
+        paragraphs: [
+          {
+            en: 'Because soft-dried mango is consumed straight out of the pouch with zero further cooking, post-drying hygiene is non-negotiable. Audit whether your prospective manufacturer separates raw washing from final packing, equips staff with full hairnets, masks, cleanroom coats, and food-safe gloves, and inspects slices over sanitized 304 stainless steel prep and sorting tables.',
+            vi: 'Do xoài sấy dẻo là thực phẩm ăn liền không qua nấu chín lại, vệ sinh sau sấy là tiêu chuẩn sống còn. Khi kiểm xưởng, hãy quan sát xem nhà máy có phân tách khu sơ chế ướt với phòng đóng gói sạch, trang bị đầy đủ mũ trùm, khẩu trang, áo bảo hộ, găng tay thực phẩm và sử dụng bàn inox 304 sát khuẩn ở khâu phân loại hay không.',
+          },
+          {
+            en: 'Consistent batch QC tracks finished moisture (14%–18% for slices; 12%–16% for diced bakery cuts), Brix (54°–68° depending on formula), seal integrity across a 12-month shelf life, and batch-matched COA documentation before goods leave the warehouse.',
+            vi: 'Kỷ luật QC từng lô bao gồm kiểm soát độ ẩm (14%–18% cho dạng lát; 12%–16% cho hạt lựu làm bánh), chỉ số Brix (54°–68° tùy công thức), độ kín đường hàn đảm bảo hạn dùng 12 tháng và lập phiếu kiểm nghiệm COA khớp mã lô trước khi xuất xưởng.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Criterion 6: Mekong Delta Raw Material Proximity',
+          vi: 'Tiêu Chí 6: Lợi Thế Gần Vùng Nguyên Liệu Đồng Bằng Sông Cửu Long',
+        },
+        paragraphs: [
+          {
+            en: 'Processing mangoes far from the orchard adds heat exposure, bruising, and extra logistics cost before drying even begins. With our registered headquarters at No. 443 Phuoc Loi Hamlet, Thanh Loc Commune, An Giang Province and factory in Rạch Giá, Phuc Loc An Giang sources ripe mangoes directly from surrounding Mekong Delta growing zones—locking in bright golden flesh, clean tropical aroma, and dependable continuity for both domestic seasons and export schedules.',
+            vi: 'Vận chuyển xoài tươi đi quá xa trước khi chế biến làm tăng dập nát, giảm độ tươi và đội thêm chi phí logistics đầu vào. Với trụ sở tại Số 443 ấp Phước Lợi, Xã Thạnh Lộc, Tỉnh An Giang và nhà máy tại Rạch Giá, Phúc Lộc An Giang tiếp cận trực tiếp vùng trồng xoài trù phú của ĐBSCL—giữ trọn sắc vàng óng, hương thơm đặc trưng và đảm bảo tính liên tục cho hợp đồng dài hạn.',
+          },
+        ],
+      },
+      {
+        heading: {
+          en: 'Criterion 7: Transparent Factory Tours, Legal Checks & 24-Hour Samples',
+          vi: 'Tiêu Chí 7: Minh Bạch Pháp Lý, Tham Quan Nhà Máy & Đối Chiếu Mẫu 24h',
+        },
+        paragraphs: [
+          {
+            en: 'Before signing any private-label contract, verify business registration details (PHUC LOC AN GIANG ONE MEMBER CO., LTD — Tax Code 1702360950), schedule an on-site or live video walkthrough of the drying corridor and sorting line, and test physical samples matching the target production batch—not hand-picked showroom pieces.',
+            vi: 'Trước khi ký kết hợp đồng gia công OEM, đối tác nên kiểm tra thông tin pháp lý doanh nghiệp (CÔNG TY TNHH MTV PHÚC LỘC AN GIANG — MST 1702360950), đặt lịch tham quan trực tiếp hoặc kiểm xưởng trực tuyến qua video tại khu hành lang buồng sấy và bàn phân loại, đồng thời đánh giá mẫu thực tế đại diện đúng chất lượng lô sản xuất đại trà.',
+          },
+          {
+            en: 'Our team dispatches physical OEM evaluation samples within 24 business hours so you can verify chewiness, Brix profile, spice balance, and packaging finish firsthand. Connect directly with our An Giang factory via email sales@phuclocangiang.com or Hotline / WhatsApp / Zalo at +84 378 763 462 and +84 397 132 572 to book your audit or request a private-label brief.',
+            vi: 'Nhà máy gửi mẫu đánh giá OEM thực tế trong vòng 24 giờ làm việc để quý đối tác kiểm chứng độ dẻo, độ ngọt Brix, độ bám gia vị và quy cách túi. Liên hệ trực tiếp nhà máy tại An Giang qua email sales@phuclocangiang.com hoặc Hotline / WhatsApp / Zalo: +84 378 763 462 – +84 397 132 572 để đặt lịch tham quan hoặc gửi yêu cầu gia công nhãn riêng.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'no-added-sugar-soft-dried-mango-clean-label-export-guide',
     category: 'quality',
     categoryLabel: { en: 'Clean-Label & Export', vi: 'Nhãn Sạch & Xuất Khẩu' },
@@ -88,7 +480,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 6,
     title: {
       en: '100% Pure No-Added-Sugar Soft-Dried Mango: Clean-Label Export Standards & Sourcing Guide',
-      vi: 'Xoài Sấy Dẻo Nguyên Chất 100% Không Đường: Xu Hướng Nhãn Sạch & Tiêu Chuẩn Xuất Khẩu',
+      vi: 'Xoài Sấy Dẻo 100% Không Đường: Chuẩn Nhãn Sạch Xuất Khẩu',
     },
     excerpt: {
       en: 'How Phuc Loc An Giang crafts single-ingredient 100% pure soft-dried mango without cane sugar, artificial color, or sulfites—meeting clean-label retail demand in Vietnam, the US, EU, Japan, and Korea.',
@@ -197,7 +589,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 5,
     title: {
       en: 'Chili & Salt Soft-Dried Mango Wholesale Guide: Fast-Turning Retail Snack SKU from An Giang',
-      vi: 'Xoài Sấy Dẻo Muối Ớt Giá Sỉ Tận Xưởng: Dòng Ăn Vặt Quay Vòng Nhanh Cho Đại Lý & Chuỗi Bán Lẻ',
+      vi: 'Xoài Sấy Dẻo Muối Ớt Giá Sỉ Cho Đại Lý & Chuỗi Bán Lẻ',
     },
     excerpt: {
       en: 'Why tangy-sweet chili & salt soft-dried mango drives high repeat velocity in convenience stores, duty-free gift shops, and online retail—complete with TCBSP 01 specs and OEM spice customization.',
@@ -294,7 +686,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 5,
     title: {
       en: 'Precision Diced & Strip Soft-Dried Mango (12%–16% Moisture) for Bakeries, Granola & F&B Chains',
-      vi: 'Xoài Sấy Cắt Hạt Lựu & Sợi (Độ Ẩm 12%–16%): Nguyên Liệu Tối Ưu Cho Tiệm Bánh, Granola & Chuỗi F&B',
+      vi: 'Xoài Sấy Hạt Lựu & Sợi (12%–16%): Nguyên Liệu Bánh & F&B',
     },
     excerpt: {
       en: 'Why commercial bakeries, granola brands, ice cream makers, and specialty tea chains source calibrated 6–10mm diced mango cubes and 4–6mm strips directly from our An Giang plant.',
@@ -391,7 +783,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 5,
     title: {
       en: 'An Giang Soft-Dried Mango for Corporate Gifts & Tet Hampers: Custom OEM Boxes & VAT Support',
-      vi: 'Xoài Sấy Dẻo An Giang Quà Biếu Doanh Nghiệp & Quà Tết: Đóng Hộp OEM In Logo & Hóa Đơn VAT',
+      vi: 'Xoài Sấy Dẻo Quà Tết & Quà Doanh Nghiệp: Hộp OEM, VAT',
     },
     excerpt: {
       en: 'How businesses, travel retailers, and gift curators source golden An Giang soft-dried mango in flower jars, stand-up zipper pouches, and branded Tet gift hampers directly from our plant.',
@@ -488,7 +880,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 6,
     title: {
       en: 'Factory-Direct Wholesale Soft-Dried Mango from An Giang: 5kg–10kg Bulk Cartons & Pricing Guide',
-      vi: 'Nguồn Sỉ Xoài Sấy Dẻo An Giang Tận Xưởng: Quy Cách Thùng 5kg–10kg & Chính Sách Đại Lý',
+      vi: 'Nguồn Sỉ Xoài Sấy Dẻo Tận Xưởng: Thùng 5kg–10kg & Đại Lý',
     },
     excerpt: {
       en: 'A practical B2B sourcing guide to ordering wholesale soft-dried mango directly from our An Giang plant—covering bulk carton specs, moisture and Brix targets, MOQs, and shipping terms.',
@@ -606,7 +998,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 6,
     title: {
       en: 'OEM & Private Label Dried Mango Manufacturing in Vietnam: MOQ, Packaging & Launch Workflow',
-      vi: 'Dịch Vụ Gia Công OEM Trái Cây Sấy Nhãn Riêng Trọn Gói: MOQ, Bao Bì & Hồ Sơ Công Bố',
+      vi: 'Gia Công OEM Trái Cây Sấy Trọn Gói: MOQ, Bao Bì, TCBSP',
     },
     excerpt: {
       en: 'Everything brand owners, supermarket buyers, and gift retailers need to know to launch private-label soft-dried mango with Phuc Loc An Giang—from pouch selection and MOQ tiers to barcodes and TCBSP.',
@@ -723,7 +1115,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 6,
     title: {
       en: 'Exporting Soft-Dried Mango from Vietnam: ISO 22000, HACCP, FDA Readiness & Customs Documentation',
-      vi: 'Tiêu Chuẩn Xuất Khẩu Xoài Sấy Dẻo Việt Nam: Chứng Nhận ISO 22000, HACCP, FDA & Hồ Sơ Hải Quan',
+      vi: 'Tiêu Chuẩn Xuất Khẩu Xoài Sấy: ISO 22000, HACCP & FDA',
     },
     excerpt: {
       en: 'A complete compliance breakdown for importers and Vietnamese exporters sourcing cold-dried mango for the US, EU, Japan, and Korea—covering certifications, sulfite rules, COA, C/O, and shipping terms.',
@@ -840,7 +1232,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 5,
     title: {
       en: 'Cold-Dried vs. Hot-Air Dried Mango: 5 Quality Criteria Buyers Should Inspect Before Ordering',
-      vi: 'So Sánh Xoài Sấy Lạnh Và Sấy Nhiệt: 5 Tiêu Chí Kiểm Tra Chất Lượng Trước Khi Nhập Sỉ',
+      vi: 'Xoài Sấy Lạnh vs Sấy Nhiệt: 5 Tiêu Chí Kiểm Tra Nhập Sỉ',
     },
     excerpt: {
       en: 'Not all dried mango on the wholesale market is processed the same way. Learn how closed-loop cold drying outperforms hot-air tunnels and the 5-point sample test every buyer should run.',
@@ -941,7 +1333,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 4,
     title: {
       en: 'How Closed-Loop Cold Drying Preserves Natural Color and Texture in An Giang Mango',
-      vi: 'Công Nghệ Sấy Lạnh Khép Kín Giữ Trọn Màu Vàng Tự Nhiên & Độ Dẻo Của Xoài An Giang',
+      vi: 'Công Nghệ Sấy Lạnh Khép Kín Xoài Sấy Dẻo An Giang',
     },
     excerpt: {
       en: 'Unlike high-heat hot-air tunnels that darken fruit edges, closed-loop cold dehumidification removes moisture gently at low temperatures to protect flavor, aroma, and chewiness.',
@@ -1009,7 +1401,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 3,
     title: {
       en: 'From Mekong Delta Orchards to Intake Crates: Ripeness & Brix Screening Standards',
-      vi: 'Từ Vườn Xoài An Giang Đến Khu Tiếp Nhận: Quy Chuẩn Chọn Độ Chín & Độ Ngọt Brix',
+      vi: 'Thu Mua Xoài An Giang: Chuẩn Độ Chín & Độ Ngọt Brix',
     },
     excerpt: {
       en: 'Consistent dried mango starts on the tree. Learn how our intake team screens fresh An Giang mangoes for maturity, soluble solids, and physical integrity.',
@@ -1069,7 +1461,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 5,
     title: {
       en: 'Choosing the Right Format: Retail Zipper Pouches vs. 5kg–10kg Bulk Cartons',
-      vi: 'Lựa Chọn Quy Cách Đóng Gói: Túi Zipper Bán Lẻ Hay Thùng Sỉ 5kg–10kg?',
+      vi: 'Chọn Bao Bì: Túi Zipper Bán Lẻ Hay Thùng Sỉ 5kg–10kg?',
     },
     excerpt: {
       en: 'A practical comparison for retail brand owners, wholesalers, and bakery buyers deciding between ready-to-sell pouches, OEM private label packs, and bulk export cartons.',
@@ -1129,7 +1521,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTimeMinutes: 4,
     title: {
       en: 'Food Safety Documentation Checklist: HACCP, ISO 22000, ATTP & Batch COA Explained',
-      vi: 'Bộ Hồ Sơ An Toàn Thực Phẩm: Hiểu Đúng Về HACCP, ISO 22000, ATTP & Phiếu Kiểm Nghiệm COA',
+      vi: 'Hồ Sơ ATTP Trái Cây Sấy: HACCP, ISO 22000 & Phiếu COA',
     },
     excerpt: {
       en: 'What supermarket procurement teams and international customs authorities review before approving a dried fruit supplier—and how we prepare every shipment dossier.',

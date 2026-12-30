@@ -86,6 +86,28 @@ export function Footer() {
               ))}
               <li>
                 <Link
+                  href="/oem-private-label"
+                  className="inline-block font-medium text-[#475569] transition-all duration-200 hover:translate-x-0.5 hover:text-[#0B214B]"
+                >
+                  {t({
+                    en: 'OEM & Private Label',
+                    vi: 'Gia công OEM & Nhãn riêng',
+                  })}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/wholesale-export"
+                  className="inline-block font-medium text-[#475569] transition-all duration-200 hover:translate-x-0.5 hover:text-[#0B214B]"
+                >
+                  {t({
+                    en: 'Wholesale & Export',
+                    vi: 'Sỉ tận xưởng & Xuất khẩu',
+                  })}
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/catalog"
                   className="inline-block font-bold text-[#0B214B] transition-all duration-200 hover:translate-x-0.5 hover:text-[#9E7B2F]"
                 >

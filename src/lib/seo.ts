@@ -110,11 +110,59 @@ export function buildPageMetadata(options: PageMetadataOptions): Metadata {
   };
 }
 
+function truncateAtWord(text: string, maxLength: number): string {
+  const normalized = text.replace(/\s+/g, ' ').trim();
+  if (normalized.length <= maxLength) {
+    return normalized;
+  }
+  const sliced = normalized.slice(0, maxLength - 1);
+  const lastSpace = sliced.lastIndexOf(' ');
+  const cut = lastSpace > Math.floor(maxLength * 0.6) ? sliced.slice(0, lastSpace) : sliced;
+  return `${cut.replace(/[,;:\-–—\s]+$/, '')}…`;
+}
+
+function estimateArticleWordCount(article: NewsArticle): number {
+  const parts: string[] = [
+    article.title.vi,
+    article.excerpt.vi,
+    ...article.keyTakeaways.map((item) => item.vi),
+  ];
+
+  for (const section of article.sections) {
+    parts.push(section.heading.vi, ...section.paragraphs.map((p) => p.vi));
+  }
+
+  if (article.sections.length === 0 && Array.isArray(article.body?.vi)) {
+    for (const block of article.body.vi) {
+      if (
+        block &&
+        typeof block === 'object' &&
+        'children' in block &&
+        Array.isArray(block.children)
+      ) {
+        for (const child of block.children) {
+          if (child && typeof child === 'object' && 'text' in child && typeof child.text === 'string') {
+            parts.push(child.text);
+          }
+        }
+      }
+    }
+  }
+
+  const counted = parts
+    .join(' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+
+  return counted > 0 ? counted : Math.max(article.readTimeMinutes * 180, 180);
+}
+
 export const HOME_METADATA: Metadata = buildPageMetadata({
   title: 'Phúc Lộc An Giang | Nhà máy sản xuất trái cây sấy - Xoài sấy dẻo',
   absoluteTitle: true,
   description:
-    'Nhà máy sản xuất trái cây sấy - xoài sấy dẻo Phúc Lộc An Giang (An Giang, Việt Nam). Cung cấp túi bán lẻ, thùng sỉ 5kg–10kg và gia công OEM nội địa & xuất khẩu. Direct cold-dried soft mango manufacturer in An Giang, Vietnam.',
+    'Nhà máy xoài sấy dẻo Phúc Lộc An Giang: 8+ buồng sấy lạnh ISO 22000 & HACCP. Chuyên giá sỉ thùng 5kg–10kg, túi bán lẻ, gia công OEM nội địa & xuất khẩu.',
   path: '/',
   keywords: [
     'soft-dried mango supplier',
@@ -129,7 +177,7 @@ export const HOME_METADATA: Metadata = buildPageMetadata({
 export const ABOUT_METADATA: Metadata = buildPageMetadata({
   title: 'Về chúng tôi & Năng lực sản xuất',
   description:
-    'Explore PHUC LOC AN GIANG ONE MEMBER CO., LTD — our closed-loop 8+ chamber cold-drying plant, HACCP & ISO 22000 standards in An Giang, Vietnam. Tìm hiểu nhà máy sấy lạnh khép kín Phúc Lộc An Giang.',
+    'CÔNG TY TNHH MTV Phúc Lộc An Giang (MST 1702360950): nhà máy sấy lạnh khép kín 8+ buồng đạt ISO 22000 & HACCP, chuyên giá sỉ, OEM và xuất khẩu xoài sấy dẻo.',
   path: '/about',
   keywords: [
     'An Giang dried fruit factory',
@@ -146,7 +194,7 @@ export const ABOUT_METADATA: Metadata = buildPageMetadata({
 export const PRODUCTS_METADATA: Metadata = buildPageMetadata({
   title: 'Sản phẩm Trái Cây Sấy & Xoài Sấy Dẻo',
   description:
-    'Browse low-sugar, 100% no-added-sugar, chili-salt soft-dried mango, retail OEM pouches & 5kg–10kg bulk cartons. Danh mục xoài sấy dẻo ít đường, không đường, muối ớt, đóng gói OEM và thùng sỉ.',
+    'Danh mục xoài sấy dẻo giá sỉ: ít đường 5%, 100% không đường, muối ớt, hạt lựu F&B, túi OEM và thùng sỉ 5kg–10kg. Đạt chuẩn ISO 22000, sẵn sàng xuất khẩu.',
   path: '/products',
   keywords: [
     'low sugar soft-dried mango',
@@ -165,7 +213,7 @@ export const PRODUCTS_METADATA: Metadata = buildPageMetadata({
 export const FACTORY_METADATA: Metadata = buildPageMetadata({
   title: 'Nhà xưởng Sấy Lạnh & Quy trình Sản xuất',
   description:
-    'Inside Phuc Loc An Giang’s closed-loop 8+ chamber cold-drying plant in An Giang, Vietnam: 6-step hygienic processing, 304 stainless prep lines, and quality checks. Quy trình sản xuất sấy lạnh khép kín tại An Giang.',
+    'Khám phá nhà máy sấy lạnh khép kín 8+ buồng, dây chuyền inox 304 đạt chuẩn ISO 22000:2018 & HACCP tại Rạch Giá, An Giang. Nhận giá sỉ, OEM & xuất khẩu.',
   path: '/factory',
   keywords: [
     'cold-drying mango factory Vietnam',
@@ -181,7 +229,7 @@ export const FACTORY_METADATA: Metadata = buildPageMetadata({
 export const NEWS_METADATA: Metadata = buildPageMetadata({
   title: 'Tin tức & Kiến thức Ngành Trái Cây Sấy',
   description:
-    'Factory updates, cold-drying technology insights, Mekong Delta mango sourcing, packaging guides, and food safety documentation. Tin tức nhà máy và kiến thức ngành trái cây sấy Phúc Lộc An Giang.',
+    'Kiến thức ngành trái cây sấy: công nghệ sấy lạnh, giá sỉ xoài sấy dẻo, gia công OEM, tiêu chuẩn ISO 22000 & hướng dẫn xuất khẩu từ Phúc Lộc An Giang.',
   path: '/news',
   keywords: [
     'dried mango manufacturing news',
@@ -197,7 +245,7 @@ export const NEWS_METADATA: Metadata = buildPageMetadata({
 export const GALLERY_METADATA: Metadata = buildPageMetadata({
   title: 'Thư viện Hình ảnh & Video Nhà máy',
   description:
-    'Browse 15 authentic facility photos and factory walkthrough videos from Phuc Loc An Giang in Vietnam. Thư viện hình ảnh nhà xưởng và video dây chuyền sản xuất xoài sấy dẻo.',
+    'Xem hình ảnh thực tế và video dây chuyền sấy lạnh, phân loại inox 304, đóng gói thùng sỉ 5kg–10kg và gia công OEM tại nhà máy Phúc Lộc An Giang.',
   path: '/gallery',
   keywords: [
     'Phuc Loc An Giang factory photos',
@@ -213,7 +261,7 @@ export const GALLERY_METADATA: Metadata = buildPageMetadata({
 export const CONTACT_METADATA: Metadata = buildPageMetadata({
   title: 'Liên hệ & Nhận Báo giá Trực tiếp',
   description:
-    'Request wholesale pricing, product specs, OEM private-label quotes, or samples from our An Giang factory via form, hotline, or WhatsApp. Liên hệ nhận báo giá và mẫu thử trực tiếp tại xưởng.',
+    'Liên hệ Phúc Lộc An Giang nhận báo giá sỉ xoài sấy dẻo, gia công OEM nhãn riêng và mẫu thử miễn phí trong 24h. Hỗ trợ xuất khẩu đạt ISO 22000 & HACCP.',
   path: '/contact',
   keywords: [
     'dried mango quote Vietnam',
@@ -230,7 +278,7 @@ export const CONTACT_METADATA: Metadata = buildPageMetadata({
 export const CATALOG_METADATA: Metadata = buildPageMetadata({
   title: 'Hồ sơ năng lực & Catalog Sản phẩm B2B (PDF)',
   description:
-    'Download the bilingual Vietnamese–English Company Profile & B2B Product Catalog PDF from Phuc Loc An Giang — featuring 8+ cold-drying chambers, ISO 22000 & HACCP certifications, wholesale 5kg–10kg cartons, and OEM specifications. Tải Hồ sơ năng lực & Catalog sản phẩm Phúc Lộc An Giang 2026.',
+    'Tải Hồ sơ năng lực & Catalog B2B Phúc Lộc An Giang (PDF): thông số xoài sấy dẻo giá sỉ 5kg–10kg, gia công OEM, chứng nhận ISO 22000:2018 & xuất khẩu.',
   path: '/catalog',
   keywords: [
     'Phuc Loc An Giang company profile PDF',
@@ -244,9 +292,48 @@ export const CATALOG_METADATA: Metadata = buildPageMetadata({
     'Phuc Loc An Giang Company Profile and B2B Soft-Dried Mango Catalog 2026',
 });
 
+export const OEM_METADATA: Metadata = buildPageMetadata({
+  title: 'Gia công OEM & Nhãn riêng Xoài sấy dẻo',
+  description:
+    'Xưởng gia công OEM & nhãn riêng xoài sấy dẻo Phúc Lộc An Giang: MOQ 500 túi decal / 5.000 túi in riêng, ISO 22000 & HACCP, gửi mẫu thử 24h, xuất khẩu.',
+  path: '/oem-private-label',
+  keywords: [
+    'gia công OEM xoài sấy dẻo',
+    'nhận gia công trái cây sấy nhãn riêng',
+    'OEM dried mango manufacturer Vietnam',
+    'private label soft-dried mango',
+    'đóng gói túi zipper trái cây sấy OEM',
+  ],
+  image: '/images/retail-mango-rose-jar.webp',
+  imageAlt:
+    'Đóng gói bán lẻ và gia công OEM nhãn riêng xoài sấy dẻo tại nhà máy Phúc Lộc An Giang',
+});
+
+export const WHOLESALE_METADATA: Metadata = buildPageMetadata({
+  title: 'Xoài sấy dẻo Giá sỉ tận xưởng & Xuất khẩu',
+  description:
+    'Nguồn xoài sấy dẻo giá sỉ tận xưởng Phúc Lộc An Giang: thùng 5kg–10kg lót PE, MOQ từ 100kg nội địa / 500kg xuất khẩu, EXW, FOB Cát Lái, CIF, ISO 22000.',
+  path: '/wholesale-export',
+  keywords: [
+    'giá sỉ xoài sấy dẻo tận xưởng',
+    'xoài sấy dẻo thùng 5kg 10kg',
+    'bulk dried mango carton export Vietnam',
+    'wholesale soft-dried mango supplier',
+    'xuất khẩu xoài sấy dẻo An Giang',
+  ],
+  image: '/images/bulk-carton-mango-stacked-01.webp',
+  imageAlt:
+    'Thùng sỉ xoài sấy dẻo 5kg và 10kg lót túi PE chuẩn xuất khẩu tại Phúc Lộc An Giang',
+});
+
 export function buildProductMetadata(product: ProductItem): Metadata {
-  const title = `${product.name.vi} (${product.name.en})`;
-  const description = `${product.shortDescription.en} ${product.shortDescription.vi}`;
+  const title = truncateAtWord(product.name.vi, 60);
+  const rawDescription = product.shortDescription.vi.trim();
+  const paddedDescription =
+    rawDescription.length < 128 && rawDescription.length + 31 <= 160
+      ? `${rawDescription.replace(/\.$/, '')} — Sỉ & OEM Phúc Lộc An Giang.`
+      : rawDescription;
+  const description = truncateAtWord(paddedDescription, 160);
 
   return buildPageMetadata({
     title,
@@ -268,9 +355,12 @@ export function buildProductMetadata(product: ProductItem): Metadata {
 }
 
 export function buildNewsMetadata(article: NewsArticle): Metadata {
+  const title = article.title.vi.trim();
+  const description = truncateAtWord(article.excerpt.vi, 160);
+
   return buildPageMetadata({
-    title: `${article.title.en} (${article.title.vi})`,
-    description: `${article.excerpt.en} ${article.excerpt.vi}`,
+    title,
+    description,
     path: `/news/${article.slug}`,
     type: 'article',
     keywords: [
@@ -286,9 +376,12 @@ export function buildNewsMetadata(article: NewsArticle): Metadata {
 }
 
 export function buildPolicyMetadata(policy: PolicyDocument): Metadata {
+  const title = policy.title.vi.trim();
+  const description = truncateAtWord(policy.subtitle.vi, 160);
+
   return buildPageMetadata({
-    title: `${policy.title.en} (${policy.title.vi})`,
-    description: `${policy.subtitle.en} ${policy.subtitle.vi}`,
+    title,
+    description,
     path: `/policies/${policy.slug}`,
     keywords: [
       policy.title.en,
@@ -417,9 +510,14 @@ export function buildProductJsonLd(product: ProductItem) {
     name: `${product.name.vi} (${product.name.en})`,
     description: `${product.shortDescription.vi} ${product.shortDescription.en}`,
     sku: product.slug,
+    mpn: product.slug,
     category: `${product.categoryLabel.vi} / ${product.categoryLabel.en}`,
     image: images.length > 0 ? images : [toAbsoluteUrl(DEFAULT_OG_IMAGE)],
     url: toAbsoluteUrl(`/products/${product.slug}`),
+    audience: {
+      '@type': 'BusinessAudience',
+      audienceType: 'Wholesalers, Supermarkets, OEM Brands, Food Exporters',
+    },
     brand: {
       '@type': 'Brand',
       name: COMPANY_INFO.brandName.vi,
@@ -456,6 +554,8 @@ export function buildArticleJsonLd(article: NewsArticle) {
     image: [coverImage],
     datePublished: article.publishedAt,
     dateModified: article.publishedAt,
+    keywords: (article.seoKeywords ?? []).join(', '),
+    wordCount: estimateArticleWordCount(article),
     inLanguage: ['vi', 'en'],
     articleSection: article.categoryLabel.vi,
     mainEntityOfPage: {
@@ -475,6 +575,40 @@ export function buildArticleJsonLd(article: NewsArticle) {
         '@type': 'ImageObject',
         url: toAbsoluteUrl(COMPANY_INFO.assets.logo),
       },
+    },
+  };
+}
+
+export interface ServiceJsonLdOptions {
+  name: string;
+  alternateName?: string;
+  description: string;
+  path: string;
+  serviceType: string;
+  areaServed?: string[];
+  image?: string;
+}
+
+export function buildServiceJsonLd(
+  options: ServiceJsonLdOptions,
+): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: options.name,
+    ...(options.alternateName ? { alternateName: options.alternateName } : {}),
+    description: options.description,
+    serviceType: options.serviceType,
+    url: toAbsoluteUrl(options.path),
+    ...(options.image ? { image: toAbsoluteUrl(options.image) } : {}),
+    areaServed: options.areaServed ?? ['VN', 'Worldwide'],
+    provider: {
+      '@type': 'Organization',
+      name: COMPANY_INFO.legalName.en,
+      legalName: COMPANY_INFO.legalName.en,
+      url: SITE_URL,
+      telephone: COMPANY_INFO.contact.hotlines.map((hotline) => hotline.display),
+      email: COMPANY_INFO.contact.email,
     },
   };
 }

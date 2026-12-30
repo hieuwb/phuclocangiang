@@ -126,9 +126,37 @@ export function NewsDetailClient({
             </ScrollReveal>
           ) : (
             <div className="space-y-8">
+              {article.sections.length >= 2 ? (
+                <ScrollReveal>
+                  <nav
+                    aria-label={t({ vi: 'Mục lục bài viết', en: 'Table of contents' })}
+                    className="rounded-2xl border border-[#DCE3EE] bg-[#F5F7FB] p-5 sm:p-6"
+                  >
+                    <h2 className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#0B214B]">
+                      {t({ vi: 'Mục Lục Bài Viết', en: 'In This Guide' })}
+                    </h2>
+                    <ol className="mt-3 space-y-2 text-sm">
+                      {article.sections.map((section, idx) => (
+                        <li key={idx}>
+                          <a
+                            href={`#section-${idx}`}
+                            className="inline-flex items-baseline gap-2 font-semibold text-[#0B214B] transition-colors hover:text-[#7D5E18] hover:underline"
+                          >
+                            <span className="text-xs font-bold tabular-nums text-[#7D5E18]">
+                              {String(idx + 1).padStart(2, '0')}.
+                            </span>
+                            <span>{t(section.heading)}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ol>
+                  </nav>
+                </ScrollReveal>
+              ) : null}
+
               {article.sections.map((section, idx) => (
                 <ScrollReveal key={idx}>
-                  <section className="space-y-3">
+                  <section id={`section-${idx}`} className="scroll-mt-24 space-y-3">
                     <h2 className="text-xl font-extrabold text-[#0B214B] sm:text-2xl">
                       {t(section.heading)}
                     </h2>
@@ -199,25 +227,47 @@ export function NewsDetailClient({
 
           {/* Contact Banner */}
           <ScrollReveal>
-            <div className="flex flex-col justify-between gap-5 rounded-2xl bg-[#0B214B] p-7 text-white sm:flex-row sm:items-center sm:p-8">
-              <div className="max-w-xl">
-                <h2 className="text-lg font-extrabold text-white sm:text-xl">
-                  {t(NEWS_PAGE_CONTENT.ctaTitle)}
-                </h2>
-                <p className="mt-1.5 text-sm text-white/85">
-                  {t(NEWS_PAGE_CONTENT.ctaDescription)}
-                </p>
+            <div className="rounded-2xl bg-[#0B214B] p-7 text-white sm:p-8">
+              <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
+                <div className="max-w-xl">
+                  <h2 className="text-lg font-extrabold text-white sm:text-xl">
+                    {t(NEWS_PAGE_CONTENT.ctaTitle)}
+                  </h2>
+                  <p className="mt-1.5 text-sm text-white/85">
+                    {t(NEWS_PAGE_CONTENT.ctaDescription)}
+                  </p>
+                </div>
+                <Link
+                  href="/contact#quote-form"
+                  className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#F4AF12] px-5 py-3 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
+                >
+                  <span>{t(NEWS_PAGE_CONTENT.ctaButton)}</span>
+                  <ArrowRight
+                    className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
+                    aria-hidden="true"
+                  />
+                </Link>
               </div>
-              <Link
-                href="/contact#quote-form"
-                className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#F4AF12] px-5 py-3 text-sm font-bold text-[#0B214B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D9990C] hover:shadow-md"
-              >
-                <span>{t(NEWS_PAGE_CONTENT.ctaButton)}</span>
-                <ArrowRight
-                  className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
-                  aria-hidden="true"
-                />
-              </Link>
+              <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/15 pt-4 text-xs font-semibold text-white/85">
+                <Link
+                  href="/oem-private-label"
+                  className="transition-colors hover:text-[#F4AF12] hover:underline"
+                >
+                  {t({ vi: 'Gia công OEM & Nhãn riêng →', en: 'OEM & Private Label →' })}
+                </Link>
+                <Link
+                  href="/wholesale-export"
+                  className="transition-colors hover:text-[#F4AF12] hover:underline"
+                >
+                  {t({ vi: 'Sỉ tận xưởng & Xuất khẩu →', en: 'Wholesale & Export →' })}
+                </Link>
+                <Link
+                  href="/catalog"
+                  className="transition-colors hover:text-[#F4AF12] hover:underline"
+                >
+                  {t({ vi: 'Tải Catalog B2B (PDF) →', en: 'Download B2B Catalog PDF →' })}
+                </Link>
+              </div>
             </div>
           </ScrollReveal>
 

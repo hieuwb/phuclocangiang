@@ -20,15 +20,36 @@ const beVietnamPro = Be_Vietnam_Pro({
   display: 'swap',
 });
 
+const googleSiteVerification = (
+  process.env.GOOGLE_SITE_VERIFICATION || ''
+).trim();
+const bingSiteVerification = (process.env.BING_SITE_VERIFICATION || '').trim();
+const siteVerification: Metadata['verification'] | undefined =
+  googleSiteVerification || bingSiteVerification
+    ? {
+        ...(googleSiteVerification ? { google: googleSiteVerification } : {}),
+        ...(bingSiteVerification
+          ? { other: { 'msvalidate.01': bingSiteVerification } }
+          : {}),
+      }
+    : undefined;
+
 export const metadata: Metadata = {
   ...HOME_METADATA,
   title: {
     default: 'Phúc Lộc An Giang | Nhà máy sản xuất trái cây sấy - Xoài sấy dẻo',
     template: `%s | ${COMPANY_INFO.brandName.vi}`,
   },
+  alternates: {
+    ...HOME_METADATA.alternates,
+    types: {
+      'application/rss+xml': '/feed.xml',
+    },
+  },
   icons: {
     icon: COMPANY_INFO.assets.logo,
   },
+  ...(siteVerification ? { verification: siteVerification } : {}),
 };
 
 export default function RootLayout({
